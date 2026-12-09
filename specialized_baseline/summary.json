@@ -1,0 +1,470 @@
+{
+  "results": [
+    {
+      "dataset": "orange",
+      "model": "balzer_dirichlet_boost",
+      "tv": 0.3721246506549568,
+      "js": 0.10630075842984298,
+      "fold_tv": [
+        0.3580170497868129,
+        0.40165177358432047,
+        0.3554559187839215
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "balzer_dirichlet_boost",
+      "tv": 0.25642340093144816,
+      "js": 0.051927389488481454,
+      "fold_tv": [
+        0.27139528740148616,
+        0.25831564526320083,
+        0.23955927012965753
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "balzer_dirichlet_boost",
+      "tv": 0.16283844759460409,
+      "js": 0.04819921475652791,
+      "fold_tv": [
+        0.16682170828632822,
+        0.16052504422207664,
+        0.16116859027540734
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "balzer_dirichlet_boost",
+      "tv": 0.1609314779306026,
+      "js": 0.04967982762976233,
+      "fold_tv": [
+        0.1609314779306026
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "dataset": "orange",
+      "a": "balzer_dirichlet_boost",
+      "b": "persistence",
+      "mean": -0.04127356895987268,
+      "interval95": [
+        -0.06571172966472676,
+        -0.01209418397393371
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "balzer_dirichlet_boost",
+      "b": "residual_context",
+      "mean": 0.03860597883803728,
+      "interval95": [
+        0.02475717017738507,
+        0.05191396388013553
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "balzer_dirichlet_boost",
+      "b": "blend_context",
+      "mean": 0.039158452617897556,
+      "interval95": [
+        0.025026893842020146,
+        0.05254238174385252
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "balzer_dirichlet_boost",
+      "b": "persistence",
+      "mean": -0.035226335379476975,
+      "interval95": [
+        -0.0657994309964315,
+        -0.004856066311677336
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "balzer_dirichlet_boost",
+      "b": "residual_context",
+      "mean": 0.0015607915402566501,
+      "interval95": [
+        -0.013732038627911704,
+        0.014669532596578922
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "balzer_dirichlet_boost",
+      "b": "blend_context",
+      "mean": 0.00513802016826146,
+      "interval95": [
+        -0.011059954904426109,
+        0.01911989161150415
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "balzer_dirichlet_boost",
+      "b": "persistence",
+      "mean": 0.09511917440708755,
+      "interval95": [
+        0.08790568472292434,
+        0.10223429608226339
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "balzer_dirichlet_boost",
+      "b": "residual_context",
+      "mean": 0.09482847341320601,
+      "interval95": [
+        0.0879577668129143,
+        0.10171558938501596
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "balzer_dirichlet_boost",
+      "b": "blend_context",
+      "mean": 0.09526492088101914,
+      "interval95": [
+        0.08835508890307102,
+        0.10210991458567072
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "a": "balzer_dirichlet_boost",
+      "b": "persistence",
+      "mean": 0.08294693920257981,
+      "interval95": [
+        0.07155020969596577,
+        0.09444615834582556
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "a": "balzer_dirichlet_boost",
+      "b": "residual_context",
+      "mean": 0.08309071993849765,
+      "interval95": [
+        0.07331902081270751,
+        0.09275314607511968
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "a": "balzer_dirichlet_boost",
+      "b": "blend_context",
+      "mean": 0.08412577664013453,
+      "interval95": [
+        0.0734795899143617,
+        0.09472787610040967
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "dataset": "orange",
+      "fold": 0,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 100,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.4048,
+        0.4209,
+        0.4374
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 162.293,
+      "slurm_job_id": "358",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.3580170497868129,
+        "mae": 0.06509400905214781,
+        "js": 0.10023960094296785
+      }
+    },
+    {
+      "dataset": "orange",
+      "fold": 1,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 100,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.3541,
+        0.3555,
+        0.366
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 235.947,
+      "slurm_job_id": "359",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.40165177358432047,
+        "mae": 0.07302759519714917,
+        "js": 0.12065151227301982
+      }
+    },
+    {
+      "dataset": "orange",
+      "fold": 2,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 1000,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.416,
+        0.4057,
+        0.3991
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 302.457,
+      "slurm_job_id": "352",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.3554559187839215,
+        "mae": 0.06462834886980391,
+        "js": 0.09737818012571867
+      }
+    },
+    {
+      "dataset": "tuna",
+      "fold": 0,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 300,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.3043,
+        0.2873,
+        0.2873
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 9.512,
+      "slurm_job_id": "349",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.27139528740148616,
+        "mae": 0.0775415106861389,
+        "js": 0.054156192765609415
+      }
+    },
+    {
+      "dataset": "tuna",
+      "fold": 1,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 1000,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.2941,
+        0.2823,
+        0.2737
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 10.569,
+      "slurm_job_id": "350",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.25831564526320083,
+        "mae": 0.07380447007520022,
+        "js": 0.05400072110020613
+      }
+    },
+    {
+      "dataset": "tuna",
+      "fold": 2,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 100,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.2812,
+        0.2845,
+        0.2974
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 11.672,
+      "slurm_job_id": "353",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.23955927012965753,
+        "mae": 0.06844550575133072,
+        "js": 0.0476252545996288
+      }
+    },
+    {
+      "dataset": "aviation",
+      "fold": 0,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 1000,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.1814,
+        0.1741,
+        0.1738
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 160.484,
+      "slurm_job_id": "354",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.16682170828632822,
+        "mae": 0.04766334522466522,
+        "js": 0.048221908529452046
+      }
+    },
+    {
+      "dataset": "aviation",
+      "fold": 1,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 300,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.1716,
+        0.1657,
+        0.1675
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 200.452,
+      "slurm_job_id": "355",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.16052504422207664,
+        "mae": 0.04586429834916476,
+        "js": 0.04812662734355958
+      }
+    },
+    {
+      "dataset": "aviation",
+      "fold": 2,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 300,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.1643,
+        0.1598,
+        0.1617
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 245.53,
+      "slurm_job_id": "356",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.16116859027540734,
+        "mae": 0.04604816865011639,
+        "js": 0.0482491083965721
+      }
+    },
+    {
+      "dataset": "aviation2026",
+      "fold": 0,
+      "model": "balzer_dirichlet_boost",
+      "selected_mstop": 300,
+      "candidates": [
+        100,
+        300,
+        1000
+      ],
+      "validation_tv": [
+        0.1658,
+        0.161,
+        0.1615
+      ],
+      "nu": 0.1,
+      "epsilon": 1e-05,
+      "fit_seconds": 261.862,
+      "slurm_job_id": "345",
+      "R": "R version 4.4.3 (2025-02-28)",
+      "packages": {
+        "gamboostLSS": "2.2.0",
+        "mboost": "2.9.14"
+      },
+      "metrics": {
+        "tv": 0.1609314779306026,
+        "mae": 0.04598042226588646,
+        "js": 0.04967982762976233
+      }
+    }
+  ]
+}

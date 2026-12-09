@@ -1,0 +1,1326 @@
+{
+  "results": [
+    {
+      "dataset": "orange",
+      "model": "uniform",
+      "tv": 0.4247832121235954,
+      "js": 0.13452114685732414,
+      "mae": 0.07723331129519916,
+      "fit_seconds_total": 0.0,
+      "predict_seconds_total": 1.8350547179579735e-06,
+      "max_equivariance_defect": 0,
+      "fold_tv": [
+        0.401458137246205,
+        0.4399461912127278,
+        0.43282623618016847
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "persistence",
+      "tv": 0.41339821973737234,
+      "js": 0.14144976344268925,
+      "mae": 0.07516331267952224,
+      "fit_seconds_total": 0.0,
+      "predict_seconds_total": 1.7317943274974823e-06,
+      "max_equivariance_defect": 0,
+      "fold_tv": [
+        0.38974317391792046,
+        0.4458130403591543,
+        0.4035324236586509
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "clr_ridge",
+      "tv": 0.40949710896063396,
+      "js": 0.13373976581986333,
+      "mae": 0.07445401981102436,
+      "fit_seconds_total": 1.1946578720817342,
+      "predict_seconds_total": 0.012080699088983238,
+      "max_equivariance_defect": 0.9314829846813657,
+      "fold_tv": [
+        0.43368054079049695,
+        0.41013851421662634,
+        0.38384949301884846
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "individual_ridge",
+      "tv": 0.3666301093047912,
+      "js": 0.09853323231315753,
+      "mae": 0.06666001987359839,
+      "fit_seconds_total": 0.3041252800030634,
+      "predict_seconds_total": 0.014069095021113753,
+      "max_equivariance_defect": 8.326672684688674e-17,
+      "fold_tv": [
+        0.3504711991775214,
+        0.3909065140435466,
+        0.35763369687953955
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "pooled_ridge",
+      "tv": 0.3702105146439299,
+      "js": 0.10066686186702369,
+      "mae": 0.06731100266253272,
+      "fit_seconds_total": 1.238629720872268,
+      "predict_seconds_total": 0.07163158024195582,
+      "max_equivariance_defect": 8.326672684688674e-17,
+      "fold_tv": [
+        0.34959575570919527,
+        0.3971816914553183,
+        0.36296410535111195
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "full_ridge",
+      "tv": 0.3845489881020646,
+      "js": 0.11050381867597266,
+      "mae": 0.06991799783673902,
+      "fit_seconds_total": 3.7027798810740933,
+      "predict_seconds_total": 0.13975011592265218,
+      "max_equivariance_defect": 0.22796407509985636,
+      "fold_tv": [
+        0.37802607756114853,
+        0.40710985655478443,
+        0.36741826101206326
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "individual_boost",
+      "tv": 0.3532113762831449,
+      "js": 0.0984506260191961,
+      "mae": 0.06422025023329908,
+      "fit_seconds_total": 6.093927985057235,
+      "predict_seconds_total": 0.23101041710469872,
+      "max_equivariance_defect": 1.1102230246251565e-16,
+      "fold_tv": [
+        0.3407451892272146,
+        0.3744730604094216,
+        0.3435913304574754
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "pooled_boost",
+      "tv": 0.349244359414241,
+      "js": 0.09810354348453569,
+      "mae": 0.06349897443895292,
+      "fit_seconds_total": 13.473319599870592,
+      "predict_seconds_total": 0.3042760080425069,
+      "max_equivariance_defect": 1.6653345369377348e-16,
+      "fold_tv": [
+        0.34075280465413144,
+        0.3766416010197448,
+        0.329030175645595
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "full_boost",
+      "tv": 0.36204238537862216,
+      "js": 0.10293211026424018,
+      "mae": 0.06582588825065858,
+      "fit_seconds_total": 33.85890266567003,
+      "predict_seconds_total": 0.40172317204996943,
+      "max_equivariance_defect": 0.4441062859656601,
+      "fold_tv": [
+        0.36830868723431354,
+        0.38450830058374086,
+        0.3318073862865969
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "full_mc16_boost",
+      "tv": 0.38497920185491363,
+      "js": 0.111156290516921,
+      "mae": 0.0699962185190752,
+      "fit_seconds_total": 41.86370681412518,
+      "predict_seconds_total": 6.308150765136816,
+      "max_equivariance_defect": 0.08662977890019598,
+      "fold_tv": [
+        0.3729192805761821,
+        0.3972663230156259,
+        0.3844332510181785
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "augmented_full_boost",
+      "tv": 0.3458650537856357,
+      "js": 0.09405981795234657,
+      "mae": 0.06288455523375194,
+      "fit_seconds_total": 106.18445706507191,
+      "predict_seconds_total": 0.39790187997277826,
+      "max_equivariance_defect": 0.3345582334271428,
+      "fold_tv": [
+        0.34006775735953604,
+        0.36433270018769065,
+        0.33231507047083847
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "mnl",
+      "tv": 0.3617979012264615,
+      "js": 0.0968412312205278,
+      "mae": 0.06578143658662937,
+      "fit_seconds_total": 15.492112492094748,
+      "predict_seconds_total": 0.011583438143134117,
+      "max_equivariance_defect": 4.470348358154297e-08,
+      "fold_tv": [
+        0.3459632388973059,
+        0.38469865901633643,
+        0.3539219069178922
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "dirichlet",
+      "tv": 0.361843748159937,
+      "js": 0.0982068178301406,
+      "mae": 0.06578977239271581,
+      "fit_seconds_total": 6.499223749036901,
+      "predict_seconds_total": 0.03815840114839375,
+      "max_equivariance_defect": 0.21408570557832718,
+      "fold_tv": [
+        0.3408159675591926,
+        0.38840355415111527,
+        0.3554589393366392
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "shared_mlp",
+      "tv": 0.3564239835207284,
+      "js": 0.09832174589335892,
+      "mae": 0.06480436064013245,
+      "fit_seconds_total": 9.612750473082997,
+      "predict_seconds_total": 0.013067255960777402,
+      "max_equivariance_defect": 1.4901161193847656e-07,
+      "fold_tv": [
+        0.3415849400821032,
+        0.3832133648397948,
+        0.34340652233589114
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deepsets",
+      "tv": 0.35923327308989694,
+      "js": 0.10042069814474669,
+      "mae": 0.06531514056179943,
+      "fit_seconds_total": 12.518695070990361,
+      "predict_seconds_total": 0.014813930029049516,
+      "max_equivariance_defect": 1.7881393432617188e-07,
+      "fold_tv": [
+        0.34081066742141997,
+        0.39001658802285294,
+        0.3456908973240471
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "attention",
+      "tv": 0.3646127196927541,
+      "js": 0.10357722244048155,
+      "mae": 0.06629322176231892,
+      "fit_seconds_total": 15.518724863999523,
+      "predict_seconds_total": 0.01930338575039059,
+      "max_equivariance_defect": 2.384185791015625e-07,
+      "fold_tv": [
+        0.3399043335911987,
+        0.39159285404200345,
+        0.3615834583508395
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "uniform",
+      "tv": 0.36220014654914506,
+      "js": 0.09545765284262525,
+      "mae": 0.10348575615689858,
+      "fit_seconds_total": 0.0,
+      "predict_seconds_total": 2.041109837591648e-06,
+      "max_equivariance_defect": 0,
+      "fold_tv": [
+        0.36904289553406217,
+        0.3788549218485648,
+        0.33870262226480824
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "persistence",
+      "tv": 0.291649736190012,
+      "js": 0.08229507362134286,
+      "mae": 0.08332849605428914,
+      "fit_seconds_total": 0.0,
+      "predict_seconds_total": 1.6549602150917053e-06,
+      "max_equivariance_defect": 0,
+      "fold_tv": [
+        0.26300078500252294,
+        0.33447368645432346,
+        0.27747473711318965
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "clr_ridge",
+      "tv": 0.2618597067822556,
+      "js": 0.05432377763297447,
+      "mae": 0.07481705908064447,
+      "fit_seconds_total": 0.03278184193186462,
+      "predict_seconds_total": 0.0014230498345568776,
+      "max_equivariance_defect": 0.9018688839268091,
+      "fold_tv": [
+        0.2734066707927878,
+        0.2583004929194495,
+        0.2538719566345297
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "individual_ridge",
+      "tv": 0.2536222709665469,
+      "js": 0.0507216505196731,
+      "mae": 0.07246350599044192,
+      "fit_seconds_total": 0.027510643121786416,
+      "predict_seconds_total": 0.001532454858534038,
+      "max_equivariance_defect": 1.1102230246251565e-16,
+      "fold_tv": [
+        0.2588218751740723,
+        0.26722739272709534,
+        0.23481754499847277
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "pooled_ridge",
+      "tv": 0.2525533933191952,
+      "js": 0.0503325932968265,
+      "mae": 0.0721581123769129,
+      "fit_seconds_total": 0.04915554786566645,
+      "predict_seconds_total": 0.0029005230171605945,
+      "max_equivariance_defect": 1.1102230246251565e-16,
+      "fold_tv": [
+        0.25881953003480934,
+        0.26617267346723883,
+        0.2326679764555372
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "full_ridge",
+      "tv": 0.26473313289492895,
+      "js": 0.05590251601297479,
+      "mae": 0.0756380379699797,
+      "fit_seconds_total": 0.050372642115689814,
+      "predict_seconds_total": 0.0027856469387188554,
+      "max_equivariance_defect": 0.3800235920503695,
+      "fold_tv": [
+        0.28489888694760757,
+        0.26978064540295527,
+        0.2395198663342241
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "individual_boost",
+      "tv": 0.2721828302110074,
+      "js": 0.05848351123221673,
+      "mae": 0.0777665229174307,
+      "fit_seconds_total": 2.4912172679323703,
+      "predict_seconds_total": 0.01566036103758961,
+      "max_equivariance_defect": 1.1102230246251565e-16,
+      "fold_tv": [
+        0.2854385726432588,
+        0.2757746027973271,
+        0.2553353151924365
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "pooled_boost",
+      "tv": 0.26951799166607,
+      "js": 0.059224331753568026,
+      "mae": 0.07700514047601997,
+      "fit_seconds_total": 3.130611908971332,
+      "predict_seconds_total": 0.01764237612951547,
+      "max_equivariance_defect": 1.1102230246251565e-16,
+      "fold_tv": [
+        0.28685370773298347,
+        0.2804994436186541,
+        0.24120082364657236
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "full_boost",
+      "tv": 0.2586246744264501,
+      "js": 0.05609525443463051,
+      "mae": 0.07389276412184288,
+      "fit_seconds_total": 4.554045019904152,
+      "predict_seconds_total": 0.018457908765412867,
+      "max_equivariance_defect": 0.269111975717053,
+      "fold_tv": [
+        0.27639455210324154,
+        0.26334738468191465,
+        0.23613208649419395
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "full_mc16_boost",
+      "tv": 0.2497383861538247,
+      "js": 0.05235406341899966,
+      "mae": 0.07135382461537848,
+      "fit_seconds_total": 4.934161365148611,
+      "predict_seconds_total": 0.25551930314395577,
+      "max_equivariance_defect": 0.07673747431379052,
+      "fold_tv": [
+        0.2589924179322492,
+        0.26876615441292934,
+        0.2214565861162955
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "augmented_full_boost",
+      "tv": 0.25645980668748675,
+      "js": 0.053047610227951195,
+      "mae": 0.07327423048213907,
+      "fit_seconds_total": 6.024880199809559,
+      "predict_seconds_total": 0.016873494256287813,
+      "max_equivariance_defect": 0.20027172441646662,
+      "fold_tv": [
+        0.2700459760252673,
+        0.2622885504298638,
+        0.2370448936073292
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "mnl",
+      "tv": 0.25465663419423995,
+      "js": 0.05141109170772262,
+      "mae": 0.07275903834121143,
+      "fit_seconds_total": 8.317399450810626,
+      "predict_seconds_total": 0.0018737558275461197,
+      "max_equivariance_defect": 5.960464477539063e-08,
+      "fold_tv": [
+        0.2610308596766142,
+        0.26897431821498996,
+        0.23396472469111587
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "dirichlet",
+      "tv": 0.25852659975269354,
+      "js": 0.05261871779417219,
+      "mae": 0.07386474278648385,
+      "fit_seconds_total": 2.051393223926425,
+      "predict_seconds_total": 0.0023125511361286044,
+      "max_equivariance_defect": 0.2530527301132679,
+      "fold_tv": [
+        0.2690591478584093,
+        0.2724201867284038,
+        0.23410046467126736
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "shared_mlp",
+      "tv": 0.24897701927205196,
+      "js": 0.049286305092444395,
+      "mae": 0.07113629122058628,
+      "fit_seconds_total": 2.349660078063607,
+      "predict_seconds_total": 0.0037651751190423965,
+      "max_equivariance_defect": 5.960464477539063e-08,
+      "fold_tv": [
+        0.25224152096661223,
+        0.2610544367791566,
+        0.23363510007038713
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deepsets",
+      "tv": 0.25434477421372725,
+      "js": 0.050995299397861044,
+      "mae": 0.07266993548963635,
+      "fit_seconds_total": 2.7287655561231077,
+      "predict_seconds_total": 0.004479620954953134,
+      "max_equivariance_defect": 5.960464477539063e-08,
+      "fold_tv": [
+        0.25397758641546325,
+        0.2755585441913861,
+        0.23349819203433234
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "attention",
+      "tv": 0.25499302924181966,
+      "js": 0.05140727078533668,
+      "mae": 0.07285515121194848,
+      "fit_seconds_total": 4.272292695939541,
+      "predict_seconds_total": 0.007421400863677263,
+      "max_equivariance_defect": 8.940696716308594e-08,
+      "fold_tv": [
+        0.26237692136703955,
+        0.26517992634104476,
+        0.23742224001737475
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "uniform",
+      "tv": 0.5629714559499424,
+      "js": 0.2626266996552393,
+      "mae": 0.16084898741426923,
+      "fit_seconds_total": 0.0,
+      "predict_seconds_total": 1.737847924232483e-06,
+      "max_equivariance_defect": 0,
+      "fold_tv": [
+        0.5603890601115635,
+        0.559778956508058,
+        0.5687463512302052
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "persistence",
+      "tv": 0.06771927317227142,
+      "js": 0.008916565482330554,
+      "mae": 0.01934836376350612,
+      "fit_seconds_total": 0.0,
+      "predict_seconds_total": 1.4458782970905304e-06,
+      "max_equivariance_defect": 0,
+      "fold_tv": [
+        0.06598419696374928,
+        0.06773386312602572,
+        0.06943975942703925
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "clr_ridge",
+      "tv": 0.32977617621658495,
+      "js": 0.10630973092721041,
+      "mae": 0.09422176463330997,
+      "fit_seconds_total": 0.24837700207717717,
+      "predict_seconds_total": 0.008125447784550488,
+      "max_equivariance_defect": 0.8786239468832403,
+      "fold_tv": [
+        0.335800931320173,
+        0.3292758148206187,
+        0.324251782508963
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "individual_ridge",
+      "tv": 0.07811608959390327,
+      "js": 0.015064423454141268,
+      "mae": 0.02231888274111522,
+      "fit_seconds_total": 0.2720753379398957,
+      "predict_seconds_total": 0.009902154677547514,
+      "max_equivariance_defect": 2.220446049250313e-16,
+      "fold_tv": [
+        0.0771069712486206,
+        0.07799120270582911,
+        0.0792500948272601
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "pooled_ridge",
+      "tv": 0.07811608974839622,
+      "js": 0.015064423529789277,
+      "mae": 0.022318882785256063,
+      "fit_seconds_total": 1.1541711243335158,
+      "predict_seconds_total": 0.051294994191266596,
+      "max_equivariance_defect": 2.220446049250313e-16,
+      "fold_tv": [
+        0.07710697141922815,
+        0.07799120286946928,
+        0.0792500949564912
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "full_ridge",
+      "tv": 0.07832880923302178,
+      "js": 0.015137991121574447,
+      "mae": 0.022379659780863363,
+      "fit_seconds_total": 1.625190714839846,
+      "predict_seconds_total": 0.04905502696055919,
+      "max_equivariance_defect": 0.012487466616364407,
+      "fold_tv": [
+        0.07718594442874085,
+        0.07818287285781077,
+        0.0796176104125137
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "individual_boost",
+      "tv": 0.07030258024690042,
+      "js": 0.01040623900993092,
+      "mae": 0.0200864514991144,
+      "fit_seconds_total": 5.137347273994237,
+      "predict_seconds_total": 0.16653278504963964,
+      "max_equivariance_defect": 3.3306690738754696e-16,
+      "fold_tv": [
+        0.07011659104100158,
+        0.07119250763398706,
+        0.06959864206571259
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "pooled_boost",
+      "tv": 0.07097005415235003,
+      "js": 0.010670906005320242,
+      "mae": 0.020277158329242862,
+      "fit_seconds_total": 12.067429243936203,
+      "predict_seconds_total": 0.20050474221352488,
+      "max_equivariance_defect": 4.440892098500626e-16,
+      "fold_tv": [
+        0.0714289396085956,
+        0.07110582390047951,
+        0.07037539894797497
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "full_boost",
+      "tv": 0.07076355926187752,
+      "js": 0.010651149656740596,
+      "mae": 0.020218159789107862,
+      "fit_seconds_total": 18.99315150512848,
+      "predict_seconds_total": 0.19697077595628798,
+      "max_equivariance_defect": 0.12487821828286316,
+      "fold_tv": [
+        0.07177366108054814,
+        0.07095980065994983,
+        0.06955721604513457
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "full_mc16_boost",
+      "tv": 0.08638061133280178,
+      "js": 0.018900147469615672,
+      "mae": 0.024680174666514797,
+      "fit_seconds_total": 21.771868237876333,
+      "predict_seconds_total": 2.8010860780486837,
+      "max_equivariance_defect": 0.0384569630306022,
+      "fold_tv": [
+        0.0851775837216695,
+        0.08602698089013101,
+        0.08793726938660484
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "augmented_full_boost",
+      "tv": 0.07074822622269887,
+      "js": 0.01059173436884939,
+      "mae": 0.02021377892077111,
+      "fit_seconds_total": 62.69112231885083,
+      "predict_seconds_total": 0.22530725796241313,
+      "max_equivariance_defect": 0.07743287898852469,
+      "fold_tv": [
+        0.07102893938281908,
+        0.07050690759709267,
+        0.07070883168818488
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "mnl",
+      "tv": 0.17173060335554985,
+      "js": 0.05744576134247632,
+      "mae": 0.049065886673014245,
+      "fit_seconds_total": 26.51936491485685,
+      "predict_seconds_total": 0.008264723350293934,
+      "max_equivariance_defect": 1.7881393432617188e-07,
+      "fold_tv": [
+        0.17320186391769085,
+        0.16999034434252777,
+        0.17199960180643092
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "dirichlet",
+      "tv": 0.10303446547543385,
+      "js": 0.02291070225575886,
+      "mae": 0.029438418707266815,
+      "fit_seconds_total": 49.602640472818166,
+      "predict_seconds_total": 0.00922897004056722,
+      "max_equivariance_defect": 0.23090457916259766,
+      "fold_tv": [
+        0.10801870512736034,
+        0.1014005160910979,
+        0.09968417520784334
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "shared_mlp",
+      "tv": 0.07436360411901763,
+      "js": 0.010872035941881087,
+      "mae": 0.021246744034005036,
+      "fit_seconds_total": 48.29893164616078,
+      "predict_seconds_total": 0.010230765910819173,
+      "max_equivariance_defect": 2.384185791015625e-07,
+      "fold_tv": [
+        0.07697498603372688,
+        0.07298241095048257,
+        0.07313341537284343
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deepsets",
+      "tv": 0.07321056814396708,
+      "js": 0.010630760981371234,
+      "mae": 0.020917305183990598,
+      "fit_seconds_total": 40.92920330283232,
+      "predict_seconds_total": 0.011528476141393185,
+      "max_equivariance_defect": 2.980232238769531e-07,
+      "fold_tv": [
+        0.0760854659877403,
+        0.0714269067616576,
+        0.07211933168250335
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "attention",
+      "tv": 0.07557261363108952,
+      "js": 0.010938861548087781,
+      "mae": 0.021592175323168438,
+      "fit_seconds_total": 50.569486662279814,
+      "predict_seconds_total": 0.014669555821456015,
+      "max_equivariance_defect": 4.76837158203125e-07,
+      "fold_tv": [
+        0.07807625873025477,
+        0.0738655951246714,
+        0.07477598703834241
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "dataset": "orange",
+      "a": "pooled_boost",
+      "b": "individual_boost",
+      "mean": -0.003967016868903881,
+      "interval95": [
+        -0.016567760592705594,
+        0.009923127190380465
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "full_mc16_boost",
+      "b": "full_boost",
+      "mean": 0.022936816476291484,
+      "interval95": [
+        0.005084950422943079,
+        0.04006810049659077
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "augmented_full_boost",
+      "b": "full_boost",
+      "mean": -0.01617733159298646,
+      "interval95": [
+        -0.025403217390806705,
+        -0.007287716818200174
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "deepsets",
+      "b": "shared_mlp",
+      "mean": 0.0028092895691684606,
+      "interval95": [
+        -0.0019473787498724535,
+        0.0065279695398549895
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "attention",
+      "b": "deepsets",
+      "mean": 0.00537944660285721,
+      "interval95": [
+        -0.000411954133900215,
+        0.011870002655907432
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "uniform",
+      "b": "persistence",
+      "mean": 0.01138499238622306,
+      "interval95": [
+        -0.01566759433685673,
+        0.03999141695173521
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "clr_ridge",
+      "b": "persistence",
+      "mean": -0.003901110776738366,
+      "interval95": [
+        -0.04730187719084986,
+        0.04301579704517738
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "individual_ridge",
+      "b": "persistence",
+      "mean": -0.04676811043258114,
+      "interval95": [
+        -0.07466480073728138,
+        -0.01503143318064597
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "pooled_ridge",
+      "b": "persistence",
+      "mean": -0.04318770509344241,
+      "interval95": [
+        -0.07013491863644793,
+        -0.012701410019258348
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "full_ridge",
+      "b": "persistence",
+      "mean": -0.0288492316353077,
+      "interval95": [
+        -0.05669730928953448,
+        0.001183368693171431
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "individual_boost",
+      "b": "persistence",
+      "mean": -0.06018684345422744,
+      "interval95": [
+        -0.0917708603681372,
+        -0.026072791575885122
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "pooled_boost",
+      "b": "persistence",
+      "mean": -0.0641538603231313,
+      "interval95": [
+        -0.09846392618309754,
+        -0.02579337508781184
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "full_boost",
+      "b": "persistence",
+      "mean": -0.051355834358750165,
+      "interval95": [
+        -0.08145084686324164,
+        -0.017972499746216408
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "full_mc16_boost",
+      "b": "persistence",
+      "mean": -0.02841901788245868,
+      "interval95": [
+        -0.05245686295240725,
+        -0.002032795394437489
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "augmented_full_boost",
+      "b": "persistence",
+      "mean": -0.06753316595173661,
+      "interval95": [
+        -0.09761838231976572,
+        -0.03590178548460985
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "mnl",
+      "b": "persistence",
+      "mean": -0.05160031851091082,
+      "interval95": [
+        -0.07810626975053798,
+        -0.021806830414469208
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "dirichlet",
+      "b": "persistence",
+      "mean": -0.05155447157743534,
+      "interval95": [
+        -0.07552350932848756,
+        -0.024809235273042973
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "shared_mlp",
+      "b": "persistence",
+      "mean": -0.056974236216643895,
+      "interval95": [
+        -0.08503100326428817,
+        -0.024556364024385546
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "deepsets",
+      "b": "persistence",
+      "mean": -0.054164946647475426,
+      "interval95": [
+        -0.08307341378862045,
+        -0.0209784475485156
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "attention",
+      "b": "persistence",
+      "mean": -0.04878550004461823,
+      "interval95": [
+        -0.07882296916611349,
+        -0.014451797810098187
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "pooled_boost",
+      "b": "individual_boost",
+      "mean": -0.0026648385449374997,
+      "interval95": [
+        -0.014207158688030715,
+        0.009056852583086326
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "full_mc16_boost",
+      "b": "full_boost",
+      "mean": -0.008886288272625342,
+      "interval95": [
+        -0.018640237325683335,
+        0.0004655090784215999
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "augmented_full_boost",
+      "b": "full_boost",
+      "mean": -0.002164867738963288,
+      "interval95": [
+        -0.015507533427230706,
+        0.01061170015763902
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "deepsets",
+      "b": "shared_mlp",
+      "mean": 0.0053677549416752636,
+      "interval95": [
+        0.0018084736215590019,
+        0.008915546983982954
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "attention",
+      "b": "deepsets",
+      "mean": 0.0006482550280924676,
+      "interval95": [
+        -0.00503676589808157,
+        0.006554229311024228
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "uniform",
+      "b": "persistence",
+      "mean": 0.07055041035913302,
+      "interval95": [
+        0.037513956986249215,
+        0.10166767264505941
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "clr_ridge",
+      "b": "persistence",
+      "mean": -0.029790029407756356,
+      "interval95": [
+        -0.0597530480063338,
+        5.667832433993585e-05
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "individual_ridge",
+      "b": "persistence",
+      "mean": -0.03802746522346521,
+      "interval95": [
+        -0.06651248369987954,
+        -0.009471975997828746
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "pooled_ridge",
+      "b": "persistence",
+      "mean": -0.03909634287081688,
+      "interval95": [
+        -0.06743444015846893,
+        -0.010728397389524547
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "full_ridge",
+      "b": "persistence",
+      "mean": -0.026916603295083056,
+      "interval95": [
+        -0.057676294325152616,
+        0.0035238300293156397
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "individual_boost",
+      "b": "persistence",
+      "mean": -0.01946690597900456,
+      "interval95": [
+        -0.05162066576795556,
+        0.011218027228635517
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "pooled_boost",
+      "b": "persistence",
+      "mean": -0.022131744523942065,
+      "interval95": [
+        -0.05217614726878319,
+        0.00694384589846614
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "full_boost",
+      "b": "persistence",
+      "mean": -0.033025061763561965,
+      "interval95": [
+        -0.06319537837563957,
+        -0.003177788699109194
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "full_mc16_boost",
+      "b": "persistence",
+      "mean": -0.041911350036187296,
+      "interval95": [
+        -0.06914674412018978,
+        -0.014577281730939534
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "augmented_full_boost",
+      "b": "persistence",
+      "mean": -0.035189929502525245,
+      "interval95": [
+        -0.06579594544090345,
+        -0.004782420593173157
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "mnl",
+      "b": "persistence",
+      "mean": -0.036993101995772014,
+      "interval95": [
+        -0.06510496796272813,
+        -0.009670002992313478
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "dirichlet",
+      "b": "persistence",
+      "mean": -0.03312313643731852,
+      "interval95": [
+        -0.06266944639042174,
+        -0.00544762849460115
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "shared_mlp",
+      "b": "persistence",
+      "mean": -0.04267271691796005,
+      "interval95": [
+        -0.07096998409743017,
+        -0.014606817650627803
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "deepsets",
+      "b": "persistence",
+      "mean": -0.03730496197628478,
+      "interval95": [
+        -0.06440257039788941,
+        -0.01128657280362487
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "attention",
+      "b": "persistence",
+      "mean": -0.036656706948192314,
+      "interval95": [
+        -0.06634292445998696,
+        -0.006350270543216372
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "pooled_boost",
+      "b": "individual_boost",
+      "mean": 0.0006674739054496121,
+      "interval95": [
+        -0.00045820158259383904,
+        0.0016224691993121927
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "full_mc16_boost",
+      "b": "full_boost",
+      "mean": 0.015617052070924271,
+      "interval95": [
+        0.012267784651840138,
+        0.018906709706332476
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "augmented_full_boost",
+      "b": "full_boost",
+      "mean": -1.533303917863703e-05,
+      "interval95": [
+        -0.001078197760404867,
+        0.0010611886251009396
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "deepsets",
+      "b": "shared_mlp",
+      "mean": -0.0011530359750505435,
+      "interval95": [
+        -0.0020042061945817202,
+        -0.0003726890105433575
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "attention",
+      "b": "deepsets",
+      "mean": 0.0023620454871224397,
+      "interval95": [
+        0.001013972990051149,
+        0.0038468048604620975
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "uniform",
+      "b": "persistence",
+      "mean": 0.49525218277767086,
+      "interval95": [
+        0.4766457521317914,
+        0.5143006156403386
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "clr_ridge",
+      "b": "persistence",
+      "mean": 0.2620569030443135,
+      "interval95": [
+        0.24321724223996152,
+        0.28223939444877266
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "individual_ridge",
+      "b": "persistence",
+      "mean": 0.010396816421631849,
+      "interval95": [
+        0.009002189272337247,
+        0.011775751291349236
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "pooled_ridge",
+      "b": "persistence",
+      "mean": 0.010396816576124792,
+      "interval95": [
+        0.009002189549110492,
+        0.011775751499730907
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "full_ridge",
+      "b": "persistence",
+      "mean": 0.01060953606075035,
+      "interval95": [
+        0.009192828476751829,
+        0.012012244939924381
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "individual_boost",
+      "b": "persistence",
+      "mean": 0.002583307074628987,
+      "interval95": [
+        -0.00038473585972246285,
+        0.0058598610058603826
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "pooled_boost",
+      "b": "persistence",
+      "mean": 0.0032507809800785994,
+      "interval95": [
+        0.0006804551614352712,
+        0.006051309716928201
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "full_boost",
+      "b": "persistence",
+      "mean": 0.0030442860896060923,
+      "interval95": [
+        0.00036957316361801323,
+        0.005857281234913422
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "full_mc16_boost",
+      "b": "persistence",
+      "mean": 0.018661338160530363,
+      "interval95": [
+        0.016498523073044054,
+        0.020607881260302982
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "augmented_full_boost",
+      "b": "persistence",
+      "mean": 0.0030289530504274556,
+      "interval95": [
+        0.0006162102057360331,
+        0.005769720086684111
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "mnl",
+      "b": "persistence",
+      "mean": 0.10401133018327842,
+      "interval95": [
+        0.09716310429051538,
+        0.11083645157323753
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "dirichlet",
+      "b": "persistence",
+      "mean": 0.035315192303162435,
+      "interval95": [
+        0.031200415903428622,
+        0.03906617128756708
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "shared_mlp",
+      "b": "persistence",
+      "mean": 0.006644330946746206,
+      "interval95": [
+        0.002708175171135347,
+        0.010680657230337206
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "deepsets",
+      "b": "persistence",
+      "mean": 0.005491294971695661,
+      "interval95": [
+        0.001674667034838525,
+        0.0095737028179569
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "attention",
+      "b": "persistence",
+      "mean": 0.007853340458818102,
+      "interval95": [
+        0.0035101081805955997,
+        0.012498979217375913
+      ]
+    }
+  ]
+}

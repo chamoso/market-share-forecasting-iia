@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/cran/bayesm/453ae30857cf09a0c537f4deab64ed193493c8c9/data/orangeJuice.rda",
+  "commit": "453ae30857cf09a0c537f4deab64ed193493c8c9",
+  "sha256": "f1de7b212ee2503f719c54868eeecaa0bde477b7984cfaeeccf831c7dc96d4d3",
+  "retrieved_date": "2026-09-16",
+  "documentation_url": "https://raw.githubusercontent.com/cran/bayesm/453ae30857cf09a0c537f4deab64ed193493c8c9/man/orangeJuice.Rd",
+  "package_metadata_url": "https://raw.githubusercontent.com/cran/bayesm/453ae30857cf09a0c537f4deab64ed193493c8c9/DESCRIPTION",
+  "redistribution_note": "Package metadata is archived; verify any underlying dataset-specific rights before public redistribution."
+}

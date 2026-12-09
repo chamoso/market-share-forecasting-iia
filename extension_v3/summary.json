@@ -1,0 +1,6933 @@
+{
+  "results": [
+    {
+      "dataset": "orange",
+      "model": "persistence",
+      "tv": 0.4133982196148295,
+      "fold_tv": [
+        0.3897431737431957,
+        0.44581304025359886,
+        0.4035324235720156
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_shared",
+      "tv": 0.35664200477664704,
+      "fold_tv": [
+        0.3365804897854679,
+        0.38651540725388955,
+        0.3457543167246866
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_context",
+      "tv": 0.36013260403054,
+      "fold_tv": [
+        0.34100401293934507,
+        0.3903765933744053,
+        0.34788966484411776
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared",
+      "tv": 0.33347736857930105,
+      "fold_tv": [
+        0.30309793064278195,
+        0.35404789924625724,
+        0.3430836732936118
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context",
+      "tv": 0.3335186718169195,
+      "fold_tv": [
+        0.30595212221506796,
+        0.3528327482914164,
+        0.3415498159474337
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps6",
+      "tv": 0.33357629699482894,
+      "fold_tv": [
+        0.30599759410768246,
+        0.3528812877159861,
+        0.3416296004344857
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps2",
+      "tv": 0.3333545536319524,
+      "fold_tv": [
+        0.30687106291252764,
+        0.35263778323734574,
+        0.34030008251797284
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_maskaug",
+      "tv": 0.33062003790629935,
+      "fold_tv": [
+        0.30038009081702916,
+        0.35162845547192606,
+        0.33961911011423296
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "blend_context",
+      "tv": 0.3329661980370593,
+      "fold_tv": [
+        0.3055447723522797,
+        0.3516163561752954,
+        0.3415498159474337
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l1",
+      "tv": 0.3644734159749089,
+      "fold_tv": [
+        0.3533669248910356,
+        0.392558894874732,
+        0.34623108633446886
+      ],
+      "n_parameters": [
+        10309
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l2",
+      "tv": 0.36193797560415014,
+      "fold_tv": [
+        0.3369542238294067,
+        0.39470716231939645,
+        0.3530691943160712
+      ],
+      "n_parameters": [
+        15785
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared_capacity",
+      "tv": 0.33193985997510633,
+      "fold_tv": [
+        0.30748397065428534,
+        0.3503571616178176,
+        0.3377079178415459
+      ],
+      "n_parameters": [
+        3711
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "balzer_dirichlet_boost",
+      "tv": 0.3721246506549568,
+      "fold_tv": [
+        0.3580170497868129,
+        0.40165177358432047,
+        0.3554559187839215
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_uniform",
+      "tv": 0.4247832121235954,
+      "fold_tv": [
+        0.40145813724620494,
+        0.4399461912127278,
+        0.4328262361801684
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_clr_ridge",
+      "tv": 0.40949710896063396,
+      "fold_tv": [
+        0.43368054079049695,
+        0.41013851421662634,
+        0.38384949301884846
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_ridge",
+      "tv": 0.3666301093047912,
+      "fold_tv": [
+        0.3504711991775214,
+        0.3909065140435466,
+        0.3576336968795396
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_ridge",
+      "tv": 0.3702105146439299,
+      "fold_tv": [
+        0.3495957557091952,
+        0.39718169145531823,
+        0.362964105351112
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_ridge",
+      "tv": 0.3845489881020646,
+      "fold_tv": [
+        0.3780260775611485,
+        0.4071098565547845,
+        0.36741826101206326
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_boost",
+      "tv": 0.3532113762831449,
+      "fold_tv": [
+        0.3407451892272146,
+        0.3744730604094216,
+        0.3435913304574754
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_boost",
+      "tv": 0.349244359414241,
+      "fold_tv": [
+        0.3407528046541315,
+        0.3766416010197449,
+        0.32903017564559495
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_boost",
+      "tv": 0.36204238537862216,
+      "fold_tv": [
+        0.36830868723431354,
+        0.38450830058374086,
+        0.3318073862865969
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_mc16_boost",
+      "tv": 0.38497920185491363,
+      "fold_tv": [
+        0.3729192805761821,
+        0.3972663230156259,
+        0.3844332510181785
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_augmented_full_boost",
+      "tv": 0.3458650537856357,
+      "fold_tv": [
+        0.340067757359536,
+        0.3643327001876906,
+        0.3323150704708384
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_mnl",
+      "tv": 0.3617979012264615,
+      "fold_tv": [
+        0.3459632388973059,
+        0.38469865901633643,
+        0.3539219069178922
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_dirichlet",
+      "tv": 0.361843748159937,
+      "fold_tv": [
+        0.3408159675591925,
+        0.3884035541511152,
+        0.35545893933663913
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_shared_mlp",
+      "tv": 0.3564239835207284,
+      "fold_tv": [
+        0.3415849400821032,
+        0.38321336483979473,
+        0.3434065223358912
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_deepsets",
+      "tv": 0.35923327308989694,
+      "fold_tv": [
+        0.34081066742142,
+        0.39001658802285294,
+        0.3456908973240472
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_attention",
+      "tv": 0.3646127196927541,
+      "fold_tv": [
+        0.33990433359119876,
+        0.3915928540420034,
+        0.36158345835083955
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "persistence",
+      "tv": 0.2916497363109251,
+      "fold_tv": [
+        0.26300078517709025,
+        0.33447368689836643,
+        0.27747473685731877
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_shared",
+      "tv": 0.252981139698579,
+      "fold_tv": [
+        0.2625017484165348,
+        0.2613270819317043,
+        0.23511458874749794
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_context",
+      "tv": 0.25358756892847706,
+      "fold_tv": [
+        0.2549597083283652,
+        0.27203305520047594,
+        0.23376994325659003
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared",
+      "tv": 0.25685639420414424,
+      "fold_tv": [
+        0.2599009995088995,
+        0.2897668863285561,
+        0.22090129677497714
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context",
+      "tv": 0.25486260939119154,
+      "fold_tv": [
+        0.25870926921940124,
+        0.2872960229521478,
+        0.2185825360020255
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps6",
+      "tv": 0.25414207630224267,
+      "fold_tv": [
+        0.2561331385058402,
+        0.2876078907770998,
+        0.21868519962378807
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps2",
+      "tv": 0.25657416776016934,
+      "fold_tv": [
+        0.26256462012506315,
+        0.28565113199716374,
+        0.22150675115828103
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_maskaug",
+      "tv": 0.2594560440460773,
+      "fold_tv": [
+        0.2608447206304821,
+        0.28824350808202254,
+        0.22927990342572738
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "blend_context",
+      "tv": 0.2512853807631867,
+      "fold_tv": [
+        0.2479775833353868,
+        0.2872960229521478,
+        0.2185825360020255
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l1",
+      "tv": 0.25275370984733136,
+      "fold_tv": [
+        0.25793201989988435,
+        0.2642281831600101,
+        0.23610092648209965
+      ],
+      "n_parameters": [
+        10181
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l2",
+      "tv": 0.2560055813722549,
+      "fold_tv": [
+        0.2599555009985533,
+        0.26695571919161903,
+        0.2411055239265924
+      ],
+      "n_parameters": [
+        15657
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared_capacity",
+      "tv": 0.25123766388389324,
+      "fold_tv": [
+        0.2602890124386113,
+        0.2762592322554211,
+        0.21716474695764734
+      ],
+      "n_parameters": [
+        3583
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "balzer_dirichlet_boost",
+      "tv": 0.25642340093144816,
+      "fold_tv": [
+        0.27139528740148616,
+        0.25831564526320083,
+        0.23955927012965753
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_uniform",
+      "tv": 0.36220014654914506,
+      "fold_tv": [
+        0.3690428955340622,
+        0.37885492184856473,
+        0.33870262226480824
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_clr_ridge",
+      "tv": 0.2618597067822556,
+      "fold_tv": [
+        0.2734066707927878,
+        0.2583004929194495,
+        0.2538719566345297
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_ridge",
+      "tv": 0.2536222709665469,
+      "fold_tv": [
+        0.2588218751740723,
+        0.26722739272709534,
+        0.23481754499847277
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_ridge",
+      "tv": 0.2525533933191952,
+      "fold_tv": [
+        0.2588195300348094,
+        0.26617267346723883,
+        0.2326679764555372
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_ridge",
+      "tv": 0.26473313289492895,
+      "fold_tv": [
+        0.28489888694760757,
+        0.26978064540295527,
+        0.23951986633422406
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_boost",
+      "tv": 0.2721828302110074,
+      "fold_tv": [
+        0.2854385726432588,
+        0.2757746027973271,
+        0.25533531519243646
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_boost",
+      "tv": 0.26951799166607,
+      "fold_tv": [
+        0.28685370773298347,
+        0.28049944361865403,
+        0.24120082364657236
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_boost",
+      "tv": 0.2586246744264501,
+      "fold_tv": [
+        0.27639455210324154,
+        0.2633473846819146,
+        0.23613208649419398
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_mc16_boost",
+      "tv": 0.2497383861538247,
+      "fold_tv": [
+        0.25899241793224925,
+        0.2687661544129294,
+        0.22145658611629554
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_augmented_full_boost",
+      "tv": 0.25645980668748675,
+      "fold_tv": [
+        0.2700459760252673,
+        0.26228855042986376,
+        0.23704489360732922
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_mnl",
+      "tv": 0.25465663419423995,
+      "fold_tv": [
+        0.2610308596766142,
+        0.26897431821498996,
+        0.23396472469111584
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_dirichlet",
+      "tv": 0.25852659975269354,
+      "fold_tv": [
+        0.26905914785840934,
+        0.2724201867284038,
+        0.23410046467126736
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_shared_mlp",
+      "tv": 0.24897701927205196,
+      "fold_tv": [
+        0.25224152096661223,
+        0.2610544367791565,
+        0.23363510007038713
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_deepsets",
+      "tv": 0.25434477421372725,
+      "fold_tv": [
+        0.25397758641546325,
+        0.2755585441913861,
+        0.23349819203433234
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_attention",
+      "tv": 0.25499302924181966,
+      "fold_tv": [
+        0.2623769213670396,
+        0.26517992634104476,
+        0.23742224001737475
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "persistence",
+      "tv": 0.06771927318751655,
+      "fold_tv": [
+        0.06598419705448358,
+        0.06773386316115136,
+        0.06943975934691471
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_shared",
+      "tv": 0.07361745273883466,
+      "fold_tv": [
+        0.07531339431587825,
+        0.07248984579191076,
+        0.07304911810871498
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_context",
+      "tv": 0.07272292461650011,
+      "fold_tv": [
+        0.07523547431331433,
+        0.07164546247241038,
+        0.07128783706377563
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared",
+      "tv": 0.06810036988941662,
+      "fold_tv": [
+        0.06638831884332873,
+        0.06776606314210322,
+        0.07014672768281789
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context",
+      "tv": 0.06800997418139809,
+      "fold_tv": [
+        0.06610680177080254,
+        0.06776468690347319,
+        0.07015843386991853
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps6",
+      "tv": 0.067923597198257,
+      "fold_tv": [
+        0.06596731065121521,
+        0.06762138359288923,
+        0.07018209735066655
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps2",
+      "tv": 0.07418078867265969,
+      "fold_tv": [
+        0.07743163749046769,
+        0.07396701553063534,
+        0.07114371299687607
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_maskaug",
+      "tv": 0.06817925323922149,
+      "fold_tv": [
+        0.06650665686835837,
+        0.06775535346247319,
+        0.07027574938683291
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "blend_context",
+      "tv": 0.06757352671358495,
+      "fold_tv": [
+        0.06598037840478083,
+        0.06774170032101925,
+        0.06899850141495477
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l1",
+      "tv": 0.07333315853226348,
+      "fold_tv": [
+        0.07426755229416451,
+        0.07286259285332622,
+        0.07286933044929972
+      ],
+      "n_parameters": [
+        10213
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l2",
+      "tv": 0.07448144472637934,
+      "fold_tv": [
+        0.07779423351015971,
+        0.07351019606539173,
+        0.0721399046035866
+      ],
+      "n_parameters": [
+        15689
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared_capacity",
+      "tv": 0.06834083897064311,
+      "fold_tv": [
+        0.06683306205602574,
+        0.06813528219339711,
+        0.07005417266250645
+      ],
+      "n_parameters": [
+        3615
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "balzer_dirichlet_boost",
+      "tv": 0.16283844759460409,
+      "fold_tv": [
+        0.16682170828632822,
+        0.16052504422207664,
+        0.16116859027540734
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_uniform",
+      "tv": 0.5629714559499424,
+      "fold_tv": [
+        0.5603890601115635,
+        0.559778956508058,
+        0.5687463512302052
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_clr_ridge",
+      "tv": 0.32977617621658495,
+      "fold_tv": [
+        0.33580093132017297,
+        0.3292758148206187,
+        0.324251782508963
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_ridge",
+      "tv": 0.07811608959390327,
+      "fold_tv": [
+        0.0771069712486206,
+        0.07799120270582911,
+        0.0792500948272601
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_ridge",
+      "tv": 0.07811608974839622,
+      "fold_tv": [
+        0.07710697141922815,
+        0.07799120286946928,
+        0.0792500949564912
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_ridge",
+      "tv": 0.07832880923302178,
+      "fold_tv": [
+        0.07718594442874085,
+        0.07818287285781077,
+        0.0796176104125137
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_boost",
+      "tv": 0.07030258024690042,
+      "fold_tv": [
+        0.07011659104100158,
+        0.07119250763398706,
+        0.06959864206571259
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_boost",
+      "tv": 0.07097005415235003,
+      "fold_tv": [
+        0.0714289396085956,
+        0.07110582390047951,
+        0.07037539894797497
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_boost",
+      "tv": 0.07076355926187752,
+      "fold_tv": [
+        0.07177366108054814,
+        0.07095980065994983,
+        0.06955721604513457
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_mc16_boost",
+      "tv": 0.08638061133280178,
+      "fold_tv": [
+        0.0851775837216695,
+        0.08602698089013101,
+        0.08793726938660483
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_augmented_full_boost",
+      "tv": 0.07074822622269887,
+      "fold_tv": [
+        0.07102893938281907,
+        0.07050690759709267,
+        0.0707088316881849
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_mnl",
+      "tv": 0.17173060335554985,
+      "fold_tv": [
+        0.17320186391769085,
+        0.1699903443425278,
+        0.1719996018064309
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_dirichlet",
+      "tv": 0.10303446547543385,
+      "fold_tv": [
+        0.10801870512736034,
+        0.10140051609109792,
+        0.09968417520784333
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_shared_mlp",
+      "tv": 0.07436360411901763,
+      "fold_tv": [
+        0.07697498603372689,
+        0.07298241095048257,
+        0.07313341537284343
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_deepsets",
+      "tv": 0.07321056814396708,
+      "fold_tv": [
+        0.07608546598774031,
+        0.0714269067616576,
+        0.07211933168250335
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_attention",
+      "tv": 0.07557261363108952,
+      "fold_tv": [
+        0.07807625873025477,
+        0.07386559512467139,
+        0.0747759870383424
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "persistence",
+      "tv": 0.07798453872802283,
+      "fold_tv": [
+        0.07798453872802283
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_shared",
+      "tv": 0.0772741976181143,
+      "fold_tv": [
+        0.0772741976181143
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_context",
+      "tv": 0.0773981916120777,
+      "fold_tv": [
+        0.0773981916120777
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared",
+      "tv": 0.07797178086540885,
+      "fold_tv": [
+        0.07797178086540885
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context",
+      "tv": 0.07784075799210499,
+      "fold_tv": [
+        0.07784075799210499
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps6",
+      "tv": 0.07781610527646975,
+      "fold_tv": [
+        0.07781610527646975
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps2",
+      "tv": 0.07798503332481575,
+      "fold_tv": [
+        0.07798503332481575
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_maskaug",
+      "tv": 0.07816529011229148,
+      "fold_tv": [
+        0.07816529011229148
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "blend_context",
+      "tv": 0.07680570129046813,
+      "fold_tv": [
+        0.07680570129046813
+      ],
+      "n_parameters": []
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l1",
+      "tv": 0.07815355789103301,
+      "fold_tv": [
+        0.07815355789103301
+      ],
+      "n_parameters": [
+        10213
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l2",
+      "tv": 0.0782710055034167,
+      "fold_tv": [
+        0.0782710055034167
+      ],
+      "n_parameters": [
+        15689
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared_capacity",
+      "tv": 0.07751349052258875,
+      "fold_tv": [
+        0.07751349052258875
+      ],
+      "n_parameters": [
+        3615
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "balzer_dirichlet_boost",
+      "tv": 0.1609314779306026,
+      "fold_tv": [
+        0.1609314779306026
+      ],
+      "n_parameters": []
+    }
+  ],
+  "paired": [
+    {
+      "dataset": "orange",
+      "a": "deephalo_l1",
+      "b": "residual_context",
+      "mean": 0.03095474415798936,
+      "interval95": [
+        0.014954292546597367,
+        0.0459318622810464
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "deephalo_l2",
+      "b": "residual_context",
+      "mean": 0.028419303787230607,
+      "interval95": [
+        0.01612241819932568,
+        0.04097731453920661
+      ]
+    },
+    {
+      "dataset": "orange",
+      "a": "residual_context",
+      "b": "residual_shared_capacity",
+      "mean": 0.0015788118418132383,
+      "interval95": [
+        -0.0022684066383591482,
+        0.00532841044117218
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "deephalo_l1",
+      "b": "residual_context",
+      "mean": -0.002108899543860127,
+      "interval95": [
+        -0.014572035476461753,
+        0.008435633240758954
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "deephalo_l2",
+      "b": "residual_context",
+      "mean": 0.001142971981063384,
+      "interval95": [
+        -0.010538112570777226,
+        0.011583178868542245
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "a": "residual_context",
+      "b": "residual_shared_capacity",
+      "mean": 0.003624945507298251,
+      "interval95": [
+        -0.0008130056643009695,
+        0.008330782226190658
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "deephalo_l1",
+      "b": "residual_context",
+      "mean": 0.005323184350865386,
+      "interval95": [
+        0.0025788646854653973,
+        0.008320078998894675
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "deephalo_l2",
+      "b": "residual_context",
+      "mean": 0.006471470544981258,
+      "interval95": [
+        0.0026963593870816707,
+        0.010819669869602524
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "a": "residual_context",
+      "b": "residual_shared_capacity",
+      "mean": -0.0003308647892450091,
+      "interval95": [
+        -0.0007751005485788539,
+        0.00012917205569935769
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "a": "deephalo_l1",
+      "b": "residual_context",
+      "mean": 0.00031279989892802246,
+      "interval95": [
+        -0.001030849549663091,
+        0.0017520537788646602
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "a": "deephalo_l2",
+      "b": "residual_context",
+      "mean": 0.00043024751131170416,
+      "interval95": [
+        -0.002007232231425476,
+        0.002710284194416246
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "a": "residual_context",
+      "b": "residual_shared_capacity",
+      "mean": 0.00032726746951623314,
+      "interval95": [
+        -0.0003595149956111152,
+        0.0010365387268924048
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "dataset": "orange",
+      "model": "persistence",
+      "k": 1,
+      "regret": 0.07504239460063424,
+      "capture": 0.2843809406501305
+    },
+    {
+      "dataset": "orange",
+      "model": "persistence",
+      "k": 2,
+      "regret": 0.1965815518975837,
+      "capture": 0.39348046778314877
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_shared",
+      "k": 1,
+      "regret": 0.07875573970071965,
+      "capture": 0.28066759555004506
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_shared",
+      "k": 2,
+      "regret": 0.20002755944441408,
+      "capture": 0.39003446033227046
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_context",
+      "k": 1,
+      "regret": 0.07819357473213401,
+      "capture": 0.2812297605186307
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_context",
+      "k": 2,
+      "regret": 0.20398950640576077,
+      "capture": 0.38607251330264764
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared",
+      "k": 1,
+      "regret": 0.07291743519695337,
+      "capture": 0.2865059000538114
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared",
+      "k": 2,
+      "regret": 0.17105211744121246,
+      "capture": 0.4190099028820725
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context",
+      "k": 1,
+      "regret": 0.07293870992293278,
+      "capture": 0.2864846253278319
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context",
+      "k": 2,
+      "regret": 0.170738897507698,
+      "capture": 0.4193231228534456
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps6",
+      "k": 1,
+      "regret": 0.07297128566467932,
+      "capture": 0.2864520495860854
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps6",
+      "k": 2,
+      "regret": 0.1707035470330283,
+      "capture": 0.41935847333333715
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps2",
+      "k": 1,
+      "regret": 0.0718962589533645,
+      "capture": 0.28752707629740015
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps2",
+      "k": 2,
+      "regret": 0.17216158954046493,
+      "capture": 0.4179004307954831
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_maskaug",
+      "k": 1,
+      "regret": 0.07026148181483577,
+      "capture": 0.289161853435929
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_maskaug",
+      "k": 2,
+      "regret": 0.1679385711443784,
+      "capture": 0.4221234492281228
+    },
+    {
+      "dataset": "orange",
+      "model": "blend_context",
+      "k": 1,
+      "regret": 0.07293870992293278,
+      "capture": 0.2864846253278319
+    },
+    {
+      "dataset": "orange",
+      "model": "blend_context",
+      "k": 2,
+      "regret": 0.170738897507698,
+      "capture": 0.4193231228534456
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l1",
+      "k": 1,
+      "regret": 0.0833904866132032,
+      "capture": 0.27603284863756156
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l1",
+      "k": 2,
+      "regret": 0.20080112620802334,
+      "capture": 0.38926089364868655
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l2",
+      "k": 1,
+      "regret": 0.07966643509194324,
+      "capture": 0.2797569001588215
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l2",
+      "k": 2,
+      "regret": 0.20401893178833808,
+      "capture": 0.38604308791811215
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared_capacity",
+      "k": 1,
+      "regret": 0.07160853001466352,
+      "capture": 0.2878148052361012
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared_capacity",
+      "k": 2,
+      "regret": 0.17328715391307212,
+      "capture": 0.4167748663910224
+    },
+    {
+      "dataset": "orange",
+      "model": "balzer_dirichlet_boost",
+      "k": 1,
+      "regret": 0.06821743480938927,
+      "capture": 0.29120590044137545
+    },
+    {
+      "dataset": "orange",
+      "model": "balzer_dirichlet_boost",
+      "k": 2,
+      "regret": 0.19601651850500934,
+      "capture": 0.39404550140483313
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_uniform",
+      "k": 1,
+      "regret": 0.07074289856659412,
+      "capture": 0.2886804366841706
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_uniform",
+      "k": 2,
+      "regret": 0.23711249877808727,
+      "capture": 0.3529495204232764
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_clr_ridge",
+      "k": 1,
+      "regret": 0.1073023566680109,
+      "capture": 0.25212097858275384
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_clr_ridge",
+      "k": 2,
+      "regret": 0.21383742826660435,
+      "capture": 0.3762245912617797
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_ridge",
+      "k": 1,
+      "regret": 0.08367080876683618,
+      "capture": 0.27575252648392856
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_ridge",
+      "k": 2,
+      "regret": 0.21396164336569584,
+      "capture": 0.3761003764658184
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_ridge",
+      "k": 1,
+      "regret": 0.08240225567240378,
+      "capture": 0.2770210795783609
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_ridge",
+      "k": 2,
+      "regret": 0.21429845023086833,
+      "capture": 0.37576356955364904
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_ridge",
+      "k": 1,
+      "regret": 0.08395747636388862,
+      "capture": 0.2754658588868761
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_ridge",
+      "k": 2,
+      "regret": 0.20768299525156397,
+      "capture": 0.382379024681777
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_boost",
+      "k": 1,
+      "regret": 0.08251887156363323,
+      "capture": 0.2769044636871315
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_boost",
+      "k": 2,
+      "regret": 0.19027390181119463,
+      "capture": 0.3997881182885938
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_boost",
+      "k": 1,
+      "regret": 0.08762809690526671,
+      "capture": 0.271795238345498
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_boost",
+      "k": 2,
+      "regret": 0.18816853695332886,
+      "capture": 0.40189348318523205
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_boost",
+      "k": 1,
+      "regret": 0.08171380151823379,
+      "capture": 0.27770953373253093
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_boost",
+      "k": 2,
+      "regret": 0.19735749180311093,
+      "capture": 0.39270452829041125
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_mc16_boost",
+      "k": 1,
+      "regret": 0.0714126544301257,
+      "capture": 0.288010680820639
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_mc16_boost",
+      "k": 2,
+      "regret": 0.2216096893048341,
+      "capture": 0.36845233011180173
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_augmented_full_boost",
+      "k": 1,
+      "regret": 0.07844515298655086,
+      "capture": 0.2809781822642139
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_augmented_full_boost",
+      "k": 2,
+      "regret": 0.18920077489652962,
+      "capture": 0.40086124516957766
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_mnl",
+      "k": 1,
+      "regret": 0.07752947873867504,
+      "capture": 0.2818938565120897
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_mnl",
+      "k": 2,
+      "regret": 0.2067302716854693,
+      "capture": 0.3833317481643216
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_dirichlet",
+      "k": 1,
+      "regret": 0.07041827071902483,
+      "capture": 0.2890050645317399
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_dirichlet",
+      "k": 2,
+      "regret": 0.2038501745705026,
+      "capture": 0.38621184526962776
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_shared_mlp",
+      "k": 1,
+      "regret": 0.07692075549177214,
+      "capture": 0.28250257975899257
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_shared_mlp",
+      "k": 2,
+      "regret": 0.2026299404324798,
+      "capture": 0.38743207932788626
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_deepsets",
+      "k": 1,
+      "regret": 0.07837005728874136,
+      "capture": 0.28105327796202334
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_deepsets",
+      "k": 2,
+      "regret": 0.19883882257870147,
+      "capture": 0.3912231972086879
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_attention",
+      "k": 1,
+      "regret": 0.0875198272861896,
+      "capture": 0.27190350796457513
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_attention",
+      "k": 2,
+      "regret": 0.20745815329010137,
+      "capture": 0.38260386634833377
+    },
+    {
+      "dataset": "orange",
+      "model": "largest_past_share",
+      "k": 1,
+      "regret": 0.07003537218554041,
+      "capture": 0.2893879630652243
+    },
+    {
+      "dataset": "orange",
+      "model": "oracle",
+      "k": 1,
+      "regret": 0.0,
+      "capture": 0.35942333936691284
+    },
+    {
+      "dataset": "orange",
+      "model": "largest_past_share",
+      "k": 2,
+      "regret": 0.19016206272837805,
+      "capture": 0.399899955880041
+    },
+    {
+      "dataset": "orange",
+      "model": "oracle",
+      "k": 2,
+      "regret": 0.0,
+      "capture": 0.5900620222091675
+    },
+    {
+      "dataset": "tuna",
+      "model": "persistence",
+      "k": 1,
+      "regret": 0.05687548660929338,
+      "capture": 0.22394180510906309
+    },
+    {
+      "dataset": "tuna",
+      "model": "persistence",
+      "k": 2,
+      "regret": 0.09202024418828092,
+      "capture": 0.3544962014659037
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_shared",
+      "k": 1,
+      "regret": 0.06276000795417092,
+      "capture": 0.21805728376418554
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_shared",
+      "k": 2,
+      "regret": 0.11106980612919647,
+      "capture": 0.3354466389843565
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_context",
+      "k": 1,
+      "regret": 0.06274652248776418,
+      "capture": 0.21807076923059227
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_context",
+      "k": 2,
+      "regret": 0.11843971570620053,
+      "capture": 0.3280767294918261
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared",
+      "k": 1,
+      "regret": 0.05613274079939675,
+      "capture": 0.2246845509189597
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared",
+      "k": 2,
+      "regret": 0.09997861683706577,
+      "capture": 0.34653782839475034
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context",
+      "k": 1,
+      "regret": 0.05735450394265776,
+      "capture": 0.22346278777569872
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context",
+      "k": 2,
+      "regret": 0.10444442391429358,
+      "capture": 0.3420720212837331
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps6",
+      "k": 1,
+      "regret": 0.0577446347917694,
+      "capture": 0.223072656926587
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps6",
+      "k": 2,
+      "regret": 0.10308036049342209,
+      "capture": 0.34343608470460457
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps2",
+      "k": 1,
+      "regret": 0.05749392101452464,
+      "capture": 0.22332337070383182
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps2",
+      "k": 2,
+      "regret": 0.10674562612696299,
+      "capture": 0.33977081896969524
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_maskaug",
+      "k": 1,
+      "regret": 0.05856839377357035,
+      "capture": 0.2222488979447861
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_maskaug",
+      "k": 2,
+      "regret": 0.10963622960441506,
+      "capture": 0.3368802154753484
+    },
+    {
+      "dataset": "tuna",
+      "model": "blend_context",
+      "k": 1,
+      "regret": 0.05735450394265776,
+      "capture": 0.22346278777569872
+    },
+    {
+      "dataset": "tuna",
+      "model": "blend_context",
+      "k": 2,
+      "regret": 0.10444442391429358,
+      "capture": 0.3420720212837331
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l1",
+      "k": 1,
+      "regret": 0.06491639726962091,
+      "capture": 0.21590089444873553
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l1",
+      "k": 2,
+      "regret": 0.11188405528749064,
+      "capture": 0.33463239034979925
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l2",
+      "k": 1,
+      "regret": 0.06335756403991695,
+      "capture": 0.21745972767843955
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l2",
+      "k": 2,
+      "regret": 0.12051170617510944,
+      "capture": 0.32600473887086456
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared_capacity",
+      "k": 1,
+      "regret": 0.05618728761499972,
+      "capture": 0.2246300041033568
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared_capacity",
+      "k": 2,
+      "regret": 0.10098197006212882,
+      "capture": 0.34553447505142415
+    },
+    {
+      "dataset": "tuna",
+      "model": "balzer_dirichlet_boost",
+      "k": 1,
+      "regret": 0.05979870378869732,
+      "capture": 0.22101858792965914
+    },
+    {
+      "dataset": "tuna",
+      "model": "balzer_dirichlet_boost",
+      "k": 2,
+      "regret": 0.10961747262626886,
+      "capture": 0.336898972622442
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_uniform",
+      "k": 1,
+      "regret": 0.054772410668483394,
+      "capture": 0.22604488104987305
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_uniform",
+      "k": 2,
+      "regret": 0.19635268128762134,
+      "capture": 0.2501637627953524
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_clr_ridge",
+      "k": 1,
+      "regret": 0.06845243731323554,
+      "capture": 0.21236485440512093
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_clr_ridge",
+      "k": 2,
+      "regret": 0.12195123936727542,
+      "capture": 0.32456520567869857
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_ridge",
+      "k": 1,
+      "regret": 0.06570168962182642,
+      "capture": 0.21511560209653005
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_ridge",
+      "k": 2,
+      "regret": 0.11490705127821488,
+      "capture": 0.331609393970496
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_ridge",
+      "k": 1,
+      "regret": 0.06712222172796321,
+      "capture": 0.21369506999039325
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_ridge",
+      "k": 2,
+      "regret": 0.11490705127821488,
+      "capture": 0.331609393970496
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_ridge",
+      "k": 1,
+      "regret": 0.06970334035300073,
+      "capture": 0.21111395136535574
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_ridge",
+      "k": 2,
+      "regret": 0.11913931346340041,
+      "capture": 0.32737713153188935
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_boost",
+      "k": 1,
+      "regret": 0.07628127549882649,
+      "capture": 0.20453601621952996
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_boost",
+      "k": 2,
+      "regret": 0.12203197867996028,
+      "capture": 0.32448446722764546
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_boost",
+      "k": 1,
+      "regret": 0.06902250631072489,
+      "capture": 0.21179478540763158
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_boost",
+      "k": 2,
+      "regret": 0.11745389696641438,
+      "capture": 0.3290625480795596
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_boost",
+      "k": 1,
+      "regret": 0.0640171584578193,
+      "capture": 0.21680013326053715
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_boost",
+      "k": 2,
+      "regret": 0.11851284789795778,
+      "capture": 0.3280035976041742
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_mc16_boost",
+      "k": 1,
+      "regret": 0.05746631693441312,
+      "capture": 0.22335097478394333
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_mc16_boost",
+      "k": 2,
+      "regret": 0.1327485488199728,
+      "capture": 0.313767896107738
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_augmented_full_boost",
+      "k": 1,
+      "regret": 0.06650179133765281,
+      "capture": 0.21431550038070363
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_augmented_full_boost",
+      "k": 2,
+      "regret": 0.11412209128779348,
+      "capture": 0.33239435389333843
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_mnl",
+      "k": 1,
+      "regret": 0.06795187777672766,
+      "capture": 0.2128654139416288
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_mnl",
+      "k": 2,
+      "regret": 0.12038507772706737,
+      "capture": 0.32613136743716975
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_dirichlet",
+      "k": 1,
+      "regret": 0.06322587291602375,
+      "capture": 0.2175914188023327
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_dirichlet",
+      "k": 2,
+      "regret": 0.1311218469084796,
+      "capture": 0.3153945983571261
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_shared_mlp",
+      "k": 1,
+      "regret": 0.06350647013575313,
+      "capture": 0.21731082158260334
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_shared_mlp",
+      "k": 2,
+      "regret": 0.10709573729956297,
+      "capture": 0.339420708270148
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_deepsets",
+      "k": 1,
+      "regret": 0.06381546422974321,
+      "capture": 0.21700182748861324
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_deepsets",
+      "k": 2,
+      "regret": 0.11864931872135656,
+      "capture": 0.32786712664561746
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_attention",
+      "k": 1,
+      "regret": 0.05822932141539461,
+      "capture": 0.22258797030296187
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_attention",
+      "k": 2,
+      "regret": 0.1133639172137696,
+      "capture": 0.33315252838973086
+    },
+    {
+      "dataset": "tuna",
+      "model": "largest_past_share",
+      "k": 1,
+      "regret": 0.04929936890091215,
+      "capture": 0.23151792281744432
+    },
+    {
+      "dataset": "tuna",
+      "model": "oracle",
+      "k": 1,
+      "regret": 0.0,
+      "capture": 0.28081730008125305
+    },
+    {
+      "dataset": "tuna",
+      "model": "largest_past_share",
+      "k": 2,
+      "regret": 0.08408281412355754,
+      "capture": 0.36243362995941625
+    },
+    {
+      "dataset": "tuna",
+      "model": "oracle",
+      "k": 2,
+      "regret": 0.0,
+      "capture": 0.4465164244174957
+    },
+    {
+      "dataset": "aviation",
+      "model": "persistence",
+      "k": 1,
+      "regret": 0.023871180056287272,
+      "capture": 0.03763901647142036
+    },
+    {
+      "dataset": "aviation",
+      "model": "persistence",
+      "k": 2,
+      "regret": 0.03452316130312081,
+      "capture": 0.07201277223339107
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_shared",
+      "k": 1,
+      "regret": 0.02241241407266163,
+      "capture": 0.039097782455046005
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_shared",
+      "k": 2,
+      "regret": 0.031697955221911746,
+      "capture": 0.07483797836300592
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_context",
+      "k": 1,
+      "regret": 0.02246448953015109,
+      "capture": 0.039045706997556544
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_context",
+      "k": 2,
+      "regret": 0.03139866811133069,
+      "capture": 0.07513726547692133
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared",
+      "k": 1,
+      "regret": 0.021216732775367484,
+      "capture": 0.04029346375234014
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared",
+      "k": 2,
+      "regret": 0.029695249358321494,
+      "capture": 0.07684068420946442
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context",
+      "k": 1,
+      "regret": 0.02117447053831082,
+      "capture": 0.04033572598939681
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context",
+      "k": 2,
+      "regret": 0.029988734327088207,
+      "capture": 0.0765471992469209
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps6",
+      "k": 1,
+      "regret": 0.021375851759306737,
+      "capture": 0.040134344768400894
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps6",
+      "k": 2,
+      "regret": 0.029857196872066713,
+      "capture": 0.0766787367036527
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps2",
+      "k": 1,
+      "regret": 0.022727196099518593,
+      "capture": 0.03878300042818903
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps2",
+      "k": 2,
+      "regret": 0.03175713973729149,
+      "capture": 0.074778793843257
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_maskaug",
+      "k": 1,
+      "regret": 0.02102881717939723,
+      "capture": 0.0404813793483104
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_maskaug",
+      "k": 2,
+      "regret": 0.029791814312078443,
+      "capture": 0.07674411926214625
+    },
+    {
+      "dataset": "aviation",
+      "model": "blend_context",
+      "k": 1,
+      "regret": 0.02117447053831082,
+      "capture": 0.04033572598939681
+    },
+    {
+      "dataset": "aviation",
+      "model": "blend_context",
+      "k": 2,
+      "regret": 0.029988734327088207,
+      "capture": 0.0765471992469209
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l1",
+      "k": 1,
+      "regret": 0.022764190259579008,
+      "capture": 0.03874600626812862
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l1",
+      "k": 2,
+      "regret": 0.03139049257059632,
+      "capture": 0.0751454410013288
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l2",
+      "k": 1,
+      "regret": 0.02218246371586157,
+      "capture": 0.03932773281184607
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l2",
+      "k": 2,
+      "regret": 0.03157870494183718,
+      "capture": 0.07495722864112585
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared_capacity",
+      "k": 1,
+      "regret": 0.021227389586491893,
+      "capture": 0.04028280694121574
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared_capacity",
+      "k": 2,
+      "regret": 0.029118233161474293,
+      "capture": 0.07741770041321032
+    },
+    {
+      "dataset": "aviation",
+      "model": "balzer_dirichlet_boost",
+      "k": 1,
+      "regret": 0.02391293201423482,
+      "capture": 0.03759726451347281
+    },
+    {
+      "dataset": "aviation",
+      "model": "balzer_dirichlet_boost",
+      "k": 2,
+      "regret": 0.03688910989658948,
+      "capture": 0.06964682367476076
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_uniform",
+      "k": 1,
+      "regret": 0.0201865502519901,
+      "capture": 0.04132364627571753
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_uniform",
+      "k": 2,
+      "regret": 0.04841953529621953,
+      "capture": 0.05811639821890643
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_clr_ridge",
+      "k": 1,
+      "regret": 0.01999405563438173,
+      "capture": 0.0415161408933259
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_clr_ridge",
+      "k": 2,
+      "regret": 0.027095236479287483,
+      "capture": 0.07944069708585394
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_ridge",
+      "k": 1,
+      "regret": 0.025646366178308972,
+      "capture": 0.035863830349398655
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_ridge",
+      "k": 2,
+      "regret": 0.057062768764938446,
+      "capture": 0.0494731647481179
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_ridge",
+      "k": 1,
+      "regret": 0.025646366178308972,
+      "capture": 0.035863830349398655
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_ridge",
+      "k": 2,
+      "regret": 0.057062768764938446,
+      "capture": 0.0494731647481179
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_ridge",
+      "k": 1,
+      "regret": 0.0250388231980196,
+      "capture": 0.036471373329688035
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_ridge",
+      "k": 2,
+      "regret": 0.05713951956443132,
+      "capture": 0.049396413959706044
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_boost",
+      "k": 1,
+      "regret": 0.021915727100544985,
+      "capture": 0.039594469427162646
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_boost",
+      "k": 2,
+      "regret": 0.03156154107143282,
+      "capture": 0.07497439255062276
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_boost",
+      "k": 1,
+      "regret": 0.02239590718688069,
+      "capture": 0.03911428934082694
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_boost",
+      "k": 2,
+      "regret": 0.031984683673457664,
+      "capture": 0.07455124992203797
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_boost",
+      "k": 1,
+      "regret": 0.021416772696063197,
+      "capture": 0.04009342383164444
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_boost",
+      "k": 2,
+      "regret": 0.031248212964785832,
+      "capture": 0.07528772066209884
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_mc16_boost",
+      "k": 1,
+      "regret": 0.024005747666589437,
+      "capture": 0.03750444886111819
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_mc16_boost",
+      "k": 2,
+      "regret": 0.05090456662742343,
+      "capture": 0.055631366908628535
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_augmented_full_boost",
+      "k": 1,
+      "regret": 0.02214649080668208,
+      "capture": 0.039363705721025544
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_augmented_full_boost",
+      "k": 2,
+      "regret": 0.03234906665493922,
+      "capture": 0.0741868669622873
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_mnl",
+      "k": 1,
+      "regret": 0.02616167336750769,
+      "capture": 0.03534852316019994
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_mnl",
+      "k": 2,
+      "regret": 0.051078476022505044,
+      "capture": 0.05545745749618522
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_dirichlet",
+      "k": 1,
+      "regret": 0.02572528085702423,
+      "capture": 0.035784915670683405
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_dirichlet",
+      "k": 2,
+      "regret": 0.039746598577125834,
+      "capture": 0.06678933499089004
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_shared_mlp",
+      "k": 1,
+      "regret": 0.02207673182227334,
+      "capture": 0.03943346470543429
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_shared_mlp",
+      "k": 2,
+      "regret": 0.03158945996480568,
+      "capture": 0.07494647362574591
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_deepsets",
+      "k": 1,
+      "regret": 0.022246069510380308,
+      "capture": 0.03926412701732732
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_deepsets",
+      "k": 2,
+      "regret": 0.03119938064111791,
+      "capture": 0.0753365529482839
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_attention",
+      "k": 1,
+      "regret": 0.022507063733813837,
+      "capture": 0.0390031327938938
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_attention",
+      "k": 2,
+      "regret": 0.031967099894501125,
+      "capture": 0.07456883368340288
+    },
+    {
+      "dataset": "aviation",
+      "model": "largest_past_share",
+      "k": 1,
+      "regret": 0.019937826028887044,
+      "capture": 0.041572370498820586
+    },
+    {
+      "dataset": "aviation",
+      "model": "oracle",
+      "k": 1,
+      "regret": 0.0,
+      "capture": 0.061510197818279266
+    },
+    {
+      "dataset": "aviation",
+      "model": "largest_past_share",
+      "k": 2,
+      "regret": 0.027112192184628084,
+      "capture": 0.07942374131049168
+    },
+    {
+      "dataset": "aviation",
+      "model": "oracle",
+      "k": 2,
+      "regret": 0.0,
+      "capture": 0.10653594136238098
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "persistence",
+      "k": 1,
+      "regret": 0.02958700566835519,
+      "capture": 0.04227914657264303
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "persistence",
+      "k": 2,
+      "regret": 0.041410984439846206,
+      "capture": 0.08275466909066208
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_shared",
+      "k": 1,
+      "regret": 0.025108288984952702,
+      "capture": 0.046757863256045515
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_shared",
+      "k": 2,
+      "regret": 0.03398234699367297,
+      "capture": 0.09018330664583456
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_context",
+      "k": 1,
+      "regret": 0.026323108619889592,
+      "capture": 0.04554304362110862
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_context",
+      "k": 2,
+      "regret": 0.033815093152239836,
+      "capture": 0.09035056047071084
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared",
+      "k": 1,
+      "regret": 0.026698103925790986,
+      "capture": 0.04516804831520723
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared",
+      "k": 2,
+      "regret": 0.04377273161228067,
+      "capture": 0.08039292191788266
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context",
+      "k": 1,
+      "regret": 0.026220271806060163,
+      "capture": 0.04564588043493805
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context",
+      "k": 2,
+      "regret": 0.042482694938597756,
+      "capture": 0.08168295862191981
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps6",
+      "k": 1,
+      "regret": 0.026674128640087374,
+      "capture": 0.04519202360091084
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps6",
+      "k": 2,
+      "regret": 0.043078531994041394,
+      "capture": 0.08108712157337485
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps2",
+      "k": 1,
+      "regret": 0.0251202226265256,
+      "capture": 0.04674592961447262
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps2",
+      "k": 2,
+      "regret": 0.03473135057664034,
+      "capture": 0.08943430305389888
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_maskaug",
+      "k": 1,
+      "regret": 0.026845949994210427,
+      "capture": 0.04502020224678778
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_maskaug",
+      "k": 2,
+      "regret": 0.043879846180646304,
+      "capture": 0.0802858073895294
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "blend_context",
+      "k": 1,
+      "regret": 0.027287463678162347,
+      "capture": 0.044578688562835866
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "blend_context",
+      "k": 2,
+      "regret": 0.03626787747454246,
+      "capture": 0.08789777611287997
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l1",
+      "k": 1,
+      "regret": 0.026331711652930138,
+      "capture": 0.04553444058806808
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l1",
+      "k": 2,
+      "regret": 0.03508174829932681,
+      "capture": 0.08908390534363005
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l2",
+      "k": 1,
+      "regret": 0.026396302831549458,
+      "capture": 0.04546984940944875
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l2",
+      "k": 2,
+      "regret": 0.03623668563681955,
+      "capture": 0.08792896798302671
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared_capacity",
+      "k": 1,
+      "regret": 0.026372849089362983,
+      "capture": 0.045493303151635224
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared_capacity",
+      "k": 2,
+      "regret": 0.043280807004164104,
+      "capture": 0.08088484655669839
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "balzer_dirichlet_boost",
+      "k": 1,
+      "regret": 0.02515188900960816,
+      "capture": 0.04671426323139005
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "balzer_dirichlet_boost",
+      "k": 2,
+      "regret": 0.038284458062480556,
+      "capture": 0.08588119553632471
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "largest_past_share",
+      "k": 1,
+      "regret": 0.025717026049064267,
+      "capture": 0.04614912619193395
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "oracle",
+      "k": 1,
+      "regret": 0.0,
+      "capture": 0.07186614722013474
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "largest_past_share",
+      "k": 2,
+      "regret": 0.03441740338587099,
+      "capture": 0.08974825003080898
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "oracle",
+      "k": 2,
+      "regret": 0.0,
+      "capture": 0.12416564673185349
+    }
+  ],
+  "decision_paired": [
+    {
+      "dataset": "orange",
+      "model": "persistence",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.005007022415093824,
+      "interval95": [
+        0.0030723704535184143,
+        0.007177471268326506
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "persistence",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.002103684677701453,
+      "interval95": [
+        -0.004240099015521831,
+        0.008394569797027409
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_shared",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008720367515179241,
+      "interval95": [
+        0.0013001840518109974,
+        0.016225778015401024
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_shared",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.005817029777786871,
+      "interval95": [
+        0.0013598464790767577,
+        0.01061028265785539
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008158202546593591,
+      "interval95": [
+        0.00021461930393320164,
+        0.01578505909667704
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_context",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00525486480920122,
+      "interval95": [
+        0.0003347881083595955,
+        0.009854704954170979
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.002882063011412974,
+      "interval95": [
+        -0.0021429888298649664,
+        0.008310180014151387
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -2.1274725979396133e-05,
+      "interval95": [
+        -0.0012821911680372554,
+        0.001393955560838525
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.00290333773739237,
+      "interval95": [
+        -0.0024056493965311505,
+        0.00836126467552906
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps6",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0029359134791389144,
+      "interval95": [
+        -0.002364842117369369,
+        0.008339838321303542
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps6",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 3.25757417465446e-05,
+      "interval95": [
+        -0.00013798840692799512,
+        0.00019176721149526948
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps2",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0018608867678240899,
+      "interval95": [
+        -0.0036799210676341327,
+        0.007356723437669511
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps2",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0010424509695682802,
+      "interval95": [
+        -0.0021843994075520915,
+        -5.431051950877313e-05
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_maskaug",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.00022610962929536742,
+      "interval95": [
+        -0.007056337643388179,
+        0.00730891968044342
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_maskaug",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0026772281080970025,
+      "interval95": [
+        -0.008079973076749453,
+        0.001159750273589607
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "blend_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.00290333773739237,
+      "interval95": [
+        -0.0024056493965311505,
+        0.00836126467552906
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "blend_context",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l1",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.013355114427662787,
+      "interval95": [
+        0.003517646546375665,
+        0.022506817803511502
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l1",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.010451776690270417,
+      "interval95": [
+        0.0026608748400228804,
+        0.018212964590812623
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l2",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.009631062906402818,
+      "interval95": [
+        0.0011799358233825124,
+        0.018117573634907475
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l2",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0067277251690104475,
+      "interval95": [
+        0.0011377561244969797,
+        0.01261539837734895
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared_capacity",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0015731578291231158,
+      "interval95": [
+        -0.004648263225760635,
+        0.007397701265308545
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared_capacity",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0013301799082692544,
+      "interval95": [
+        -0.0038443308899450868,
+        0.0012733532546012245
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "balzer_dirichlet_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": -0.0018179373761511323,
+      "interval95": [
+        -0.00656956863210059,
+        0.0022119618535313126
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "balzer_dirichlet_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.004721275113543503,
+      "interval95": [
+        -0.009326180198196329,
+        -0.000385493570713942
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_uniform",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0007075263810537119,
+      "interval95": [
+        0.00018974759758757845,
+        0.0015538554449424967
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_uniform",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0021958113563386584,
+      "interval95": [
+        -0.0074449082385361,
+        0.003042484827140207
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_clr_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.03726698448247048,
+      "interval95": [
+        0.025114315031355673,
+        0.05100970782351057
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_clr_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.034363646745078115,
+      "interval95": [
+        0.020105894650855157,
+        0.05053180953938681
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.013635436581295764,
+      "interval95": [
+        0.006787682205159799,
+        0.020748971359066684
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.010732098843903392,
+      "interval95": [
+        0.0028492837235310126,
+        0.0176551690683568
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.012366883486863366,
+      "interval95": [
+        0.005133279802121646,
+        0.019094917625532438
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.009463545749470998,
+      "interval95": [
+        0.001531453680181359,
+        0.016742140665220083
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.01392210417834821,
+      "interval95": [
+        0.004486338687470223,
+        0.021896670996568526
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.011018766440955839,
+      "interval95": [
+        0.0005592315188017666,
+        0.01997266156447516
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.01248349937809282,
+      "interval95": [
+        0.002973956838714008,
+        0.02249887037072595
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.009580161640700448,
+      "interval95": [
+        0.0012476436964355408,
+        0.01879834342269683
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.017592724719726307,
+      "interval95": [
+        0.005162223167798799,
+        0.02971033109538355
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.01468938698233394,
+      "interval95": [
+        0.004829021768161788,
+        0.024631836313346818
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.011678429332693382,
+      "interval95": [
+        0.0027944940103700766,
+        0.02006786298117093
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.008775091595301012,
+      "interval95": [
+        0.0015806373999152203,
+        0.016853006501760782
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_mc16_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0013772822445853009,
+      "interval95": [
+        1.802906617464315e-06,
+        0.0032669399955351864
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_mc16_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0015260554928070691,
+      "interval95": [
+        -0.0056646457632511665,
+        0.0031773638380241374
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_augmented_full_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008409780801010437,
+      "interval95": [
+        0.001096877806169444,
+        0.015293720984020208
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_augmented_full_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.005506443063618068,
+      "interval95": [
+        0.0012146594245536432,
+        0.011181031679954996
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_mnl",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.00749410655313462,
+      "interval95": [
+        0.0011726712880216121,
+        0.01357243286810237
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_mnl",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00459076881574225,
+      "interval95": [
+        -0.0018069248368286137,
+        0.010051413545098795
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_dirichlet",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0003828985334844241,
+      "interval95": [
+        -0.0027157951063884714,
+        0.0032849587824741316
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_dirichlet",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0025204392039079454,
+      "interval95": [
+        -0.006319616684041583,
+        0.0012532751103491622
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_shared_mlp",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.006885383306231735,
+      "interval95": [
+        -0.0008997626185977776,
+        0.01447570857799533
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_shared_mlp",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0039820455688393645,
+      "interval95": [
+        -0.0006134874581510098,
+        0.00818861053907781
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_deepsets",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008334685103200953,
+      "interval95": [
+        -0.0009809155951850392,
+        0.017421644543020375
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_deepsets",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0054313473658085835,
+      "interval95": [
+        -1.6802682313935545e-06,
+        0.010966242099854036
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_attention",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.017484455100649183,
+      "interval95": [
+        0.011112999358934714,
+        0.024417101604056406
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_attention",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.014581117363256813,
+      "interval95": [
+        0.009460336828168122,
+        0.019451314992687013
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "largest_past_share",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.00290333773739237,
+      "interval95": [
+        -0.008361264675529062,
+        0.0024056493965311492
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "persistence",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0064194891692056395,
+      "interval95": [
+        0.003806698846856253,
+        0.009457201313377926
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "persistence",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.025842654389885693,
+      "interval95": [
+        0.007941549929580025,
+        0.042545299133636236
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_shared",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.009865496716036032,
+      "interval95": [
+        -0.017481952483769412,
+        0.0337221351823548
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_shared",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.02928866193671609,
+      "interval95": [
+        0.00977789048813377,
+        0.047084790346052084
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.013827443677382714,
+      "interval95": [
+        -0.012384434829281688,
+        0.03774595626799199
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "direct_context",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.03325060889806277,
+      "interval95": [
+        0.015185306000547365,
+        0.050110268067288743
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.01910994528716559,
+      "interval95": [
+        -0.03566952687593216,
+        -0.001074649975653874
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0003132199335144638,
+      "interval95": [
+        -0.0033908101842875914,
+        0.004067394546818752
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.019423165220680053,
+      "interval95": [
+        -0.036627707253049153,
+        -0.0005861321728667958
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps6",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.019458515695349753,
+      "interval95": [
+        -0.03661575513700525,
+        -0.000654109780729798
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps6",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -3.535047466969804e-05,
+      "interval95": [
+        -0.00022574212553733053,
+        0.00013078628980734937
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps2",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.018000473187913122,
+      "interval95": [
+        -0.037100266549155124,
+        0.0025894663134435215
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_eps2",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0014226920327669325,
+      "interval95": [
+        -0.0033872666208878046,
+        0.006017052867678504
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_maskaug",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.022223491583999642,
+      "interval95": [
+        -0.04147432917776508,
+        -0.002811570030201659
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_context_maskaug",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.002800326363319588,
+      "interval95": [
+        -0.009276765653487154,
+        0.003473782670276297
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "blend_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.019423165220680053,
+      "interval95": [
+        -0.036627707253049153,
+        -0.0005861321728667958
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "blend_context",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l1",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.010639063479645267,
+      "interval95": [
+        -0.022108093637109576,
+        0.036449860605805524
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l1",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.030062228700325315,
+      "interval95": [
+        0.005289569873803944,
+        0.050655350666113166
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l2",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.013856869059960001,
+      "interval95": [
+        -0.009699983458972623,
+        0.035289937265524506
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "deephalo_l2",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.03328003428064005,
+      "interval95": [
+        0.017725701509516023,
+        0.049210238550795996
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared_capacity",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.016874908815305924,
+      "interval95": [
+        -0.037563388112567014,
+        0.006001702287913036
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "residual_shared_capacity",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0025482564053741293,
+      "interval95": [
+        -0.0039410579525388815,
+        0.009445710187196506
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "balzer_dirichlet_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.00585445577663129,
+      "interval95": [
+        -0.0110307212885086,
+        0.023464269296781096
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "balzer_dirichlet_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.025277620997311345,
+      "interval95": [
+        0.008297895729578023,
+        0.04133387359458696
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_uniform",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.04695043604970925,
+      "interval95": [
+        0.03357674425106681,
+        0.06280774076920863
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_uniform",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.06637360127038931,
+      "interval95": [
+        0.04641836223311014,
+        0.08529943950580941
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_clr_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.023675365538226287,
+      "interval95": [
+        -0.0013704325917579731,
+        0.04867906572286952
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_clr_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.043098530758906343,
+      "interval95": [
+        0.020065653171802117,
+        0.0667959725961417
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0237995806373178,
+      "interval95": [
+        -0.017601694381420206,
+        0.05651177133478638
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.04322274585799786,
+      "interval95": [
+        0.010162069798784581,
+        0.06842924333728874
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.024136387502490263,
+      "interval95": [
+        -0.018850122869175357,
+        0.05753995063215007
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.043559552723170324,
+      "interval95": [
+        0.00928644328141457,
+        0.07009051682471794
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.017520932523185925,
+      "interval95": [
+        -0.028583779971527758,
+        0.05287767077273246
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.036944097743865985,
+      "interval95": [
+        4.267759737126194e-05,
+        0.06559303124832833
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0001118390828165828,
+      "interval95": [
+        -0.02929994521562981,
+        0.02576274774677094
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_individual_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.019535004303496636,
+      "interval95": [
+        -0.0023839088179354547,
+        0.0404665704538834
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.0019935257750492044,
+      "interval95": [
+        -0.044972957496863,
+        0.03311885142233924
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_pooled_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.017429639445630852,
+      "interval95": [
+        -0.015461965728729163,
+        0.043168678893832586
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.007195429074732881,
+      "interval95": [
+        -0.02012522967372312,
+        0.03101046972819437
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.026618594295412933,
+      "interval95": [
+        0.0037944214612269963,
+        0.050120780447474506
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_mc16_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.031447626576456014,
+      "interval95": [
+        0.01684318685785998,
+        0.04692576568670767
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_full_mc16_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.05087079179713608,
+      "interval95": [
+        0.03518146643679155,
+        0.06683428663023587
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_augmented_full_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.0009612878318484387,
+      "interval95": [
+        -0.025102437780515862,
+        0.023351686153427087
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_augmented_full_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.018461877388831618,
+      "interval95": [
+        0.0039888086078779285,
+        0.03291639340193137
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_mnl",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.01656820895709127,
+      "interval95": [
+        -0.021530395208299052,
+        0.04701748662023899
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_mnl",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.035991374177771325,
+      "interval95": [
+        0.005064466923529062,
+        0.062378642077763315
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_dirichlet",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.013688111842124564,
+      "interval95": [
+        -0.011978018128911489,
+        0.03619687291383282
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_dirichlet",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.033111277062804624,
+      "interval95": [
+        0.012443601660514675,
+        0.052844044877763736
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_shared_mlp",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.012467877704101769,
+      "interval95": [
+        -0.014298826193103215,
+        0.03708084582181345
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_shared_mlp",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.03189104292478182,
+      "interval95": [
+        0.013672807887962634,
+        0.04914935967369883
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_deepsets",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.008676759850323446,
+      "interval95": [
+        -0.015537529546103507,
+        0.030501778164967516
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_deepsets",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0280999250710035,
+      "interval95": [
+        0.01250415580946593,
+        0.04432406368140209
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_attention",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.017296090561723328,
+      "interval95": [
+        -0.013513875389949519,
+        0.042241712972584874
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "v1_attention",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.03671925578240338,
+      "interval95": [
+        0.012291631317029584,
+        0.057374817607112605
+      ]
+    },
+    {
+      "dataset": "orange",
+      "model": "largest_past_share",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.019423165220680053,
+      "interval95": [
+        0.0005861321728667791,
+        0.03662770725304912
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "persistence",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.007576117708381225,
+      "interval95": [
+        0.0014151037970289073,
+        0.015574909684457629
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "persistence",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0004790173333643867,
+      "interval95": [
+        -0.00963368911475912,
+        0.009197164703680608
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_shared",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.013460639053258765,
+      "interval95": [
+        0.001685091508832445,
+        0.024077418050330694
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_shared",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0054055040115131535,
+      "interval95": [
+        -0.0043839676993373536,
+        0.0142334080564087
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.013447153586852037,
+      "interval95": [
+        0.004929602906506786,
+        0.022755971343824104
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_context",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0053920185451064254,
+      "interval95": [
+        -0.001948640722191959,
+        0.013430587690699635
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.006833371898484609,
+      "interval95": [
+        -0.0016089069950554382,
+        0.014761583651241108
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0012217631432610034,
+      "interval95": [
+        -0.0037660588613942438,
+        0.001336443172344428
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008055135041745612,
+      "interval95": [
+        -0.0011423741313639272,
+        0.017128183489507978
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps6",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008445265890857258,
+      "interval95": [
+        -0.0007192555588277932,
+        0.017635801214499754
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps6",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0003901308491116478,
+      "interval95": [
+        -0.0005221351770783106,
+        0.001867191200038755
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps2",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008194552113612493,
+      "interval95": [
+        -0.0006803669056361736,
+        0.01648801143397751
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps2",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00013941707186688118,
+      "interval95": [
+        -0.0021798940195457096,
+        0.002224050774619982
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_maskaug",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.009269024872658203,
+      "interval95": [
+        7.501047465809369e-05,
+        0.018602042856282742
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_maskaug",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0012138898309125928,
+      "interval95": [
+        -0.002058252298795537,
+        0.005111990719779353
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "blend_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008055135041745612,
+      "interval95": [
+        -0.0011423741313639272,
+        0.017128183489507978
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "blend_context",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l1",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.01561702836870877,
+      "interval95": [
+        0.0027258489241257866,
+        0.026677675812816177
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l1",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.007561893326963159,
+      "interval95": [
+        0.0005443011923553121,
+        0.013801272296359917
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l2",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.014058195139004801,
+      "interval95": [
+        0.003465003647628767,
+        0.024418397936071357
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l2",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0060030600972591905,
+      "interval95": [
+        -0.00039401770864254214,
+        0.012310066837111574
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared_capacity",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0068879187140875675,
+      "interval95": [
+        -0.003135883482921613,
+        0.01590420194474289
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared_capacity",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0011672163276580452,
+      "interval95": [
+        -0.005426972227751557,
+        0.0027391105512338683
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "balzer_dirichlet_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.010499334887785166,
+      "interval95": [
+        -0.0020622152372771966,
+        0.020917421673467135
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "balzer_dirichlet_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0024441998460395546,
+      "interval95": [
+        -0.0074022183662666476,
+        0.011459032416789104
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_uniform",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.005473041767571248,
+      "interval95": [
+        0.0013919742954034014,
+        0.010660616087666507
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_uniform",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.002582093274174363,
+      "interval95": [
+        -0.013085604285833961,
+        0.008336735019593193
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_clr_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.019153068412323386,
+      "interval95": [
+        0.005153629147826323,
+        0.030740903039530424
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_clr_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.011097933370577776,
+      "interval95": [
+        0.0008021550616380626,
+        0.02034832988363863
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.01640232072091427,
+      "interval95": [
+        0.0029299820434079767,
+        0.028631043157108328
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.008347185679168659,
+      "interval95": [
+        -0.0020203200844687175,
+        0.0174169183024521
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.01782285282705106,
+      "interval95": [
+        0.004429522341284222,
+        0.030441052768559938
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.009767717785305448,
+      "interval95": [
+        0.0007172530256415231,
+        0.018231529527779122
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.020403971452088582,
+      "interval95": [
+        0.007092372327675961,
+        0.03209855303773957
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.01234883641034297,
+      "interval95": [
+        0.00040105328727612087,
+        0.023166471830135583
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.02698190659791434,
+      "interval95": [
+        0.010100001809871745,
+        0.043391225789721356
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.018926771556168724,
+      "interval95": [
+        0.002916965999737298,
+        0.03490507126029352
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.019723137409812738,
+      "interval95": [
+        0.0060114191625396975,
+        0.032051039442797906
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.011668002368067129,
+      "interval95": [
+        -0.00042434241333485356,
+        0.023467725377662212
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.014717789556907147,
+      "interval95": [
+        0.00032065746943306926,
+        0.02850511676426976
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.006662654515161536,
+      "interval95": [
+        -0.005532111726298664,
+        0.017744424624267334
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_mc16_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008166948033500961,
+      "interval95": [
+        -0.005960885380248759,
+        0.02118516169351273
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_mc16_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00011181299175535005,
+      "interval95": [
+        -0.014451860332804604,
+        0.014295183615514538
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_augmented_full_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.017202422436740663,
+      "interval95": [
+        0.002530541207713332,
+        0.03161525943034102
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_augmented_full_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.009147287394995053,
+      "interval95": [
+        -0.0055351451632605865,
+        0.022793268616166384
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_mnl",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.01865250887581551,
+      "interval95": [
+        0.007434468397256804,
+        0.02940788539866545
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_mnl",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.010597373834069895,
+      "interval95": [
+        0.0031215974506610135,
+        0.018064003427677982
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_dirichlet",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.013926504015111599,
+      "interval95": [
+        0.007537836885326249,
+        0.021364100811149717
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_dirichlet",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.005871368973365986,
+      "interval95": [
+        -0.00263293071048735,
+        0.014632590444532193
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_shared_mlp",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.014207101234840971,
+      "interval95": [
+        0.001803939516829564,
+        0.026062122020248216
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_shared_mlp",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0061519661930953574,
+      "interval95": [
+        -0.004320917561770548,
+        0.01562248112798125
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_deepsets",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.014516095328831077,
+      "interval95": [
+        0.005155676222616626,
+        0.024421385523455266
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_deepsets",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0064609602870854665,
+      "interval95": [
+        -0.0018875580154636298,
+        0.01569672324615812
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_attention",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.008929952514482463,
+      "interval95": [
+        -0.003059194033923454,
+        0.018990744017577492
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_attention",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0008748174727368514,
+      "interval95": [
+        -0.007297752244596322,
+        0.007600633802482829
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "largest_past_share",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.008055135041745612,
+      "interval95": [
+        -0.017128183489508002,
+        0.001142374131363925
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "persistence",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.007937430064723373,
+      "interval95": [
+        0.0012214968732580367,
+        0.016748598996816026
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "persistence",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.012424179726012674,
+      "interval95": [
+        -0.042066613978520385,
+        0.017912970772839
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_shared",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.026986992005638928,
+      "interval95": [
+        -0.010030452254724162,
+        0.06262419724230686
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_shared",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.006625382214902882,
+      "interval95": [
+        -0.017227677943097944,
+        0.03054339952740303
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.03435690158264302,
+      "interval95": [
+        0.00020312349418044213,
+        0.0689143584491652
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "direct_context",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.013995291791906972,
+      "interval95": [
+        -0.0063284583242856785,
+        0.0344676500245311
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.015895802713508243,
+      "interval95": [
+        -0.01279978376361437,
+        0.04397633145170939
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.004465807077227806,
+      "interval95": [
+        -0.010816107135447343,
+        0.0013428701404701621
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.020361609790736045,
+      "interval95": [
+        -0.010111679222655896,
+        0.050178026859464306
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps6",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.01899754636986456,
+      "interval95": [
+        -0.010672477000361762,
+        0.04813193891684513
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps6",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.0013640634208714883,
+      "interval95": [
+        -0.004253168374143697,
+        0.0002311384274491385
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps2",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.02266281200340546,
+      "interval95": [
+        -0.008025413638900495,
+        0.05268257947961119
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_eps2",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0023012022126694116,
+      "interval95": [
+        -0.0010912118707625215,
+        0.006332151681884965
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_maskaug",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.02555341548085753,
+      "interval95": [
+        -0.005965937410300507,
+        0.0559569168500562
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_context_maskaug",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0051918056901214885,
+      "interval95": [
+        0.0007641885763857845,
+        0.010225032908009876
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "blend_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.020361609790736045,
+      "interval95": [
+        -0.010111679222655896,
+        0.050178026859464306
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "blend_context",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l1",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.027801241163933094,
+      "interval95": [
+        -0.006509158567081818,
+        0.060931551125082854
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l1",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.007439631373197043,
+      "interval95": [
+        -0.013343549091571616,
+        0.02973937845227505
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l2",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.03642889205155189,
+      "interval95": [
+        0.0058431316826482275,
+        0.06780869708332479
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "deephalo_l2",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.01606728226081584,
+      "interval95": [
+        -0.0003996202068027941,
+        0.03403544787194719
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared_capacity",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.016899155938571275,
+      "interval95": [
+        -0.011369411111070685,
+        0.044737409887249724
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "residual_shared_capacity",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.0034624538521647727,
+      "interval95": [
+        -0.01231442929057766,
+        0.004353761415405915
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "balzer_dirichlet_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.025534658502711326,
+      "interval95": [
+        -0.012519055755345,
+        0.06654964102067443
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "balzer_dirichlet_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.005173048711975276,
+      "interval95": [
+        -0.028874771085198397,
+        0.0389711634355156
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_uniform",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.11226986716406381,
+      "interval95": [
+        0.08067901536195377,
+        0.14626413192528953
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_uniform",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.09190825737332778,
+      "interval95": [
+        0.06498433234748628,
+        0.11975515450648497
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_clr_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.037868425243717876,
+      "interval95": [
+        -0.002600274933437403,
+        0.08068482416676809
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_clr_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.017506815452981828,
+      "interval95": [
+        -0.016715289377140993,
+        0.051914162387451446
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.030824237154657336,
+      "interval95": [
+        -0.006738245803853321,
+        0.07121769228904072
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.010462627363921293,
+      "interval95": [
+        -0.017457351346679948,
+        0.03987184462086479
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.030824237154657336,
+      "interval95": [
+        -0.006738245803853321,
+        0.07121769228904072
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.010462627363921293,
+      "interval95": [
+        -0.017457351346679948,
+        0.03987184462086479
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.035056499339842874,
+      "interval95": [
+        -0.002702410240048363,
+        0.07548368446326827
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.014694889549106832,
+      "interval95": [
+        -0.013325709190621213,
+        0.04503812167219251
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.03794916455640274,
+      "interval95": [
+        0.0027349809300608006,
+        0.0715599064003464
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_individual_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.01758755476566669,
+      "interval95": [
+        -0.010878269671001839,
+        0.046684057111826695
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.03337108284285685,
+      "interval95": [
+        0.006602812562689214,
+        0.058804865508395615
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_pooled_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.013009473052120803,
+      "interval95": [
+        -0.00967068291609578,
+        0.03610793911953882
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.034430033774400244,
+      "interval95": [
+        0.0033330414146025282,
+        0.06491650441903746
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0140684239836642,
+      "interval95": [
+        -0.013327746229194519,
+        0.040788416940488625
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_mc16_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.048665734696415275,
+      "interval95": [
+        0.01722385072389263,
+        0.07829631320263367
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_full_mc16_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.02830412490567923,
+      "interval95": [
+        0.006025928690519717,
+        0.05220573428004153
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_augmented_full_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.030039277164235944,
+      "interval95": [
+        -0.00117802214998476,
+        0.05911464139147149
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_augmented_full_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.009677667373499902,
+      "interval95": [
+        -0.012203862330254963,
+        0.031161221826204948
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_mnl",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.03630226360350983,
+      "interval95": [
+        -0.0018333278901692348,
+        0.07523777112048227
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_mnl",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.015940653812773778,
+      "interval95": [
+        -0.007490721352911736,
+        0.04157093869237641
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_dirichlet",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.04703903278492206,
+      "interval95": [
+        0.012733535438706834,
+        0.081815592134712
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_dirichlet",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.026677422994186007,
+      "interval95": [
+        0.003508751863167466,
+        0.052978240028125685
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_shared_mlp",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.02301292317600545,
+      "interval95": [
+        -0.012672025591653847,
+        0.05757157295453772
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_shared_mlp",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0026513133852694042,
+      "interval95": [
+        -0.02127302692272011,
+        0.02603348389169442
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_deepsets",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.03456650459779904,
+      "interval95": [
+        -0.0018692453527033128,
+        0.07142289872789029
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_deepsets",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.014204894807062992,
+      "interval95": [
+        -0.008769488561876303,
+        0.038505165724651645
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_attention",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.029281103090212052,
+      "interval95": [
+        -0.0016654581148330071,
+        0.05913925507824514
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "v1_attention",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.00891949329947601,
+      "interval95": [
+        -0.010038697137871798,
+        0.027692910104837376
+      ]
+    },
+    {
+      "dataset": "tuna",
+      "model": "largest_past_share",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.020361609790736045,
+      "interval95": [
+        -0.050178026859464306,
+        0.01011167922265588
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "persistence",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.003933354027400229,
+      "interval95": [
+        0.0029827346697137587,
+        0.0052152653441024125
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "persistence",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.002696709517976452,
+      "interval95": [
+        0.0009718259974518689,
+        0.004294728232545701
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_shared",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0024745880437745814,
+      "interval95": [
+        0.000275333757698071,
+        0.004594436484262097
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_shared",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0012379435343508043,
+      "interval95": [
+        -0.0006588743063549365,
+        0.003075056543121626
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0025266635012640443,
+      "interval95": [
+        0.0005092220856749918,
+        0.004517530230608555
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_context",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0012900189918402674,
+      "interval95": [
+        -0.0004378868465072527,
+        0.0029189670059788088
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0012789067464804426,
+      "interval95": [
+        -0.0005421109940415773,
+        0.0032095146017945956
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 4.226223705666568e-05,
+      "interval95": [
+        -0.0007860832722018205,
+        0.0008196997703342074
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0012366445094237769,
+      "interval95": [
+        -0.0004991412287411627,
+        0.00321218622217584
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps6",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0014380257304196958,
+      "interval95": [
+        -0.0003208717367829476,
+        0.0034106050439978905
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps6",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00020138122099591847,
+      "interval95": [
+        -0.00013773016580096643,
+        0.0005508326843607875
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps2",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.002789370070631551,
+      "interval95": [
+        0.0005449810554486399,
+        0.004893413709852522
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps2",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0015527255612077743,
+      "interval95": [
+        -0.00022079660197048582,
+        0.0030869943675719846
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_maskaug",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.001090991150510187,
+      "interval95": [
+        -0.0004379397565071375,
+        0.0027797178796026847
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_maskaug",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.00014565335891359018,
+      "interval95": [
+        -0.0009212126413006859,
+        0.0005641142583815419
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "blend_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0012366445094237769,
+      "interval95": [
+        -0.0004991412287411627,
+        0.00321218622217584
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "blend_context",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l1",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0028263642306919677,
+      "interval95": [
+        0.0005905009176202682,
+        0.004946236681527868
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l1",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.001589719721268191,
+      "interval95": [
+        -0.0004569687297879654,
+        0.003453871633301211
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l2",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0022446376869745253,
+      "interval95": [
+        0.00022061560255533068,
+        0.0041428509564215435
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l2",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0010079931775507484,
+      "interval95": [
+        -0.0005947590892128409,
+        0.002511325027700226
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared_capacity",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0012895635576048478,
+      "interval95": [
+        -0.00033967066946044924,
+        0.003156058455420455
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared_capacity",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 5.291904818107089e-05,
+      "interval95": [
+        -0.0009123304581131646,
+        0.0010230414896625316
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "balzer_dirichlet_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.003975105985347774,
+      "interval95": [
+        0.0007039153493354173,
+        0.007260444944027092
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "balzer_dirichlet_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.002738461475923997,
+      "interval95": [
+        6.422714140721498e-06,
+        0.005465696678928115
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_uniform",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0002487242231030523,
+      "interval95": [
+        5.5363662039320675e-05,
+        0.0005201706678856647
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_uniform",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.000987920286320725,
+      "interval95": [
+        -0.0029108356920278084,
+        0.000745234322706958
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_clr_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 5.622960549468796e-05,
+      "interval95": [
+        -0.0020877699678272213,
+        0.002065782748667211
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_clr_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.001180414903929089,
+      "interval95": [
+        -0.0031795917563264353,
+        0.0008953788176401338
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0057085401494219295,
+      "interval95": [
+        0.0031334086134210577,
+        0.008524718258901312
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.004471895639998152,
+      "interval95": [
+        0.0021524884318190633,
+        0.006926511063345185
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0057085401494219295,
+      "interval95": [
+        0.0031334086134210577,
+        0.008524718258901312
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.004471895639998152,
+      "interval95": [
+        0.0021524884318190633,
+        0.006926511063345185
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_ridge",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0051009971691325555,
+      "interval95": [
+        0.002617125012112861,
+        0.007914096431065241
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_ridge",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0038643526597087778,
+      "interval95": [
+        0.0015733595033769648,
+        0.006399174825802301
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.001977901071657942,
+      "interval95": [
+        -0.0004497393449973633,
+        0.0043253748515983
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0007412565622341647,
+      "interval95": [
+        -0.0010557214486785302,
+        0.0024042496183594463
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.002458081157993648,
+      "interval95": [
+        4.811403731468158e-05,
+        0.004875540574190651
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0012214366485698712,
+      "interval95": [
+        -0.0006225664671817999,
+        0.0030113221347312412
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0014789466671761519,
+      "interval95": [
+        -0.0008918441421010356,
+        0.003912297168213387
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00024230215775237462,
+      "interval95": [
+        -0.0018001216563228086,
+        0.002042240925886716
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_mc16_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.004067921637702394,
+      "interval95": [
+        0.0021012352437703805,
+        0.006244935353500418
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_mc16_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.002831277128278616,
+      "interval95": [
+        0.0012615394073934173,
+        0.004371712686430821
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_augmented_full_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.002208664777795037,
+      "interval95": [
+        -8.896144059665731e-05,
+        0.004594616582304926
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_augmented_full_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0009720202683712598,
+      "interval95": [
+        -0.0007006754280451496,
+        0.0025663132666904863
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_mnl",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.006223847338620646,
+      "interval95": [
+        0.0034227513440514314,
+        0.009344384289112927
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_mnl",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.004987202829196868,
+      "interval95": [
+        0.0023011621981377625,
+        0.007853488702310691
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_dirichlet",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.005787454828137185,
+      "interval95": [
+        0.0031112277323467994,
+        0.008480880645130116
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_dirichlet",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.004550810318713407,
+      "interval95": [
+        0.0023922963155127387,
+        0.0068364614831297145
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_shared_mlp",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0021389057933862924,
+      "interval95": [
+        2.3081630116608445e-06,
+        0.004260263925715662
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_shared_mlp",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0009022612839625151,
+      "interval95": [
+        -0.0008379774490268225,
+        0.0024950746369535697
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_deepsets",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.002308243481493264,
+      "interval95": [
+        0.0001456426932005389,
+        0.004444843581900765
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_deepsets",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0010715989720694867,
+      "interval95": [
+        -0.0005641602805471063,
+        0.0026983784990811106
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_attention",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0025692377049267917,
+      "interval95": [
+        0.00034691964099814253,
+        0.004601117018092737
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_attention",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0013325931955030144,
+      "interval95": [
+        -0.0003604859158923926,
+        0.002927201460696958
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "largest_past_share",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0012366445094237769,
+      "interval95": [
+        -0.0032121862221758408,
+        0.0004991412287411627
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "persistence",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.007410969118492727,
+      "interval95": [
+        0.005763954064635841,
+        0.009277864163572552
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "persistence",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.004534426976032603,
+      "interval95": [
+        0.0021095262089587683,
+        0.0070705780596011635
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_shared",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004585763037283655,
+      "interval95": [
+        0.001949822383639412,
+        0.007256850544972543
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_shared",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.001709220894823532,
+      "interval95": [
+        -0.0002723465246961391,
+        0.003649784484332494
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004286475926702606,
+      "interval95": [
+        0.0015303848864613384,
+        0.0072861516964626075
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "direct_context",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0014099337842424823,
+      "interval95": [
+        -0.0006240518785032925,
+        0.00340861371150012
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.002583057173693406,
+      "interval95": [
+        0.0004517483333751227,
+        0.004931646285539705
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.00029348496876671696,
+      "interval95": [
+        -0.0013652062032740264,
+        0.0005713406969186795
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0028765421424601233,
+      "interval95": [
+        0.0008397688001164424,
+        0.00511809698654511
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps6",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0027450046874386274,
+      "interval95": [
+        0.0007526193079948,
+        0.004946535910577803
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps6",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.00013153745502149608,
+      "interval95": [
+        -0.0004321263211389089,
+        0.00018404666892432993
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps2",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004644947552663403,
+      "interval95": [
+        0.001974003535119029,
+        0.007256240418722715
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_eps2",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0017684054102032802,
+      "interval95": [
+        -7.58417977715512e-05,
+        0.0037311239018819557
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_maskaug",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0026796221274503576,
+      "interval95": [
+        0.0007998404353897546,
+        0.004651355448849815
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_context_maskaug",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.00019692001500976563,
+      "interval95": [
+        -0.0011869987093108153,
+        0.0006724590913076671
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "blend_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0028765421424601233,
+      "interval95": [
+        0.0008397688001164424,
+        0.00511809698654511
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "blend_context",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l1",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004278300385968229,
+      "interval95": [
+        0.0015681050023094475,
+        0.007074283064532699
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l1",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0014017582435081064,
+      "interval95": [
+        -0.0005287097523387895,
+        0.0032880049167512393
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l2",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004466512757209089,
+      "interval95": [
+        0.0018464813274285917,
+        0.007082568486543341
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "deephalo_l2",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0015899706147489653,
+      "interval95": [
+        -0.00036503544693484264,
+        0.003694001984677545
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared_capacity",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.002006040976846208,
+      "interval95": [
+        6.347458203246326e-05,
+        0.004129909377127558
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "residual_shared_capacity",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.0008705011656139156,
+      "interval95": [
+        -0.0018738505680357114,
+        -4.2995013484378914e-05
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "balzer_dirichlet_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.009776917711961394,
+      "interval95": [
+        0.006521025451673713,
+        0.013090182557922039
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "balzer_dirichlet_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.006900375569501271,
+      "interval95": [
+        0.00415521884457144,
+        0.009586101685805313
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_uniform",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.021307343111591444,
+      "interval95": [
+        0.018383082844359258,
+        0.024354177077680405
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_uniform",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.01843080096913132,
+      "interval95": [
+        0.01528053322887348,
+        0.02159519989423293
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_clr_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -1.6955705340602202e-05,
+      "interval95": [
+        -0.0020630680683445444,
+        0.0017462784178706955
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_clr_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.0028934978478007255,
+      "interval95": [
+        -0.00526439960440623,
+        -0.000553101647959806
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.029950576580310365,
+      "interval95": [
+        0.026130314667014598,
+        0.03404061998078673
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.027074034437850242,
+      "interval95": [
+        0.02346605477635028,
+        0.0309799584387049
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.029950576580310365,
+      "interval95": [
+        0.026130314667014598,
+        0.03404061998078673
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.027074034437850242,
+      "interval95": [
+        0.02346605477635028,
+        0.0309799584387049
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_ridge",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.03002732737980324,
+      "interval95": [
+        0.026044844363141213,
+        0.034282561683443596
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_ridge",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.02715078523734311,
+      "interval95": [
+        0.02335421009153238,
+        0.031153892478357446
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0044493488868047396,
+      "interval95": [
+        0.0010642114206660933,
+        0.007589329184123959
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_individual_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0015728067443446158,
+      "interval95": [
+        -0.0007930475041642906,
+        0.003844413157700254
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004872491488829579,
+      "interval95": [
+        0.0016594703332225816,
+        0.007929390411918417
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_pooled_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0019959493463694556,
+      "interval95": [
+        -0.0005761236282531986,
+        0.004443224118617766
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0041360207801577455,
+      "interval95": [
+        0.0011091977924981738,
+        0.0069920313400889215
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0012594786376976224,
+      "interval95": [
+        -0.0013278639005600496,
+        0.0037168645003975813
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_mc16_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.02379237444279535,
+      "interval95": [
+        0.020805789820834763,
+        0.02703568479218734
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_full_mc16_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.02091583230033522,
+      "interval95": [
+        0.017698873173414353,
+        0.024462090458013046
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_augmented_full_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.005236874470311133,
+      "interval95": [
+        0.0021115334654463426,
+        0.008161525086653593
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_augmented_full_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0023603323278510086,
+      "interval95": [
+        0.00016334115913117683,
+        0.004477036699738992
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_mnl",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.023966283837876964,
+      "interval95": [
+        0.020069955730622514,
+        0.028021724895185385
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_mnl",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.02108974169541684,
+      "interval95": [
+        0.017408418894162767,
+        0.024871180912521242
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_dirichlet",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.012634406392497752,
+      "interval95": [
+        0.009234387975383968,
+        0.016077933259823474
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_dirichlet",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.00975786425003763,
+      "interval95": [
+        0.0068352719203543045,
+        0.012712496980886659
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_shared_mlp",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004477267780177588,
+      "interval95": [
+        0.0015698402667119271,
+        0.007305739488023389
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_shared_mlp",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0016007256377174653,
+      "interval95": [
+        -0.0006346037612685519,
+        0.0036793039655888876
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_deepsets",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004087188456489828,
+      "interval95": [
+        0.0014330277271048044,
+        0.006900757602053145
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_deepsets",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0012106463140297045,
+      "interval95": [
+        -0.0006483766633645617,
+        0.003039080541182031
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_attention",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.004854907709873035,
+      "interval95": [
+        0.0022947253967720697,
+        0.007521980024473898
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "v1_attention",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.001978365567412912,
+      "interval95": [
+        0.00032558189792248807,
+        0.0036976590064007452
+      ]
+    },
+    {
+      "dataset": "aviation",
+      "model": "largest_past_share",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.0028765421424601233,
+      "interval95": [
+        -0.005118096986545111,
+        -0.0008397688001164424
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "persistence",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0038699796192909236,
+      "interval95": [
+        0.002380120298503626,
+        0.005728204670763716
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "persistence",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0033667338622950247,
+      "interval95": [
+        -2.586834517699444e-05,
+        0.006893188157328723
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_shared",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": -0.0006087370641115639,
+      "interval95": [
+        -0.00522307078352336,
+        0.003316537507447513
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_shared",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.001111982821107463,
+      "interval95": [
+        -0.0037907729278991212,
+        0.0015005614636853935
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0006060825708253239,
+      "interval95": [
+        -0.002778792236455181,
+        0.0038153806674160505
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_context",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00010283681382942528,
+      "interval95": [
+        -0.0018837222804604275,
+        0.0020934011469103593
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0009810778767267172,
+      "interval95": [
+        -0.001362023998920685,
+        0.0032089713620231056
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00047783211973081855,
+      "interval95": [
+        -0.0017507959749405177,
+        0.002456293368956754
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0005032457569958987,
+      "interval95": [
+        -0.00230022527876793,
+        0.0033810715956734154
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps6",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0009571025910231078,
+      "interval95": [
+        -0.0012480818963182777,
+        0.0031037301488462676
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps6",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00045385683402720915,
+      "interval95": [
+        -0.001629030930513249,
+        0.0023647446871206436
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps2",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": -0.0005968034225386668,
+      "interval95": [
+        -0.006046620287670521,
+        0.0037175920102400237
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps2",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0011000491795345657,
+      "interval95": [
+        -0.004831986215918462,
+        0.0020182621639256385
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_maskaug",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0011289239451461642,
+      "interval95": [
+        -0.001991219911025837,
+        0.004167588488996473
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_maskaug",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0006256781881502656,
+      "interval95": [
+        -0.0009916758560187494,
+        0.002270072589740502
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "blend_context",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.001570437629098085,
+      "interval95": [
+        -0.0011402671635340636,
+        0.004344259461949509
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "blend_context",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.0010671918721021864,
+      "interval95": [
+        0.0003967938042474041,
+        0.0018181956364528376
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l1",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0006146856038658704,
+      "interval95": [
+        -0.0034860658447292674,
+        0.004249292131651329
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l1",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00011143984686997214,
+      "interval95": [
+        -0.0019677231022915626,
+        0.00199276170750252
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l2",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.000679276782485195,
+      "interval95": [
+        -0.002824850388966432,
+        0.003966539691741572
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l2",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00017603102548929624,
+      "interval95": [
+        -0.0018064629990223223,
+        0.002130412432978051
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared_capacity",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": 0.0006558230402987208,
+      "interval95": [
+        -0.002557434006665804,
+        0.0036034263875249226
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared_capacity",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": 0.00015257728330282213,
+      "interval95": [
+        -0.001486373001864801,
+        0.0019866703339589363
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "balzer_dirichlet_boost",
+      "reference": "largest_past_share",
+      "k": 1,
+      "mean": -0.0005651370394561026,
+      "interval95": [
+        -0.006570089049326877,
+        0.004625270781417681
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "balzer_dirichlet_boost",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0010683827964520012,
+      "interval95": [
+        -0.005436956568866864,
+        0.003087855783666276
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "largest_past_share",
+      "reference": "residual_context",
+      "k": 1,
+      "mean": -0.0005032457569958987,
+      "interval95": [
+        -0.0033810715956734154,
+        0.0023002252787679284
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "persistence",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.006993581053975215,
+      "interval95": [
+        0.004397813866021929,
+        0.010025990540920796
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "persistence",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.001071710498751551,
+      "interval95": [
+        -0.005632290174577905,
+        0.0036264225590295156
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_shared",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.00043505639219802104,
+      "interval95": [
+        -0.0078046998181969815,
+        0.005857528019767919
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_shared",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.008500347944924786,
+      "interval95": [
+        -0.012985787791003728,
+        -0.004921845190146472
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": -0.0006023102336311477,
+      "interval95": [
+        -0.007144802953679472,
+        0.005352592670360872
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "direct_context",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.008667601786357915,
+      "interval95": [
+        -0.013080952800916217,
+        -0.004807589456622149
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.009355328226409693,
+      "interval95": [
+        0.004730615955349194,
+        0.014184178301281892
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.001290036673682927,
+      "interval95": [
+        -0.00034206560281388617,
+        0.0028380787826959184
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.008065291552726766,
+      "interval95": [
+        0.003312261249377873,
+        0.01303240590425334
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps6",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.008661128608170409,
+      "interval95": [
+        0.004116513477259762,
+        0.013059313043290452
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps6",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0005958370554436428,
+      "interval95": [
+        -0.0015404065041825594,
+        0.0028068329937896413
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps2",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.00031394719076935747,
+      "interval95": [
+        -0.007624930279359601,
+        0.007401628009558474
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_eps2",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.007751344361957409,
+      "interval95": [
+        -0.01244214390650036,
+        -0.004000375027118968
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_maskaug",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.009462442794775327,
+      "interval95": [
+        0.00528322690801512,
+        0.013473197750970996
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_context_maskaug",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.0013971512420485614,
+      "interval95": [
+        -0.00048082842427754364,
+        0.0034134168753093786
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "blend_context",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0018504740886714779,
+      "interval95": [
+        -0.0016061091017913103,
+        0.005367138201342131
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "blend_context",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.006214817464055289,
+      "interval95": [
+        -0.008371814902687036,
+        -0.004040888460437348
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l1",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0006643449134558238,
+      "interval95": [
+        -0.005149087677097432,
+        0.006443367230797772
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l1",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.007400946639270943,
+      "interval95": [
+        -0.011381595004413216,
+        -0.003534349208022011
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l2",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0018192822509485675,
+      "interval95": [
+        -0.004574719835848521,
+        0.008338894497764798
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "deephalo_l2",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.006246009301778199,
+      "interval95": [
+        -0.009966279716446072,
+        -0.0030186248390948653
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared_capacity",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.008863403618293112,
+      "interval95": [
+        0.0034875326071962904,
+        0.014098734825326755
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "residual_shared_capacity",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": 0.000798112065566346,
+      "interval95": [
+        -0.0008766372985877143,
+        0.002492107904860151
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "balzer_dirichlet_boost",
+      "reference": "largest_past_share",
+      "k": 2,
+      "mean": 0.0038670546766095665,
+      "interval95": [
+        -0.003455564919089764,
+        0.010040910354807737
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "balzer_dirichlet_boost",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.004198236876117199,
+      "interval95": [
+        -0.010196682276918459,
+        0.0010432837264934389
+      ]
+    },
+    {
+      "dataset": "aviation2026",
+      "model": "largest_past_share",
+      "reference": "residual_context",
+      "k": 2,
+      "mean": -0.008065291552726766,
+      "interval95": [
+        -0.013032405904253344,
+        -0.0033122612493778738
+      ]
+    }
+  ]
+}
