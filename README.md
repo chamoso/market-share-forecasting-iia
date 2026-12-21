@@ -7,7 +7,7 @@ Code for "When Competitive Context Cancels Out: Forced Independence of Irrelevan
 ```
 ./fetch_upstream.sh
 python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
-mkdir -p {benchmark,extension_v2,extension_v3,extension_v4,extension_v5,extension_v6,extension_v7,extension_v8,extension_v9,extension_v10,extension_v11,scalability,specialized_baseline}/{results,logs} extension_v7/diag extension_v9/synthetic {benchmark,extension_v2,extension_v6}/data
+mkdir -p {benchmark,extension_v2,extension_v3,extension_v4,extension_v5,extension_v6,extension_v7,extension_v8,extension_v9,extension_v10,extension_v11,extension_v12,scalability,specialized_baseline}/{results,logs} extension_v7/diag extension_v9/synthetic {benchmark,extension_v2,extension_v6}/data
 ```
 
 `fetch_upstream.sh` retrieves the DeepHalo and DirichletRegBoost sources at the commits used in the study.
@@ -47,6 +47,7 @@ Each stage directory contains its protocol (`PROTOCOL.md`), code, Slurm job scri
 | `extension_v9` | Ten seeds; capacity and tuning; synthetic control with ten seeds | `sbatch extension_v9/job.sh` | `python extension_v9/summarize.py` |
 | `extension_v10` | Eight learning rates and two widths on every panel, ten seeds | `sbatch extension_v10/job.sh` | `python extension_v10/summarize.py` |
 | `extension_v11` | The stage 10 grid under strict forecast origins (aviation and vendors) | `sbatch extension_v11/job.sh` | `python extension_v11/summarize.py` |
+| `extension_v12` | Vendor forecasts for October 2026 to September 2027, hashed before those months were retrieved | `sbatch extension_v12/job.sh` | `python extension_v12/evaluate.py --raw DIR --through YYYY-MM` |
 | `specialized_baseline` | Dirichlet boosting baseline (R) | `sbatch specialized_baseline/setup_r.sh`, `sbatch specialized_baseline/job.sh` | `python specialized_baseline/summarize.py` |
 | `scalability` | Permutation cost curves | `sbatch scalability/job.sh` | `python scalability/summarize.py` |
 

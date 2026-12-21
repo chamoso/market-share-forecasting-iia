@@ -734,6 +734,11 @@ def main():
     a26 = [s11[("aviation2026", c)]["persistence"] for c, _, _ in CFG]
     assert not zero_out(a26[0]) and zero_out(a26[1]) and zero_out(a26[2])
     qv = sv2["persistence"]
+    DG11 = json.loads((PROJ / "extension_v11/diagnose.json").read_text())
+    dg11 = DG11["configs"]["w128_lr8"]
+    assert dg11["non_iia"]["model"] == sv2["best_non_iia"] and dg11["iia"]["model"] == sv2["best_iia"]
+    assert dg11["non_iia"]["validation_tv"] < dg11["iia"]["validation_tv"] < DG11["validation_persistence_tv"]
+    assert dg11["iia"]["test_tv"] > dg11["test_persistence_tv"]
     av_abs = max(abs(s11[(k, c)]["cross"]["rel"]) for k in ("aviation", "aviation2026") for c, _, _ in CFG)
     w(r"\paragraph{Wider grid under strict origins} A last stage repeats the wider grid on the "
       "aviation and vendor panels with the strict-origin folds, under a protocol that fixed in "
@@ -746,10 +751,19 @@ def main():
       "number suggests. The selected non-IIA cell has a mean total variation of "
       f"{sv2['tv_non_iia']:.5f}, persistence {qv['tv_persistence']:.5f} and the selected IIA control "
       f"{sv2['tv_iia']:.5f}: the best cell of the whole grid is indistinguishable from persistence, "
-      f"{iv(qv)}, and the selected IIA control has a higher mean loss than persistence. On this panel a pooled context "
-      "lets a network recover a forecast as good as carrying the last composition forward, which "
-      "the selected learned attraction model does not reach; it does not yield a forecast that beats the "
-      "naive one. On the aviation panels no cross-family contrast exceeds "
+      f"{iv(qv)}, and the selected IIA control has a higher mean loss than persistence. Every model "
+      "starts from persistence, and the contextual cell is not persistence under another name: "
+      "its loss differs from that of persistence by "
+      f"{dg11['non_iia']['mean_abs_loss_gap_to_persistence']:.3f} per market and month on average, "
+      f"more than the {dg11['iia']['mean_abs_loss_gap_to_persistence']:.3f} of the IIA control. A "
+      "descriptive look at the fits, made after the results were known, shows where the advantage "
+      "goes. On the validation months both cells improve on persistence, by "
+      f"{100 * (1 - dg11['non_iia']['validation_tv'] / DG11['validation_persistence_tv']):.0f}\\% and "
+      f"{100 * (1 - dg11['iia']['validation_tv'] / DG11['validation_persistence_tv']):.0f}\\%. On test "
+      "months that begin a year after validation ends, the first improvement has fallen to zero "
+      "and the second has turned into a loss. Relaxing IIA therefore helps against the learned "
+      "attraction model on this panel, and neither model carries a gain over the naive forecast "
+      "across the twelve-month horizon. On the aviation panels no cross-family contrast exceeds "
       f"{100 * av_abs:.1f}\\% in absolute value or excludes zero. The best cell is indistinguishable "
       "from persistence on aviation 2023--25 and, with eight learning rates, better than "
       f"persistence on aviation 2026, {iv(a26[2])} at width 128.")

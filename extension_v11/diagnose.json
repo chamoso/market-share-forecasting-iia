@@ -1,0 +1,68 @@
+{
+ "validation_persistence_tv": 0.0716891274299673,
+ "configs": {
+  "w32_lr2": {
+   "non_iia": {
+    "model": "ctx_attention_linear_softmax",
+    "validation_tv": 0.060767701244487805,
+    "test_tv": 0.07865650764243197,
+    "mean_abs_loss_gap_to_persistence": 0.013100965354834949,
+    "loss_correlation_with_persistence": 0.943935547824858,
+    "initial_checkpoint_selected": 0,
+    "fits": 30
+   },
+   "iia": {
+    "model": "own_none_mlp_softmax",
+    "validation_tv": 0.06710705534476438,
+    "test_tv": 0.08304125214791949,
+    "mean_abs_loss_gap_to_persistence": 0.010759237264450149,
+    "loss_correlation_with_persistence": 0.9666843126918696,
+    "initial_checkpoint_selected": 1,
+    "fits": 30
+   },
+   "test_persistence_tv": 0.0782662960797562
+  },
+  "w32_lr8": {
+   "non_iia": {
+    "model": "ctx_attention_mlp_softmax",
+    "validation_tv": 0.05771096881210016,
+    "test_tv": 0.07838629401496836,
+    "mean_abs_loss_gap_to_persistence": 0.015930744777258747,
+    "loss_correlation_with_persistence": 0.9143809776223792,
+    "initial_checkpoint_selected": 0,
+    "fits": 30
+   },
+   "iia": {
+    "model": "own_none_linear_softmax",
+    "validation_tv": 0.0655944082835154,
+    "test_tv": 0.08248076237578547,
+    "mean_abs_loss_gap_to_persistence": 0.011621666443291667,
+    "loss_correlation_with_persistence": 0.9600577306471861,
+    "initial_checkpoint_selected": 0,
+    "fits": 30
+   },
+   "test_persistence_tv": 0.0782662960797562
+  },
+  "w128_lr8": {
+   "non_iia": {
+    "model": "ctx_attention_linear_softmax",
+    "validation_tv": 0.05749078009581596,
+    "test_tv": 0.07809723291800703,
+    "mean_abs_loss_gap_to_persistence": 0.015715874481352633,
+    "loss_correlation_with_persistence": 0.9119048025757839,
+    "initial_checkpoint_selected": 0,
+    "fits": 30
+   },
+   "iia": {
+    "model": "own_none_linear_softmax",
+    "validation_tv": 0.06533957959641178,
+    "test_tv": 0.08279142204198614,
+    "mean_abs_loss_gap_to_persistence": 0.011339615506412477,
+    "loss_correlation_with_persistence": 0.9633883677414573,
+    "initial_checkpoint_selected": 0,
+    "fits": 30
+   },
+   "test_persistence_tv": 0.0782662960797562
+  }
+ }
+}
