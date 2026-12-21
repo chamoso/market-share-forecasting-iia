@@ -348,7 +348,9 @@ def main():
       f"on the two aviation panels {A['aviation']['within'] + A['aviation2026']['within']} of 26 "
       "do. Aviation and vendors carry no alternative-specific covariate other than the lagged "
       "share, so they test whether the composition of rivals' past shares matters beyond one's "
-      "own, and bound that effect tightly.")
+      "own, and bound that effect tightly. The aviation difference is smaller than the one per "
+      "cent that the intervals cannot resolve under an exact null "
+      "(Section~\\ref{sec:synthetic}), so we read only the tuna contrast as an effect.")
     w("")
     v = A["vendors"]
     soft = [c for c in v["nd"] if c["normalisation"] == "softmax"]
@@ -383,7 +385,7 @@ def main():
       f"{len(sens)} cells of the four retail and aviation panels whose median third-party "
       f"sensitivity exceeds {sci(ZERO)}, the correlation between $\\log_{{10}}$ sensitivity and the "
       f"matched contrast is ${overall:+.2f}$, and the per-panel values range from "
-      f"${min(per_panel):+.2f}$ to ${max(per_panel):+.2f}$ (Appendix~\\ref{{app:grid}}).")
+      f"${min(per_panel):+.2f}$ to ${max(per_panel):+.2f}$ (\\ref{{app:grid}}).")
     w("")
 
     # ------------------------------------------------------------------ 5.3 known mix
@@ -482,7 +484,7 @@ def main():
       "validation ending at the first forecast origin of each test block leaves the matched "
       f"contrasts where they were: {sa['within']}, {s26['within']} and {sv['within']} of 13 lie "
       "within the margin on aviation 2023--25, aviation 2026 and vendors, as under the main folds "
-      f"(Table~\ref{{tab:strict}}). The cross-family contrast is {pct(sa['cross_rel'])} and "
+      f"(Table~\\ref{{tab:strict}}). The cross-family contrast is {pct(sa['cross_rel'])} and "
       f"{pct(s26['cross_rel'])} on the aviation panels, with intervals that now contain zero, and "
       f"{pct(sv['cross_rel'])} [{pct(sv['cross_rel_lo'])}, {pct(sv['cross_rel_hi'])}] on vendors, "
       "where the strict design strengthens the advantage of the non-IIA cell. What the strict "
@@ -570,6 +572,103 @@ def main():
       "concerns few forecasts.")
     w("")
 
+    # ------------------------------------------------------------------ stage 9: seeds, capacity
+    S9 = json.loads((PROJ / "extension_v9/summary.json").read_text())
+    P9 = S9["panels"]
+    assert all(P9[k]["configs"]["w32_lr2"]["seeds"] == 10 for k in P9) and len(S9["synthetic"]) == 16
+    assert all(P9[k]["reproduction"]["max_abs_tv"] == 0.0 for k in P9)
+    assert sum(c["failed"] for k in P9 for c in P9[k]["configs"].values()) == 0
+    for k in LAGGED + ["orange_mix", "tuna_mix"]:      # seeds 0-2 of stage 9 give the main analysis
+        assert P9[k]["three_seeds"]["market_time"]["within"] == A[k]["within"], k
+        assert abs(P9[k]["three_seeds"]["cross"]["rel"] - A[k]["cross_rel"]) < 1e-9, k
+    b9 = {k: P9[k]["configs"]["w32_lr2"] for k in P9}
+    def iv(c, kind="sa"): return f"{pct(c['rel'])} [{pct(c[kind + '_lo'])}, {pct(c[kind + '_hi'])}]"
+    ten = S9["lagged_within"]
+    sds = [100 * b9[k]["cross"]["seed_sd"] for k in LAGGED]
+    zero_out = lambda c: c["sa_hi"] < 0 or c["sa_lo"] > 0
+    assert zero_out(b9["tuna"]["cross"]) and not any(zero_out(b9[k]["cross"]) for k in LAGGED if k != "tuna")
+    w(r"\paragraph{Training variation} The main tables rest on three seeds and on intervals that "
+      "resample markets and periods only. We refit every panel with ten seeds and add a "
+      "\\emph{seed-aware} interval, in which the seeds of each fold are resampled together with "
+      "markets and calendar blocks (Table~\\ref{tab:seeds}). Seeds 0 to 2 reproduce every "
+      "non-attention fit of the main tables exactly. With ten seeds, "
+      f"{ten['seed_aware']} of {nl} lagged matched contrasts lie within $\\pm5\\%$ under the "
+      f"seed-aware interval and {ten['market_time']} under the original one, against "
+      f"{ten['three_seeds']} with three seeds. Across families, the gain on tuna remains, "
+      f"{iv(b9['tuna']['cross'])}, and it is the only lagged cross-family contrast whose seed-aware "
+      f"interval excludes zero. On aviation 2023--25 the contrast is {iv(b9['aviation']['cross'])}, "
+      f"so the small gain of Section~\\ref{{sec:audit4}} does not survive, and on vendors it is "
+      f"{iv(b9['vendors']['cross'])}. The standard deviation of a cross-family contrast across "
+      f"seeds is between {min(sds):.1f}\\% and {max(sds):.1f}\\% of the control's loss, the same "
+      "order as the effects in question, so three seeds cannot resolve differences of one or two "
+      "per cent.")
+    w("")
+    w(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}")
+    w(r"\caption{Training variation. Matched contrasts within $\pm5\%$ and cross-family contrast "
+      r"relative to the IIA control, with three seeds and the market and period bootstrap of the "
+      r"main tables, and with ten seeds and the seed-aware bootstrap. \emph{Seed SD} is the "
+      r"standard deviation of the ten-seed cross-family contrast across seeds.}\label{tab:seeds}")
+    w(r"\begin{tabular}{lrlrlr}\toprule")
+    w(r" & \multicolumn{2}{c}{Three seeds} & \multicolumn{3}{c}{Ten seeds, seed-aware}\\")
+    w(r"\cmidrule(lr){2-3}\cmidrule(lr){4-6}")
+    w(r"Panel & Within & Cross-family [95\% interval] & Within & Cross-family [95\% interval] & Seed SD\\\midrule")
+    for k in KL + KM:
+        t3, c = P9[k]["three_seeds"], b9[k]
+        w(f"{LABEL[k]} & {t3['market_time']['within']} & {iv(t3['cross'], 'mt')} & "
+          f"{c['seed_aware']['within']} & {iv(c['cross'])} & {100 * c['cross']['seed_sd']:.1f}\\%\\\\")
+    w(r"\bottomrule\end{tabular}\end{table}")
+    w("")
+    CAP = ("orange", "tuna", "orange_mix", "tuna_mix")
+    CFG = (("w32_lr2", 32, "2"), ("w32_lr4", 32, "4"), ("w128_lr2", 128, "2"), ("w128_lr4", 128, "4"))
+    capc = {(k, c): P9[k]["configs"][c] for k in CAP for c, _, _ in CFG}
+    big = [kc for kc, c in capc.items() if c["cross"]["rel"] < -MARGIN]
+    assert not big, big
+    excl = [(k, c) for (k, c), v in capc.items() if c != "w32_lr2" and zero_out(v["cross"])]
+    assert excl == [("tuna_mix", "w128_lr2")], excl
+    tl, tw = capc[("tuna", "w32_lr2")], capc[("tuna", "w32_lr4")]
+    tmx = capc[("tuna_mix", "w128_lr2")]
+    hi = lambda k: 100 * capc[(k, "w32_lr4")]["lr_highest"]
+    lo = lambda k: 100 * capc[(k, "w32_lr4")]["lr_lowest"]
+    capd = {k: P9[k]["capacity"] for k in CAP}
+    cap_out = [(k, f) for k in CAP for f in ("iia", "non_iia") if zero_out(capd[k][f])]
+    assert cap_out == [("tuna_mix", "iia")] and capd["tuna_mix"]["iia"]["rel"] > 0, cap_out
+    w(r"\paragraph{Capacity and tuning} Every network in the main grid has width 32 and a learning "
+      "rate chosen between two values. On the retail panels we refit the grid with width 128 and "
+      "with four learning rates, from 0.0003 to 0.01, again with ten seeds "
+      "(Table~\\ref{tab:capacity}). In none of the sixteen panel-configurations does the selected "
+      "non-IIA cell improve on the selected IIA control by more than 5\\%. The gain on tuna under "
+      f"lagged predictors depends on tuning: it is {iv(tl['cross'])} with two learning rates and "
+      f"{iv(tw['cross'])} with four, because the wider search lowers the loss of the IIA control "
+      f"from {tl['tv_iia']:.5f} to {tw['tv_iia']:.5f} and that of the non-IIA cell only from "
+      f"{tl['tv_non_iia']:.5f} to {tw['tv_non_iia']:.5f}. With the known mix, one configuration on "
+      f"tuna favours the non-IIA cell with an interval that excludes zero, {iv(tmx['cross'])} at "
+      "width 128 with two learning rates, and no other does. Width and tuning do not move the level "
+      "of the losses in a consistent direction: the widest and best tuned configuration is not "
+      "distinguishable from the base one for either family on any panel, except for the IIA "
+      f"control on tuna with the known mix, where it is {100 * capd['tuna_mix']['iia']['rel']:.1f}\\% worse; "
+      "that panel validates on 23 to 30 weeks. The wider learning-rate grid is itself binding: with "
+      f"four rates the largest is selected in {hi('tuna'):.0f}\\% of the lagged tuna fits and in "
+      f"{hi('orange_mix'):.0f}\\% and {hi('tuna_mix'):.0f}\\% of the orange-juice and tuna fits "
+      "with the known mix, and the "
+      f"smallest in {lo('orange'):.0f}\\% of the lagged orange-juice fits.")
+    w("")
+    w(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}")
+    w(r"\caption{Capacity and tuning on the retail panels, ten seeds. Mean total variation of the "
+      r"validation-selected IIA and non-IIA cells for each width and number of candidate learning "
+      r"rates, their contrast relative to the IIA control with a seed-aware 95\% interval, and the "
+      r"matched contrasts within $\pm5\%$ under that interval.}\label{tab:capacity}")
+    w(r"\begin{tabular}{lrrrrlr}\toprule")
+    w(r"Panel & Width & Rates & IIA & Non-IIA & Cross-family [95\% interval] & Within\\\midrule")
+    for i, k in enumerate(CAP):
+        if i:
+            w(r"\midrule")
+        for j, (c, width, rates) in enumerate(CFG):
+            v_ = capc[(k, c)]
+            w(f"{LABEL[k] if j == 0 else ''} & {width} & {rates} & {v_['tv_iia']:.5f} & "
+              f"{v_['tv_non_iia']:.5f} & {iv(v_['cross'])} & {v_['seed_aware']['within']}\\\\")
+    w(r"\bottomrule\end{tabular}\end{table}")
+    w("")
+
     # ------------------------------------------------------------------ 5.5 synthetic control
     S8 = json.loads((PROJ / "extension_v8/summary.json").read_text())
     assert len(S8) == 40, f"stage 8 incomplete: {len(S8)} of 40 configurations"
@@ -577,6 +676,8 @@ def main():
     gammas = sorted({r["gamma"] for r in S8})
     detected = lambda r: r["cross_rel_hi"] < 0
     w(r"\subsection{Synthetic positive control}\label{sec:synthetic}")
+    syn9 = {r["tag"]: r for r in S9["synthetic"]}
+    assert S9["synthetic_null"]["three_market"] == sum(1 for r in S8 if r["gamma"] == 0 and not (r["cross_rel_lo"] <= 0 <= r["cross_rel_hi"]))
     null = [r for r in S8 if r["gamma"] == 0]
     first = {}
     for dgp in ("clutter", "similarity"):
@@ -634,8 +735,15 @@ def main():
       f"shows a gain larger than {-100 * min(r['cross_rel'] for r in small):.1f}\\%. Under exact IIA "
       f"every cross-family contrast lies within $\\pm{100 * nullmax:.1f}\\%$, although {null_sig} of "
       f"{len(null)} intervals exclude zero; the bootstrap describes the sampling of test markets "
-      "and not the variation of training, so differences below about one per cent should not be "
-      "read as effects, on these panels or on the real ones.")
+      "and not the variation of training. Repeating the configurations with $\\gamma\\le0.25$ "
+      "with ten seeds and the seed-aware interval, "
+      f"{S9['synthetic_null']['ten_seed_aware']} of {S9['synthetic_null']['n_null']} null intervals "
+      "still exclude zero, since resampling seeds does not resample the training markets, and "
+      f"every null contrast lies within $\\pm{100 * S9['synthetic_null']['max_abs_rel_ten']:.1f}\\%$; "
+      "the gains at $\\gamma=0.25$ with 5,000 markets and low noise are "
+      f"{pct(syn9['clutter_g025_k300_n5000']['ten']['rel'])} and "
+      f"{pct(syn9['similarity_g025_k300_n5000']['ten']['rel'])}. Differences below about one per "
+      "cent should therefore not be read as effects, on these panels or on the real ones.")
     w("")
     fitted_real = [sw["orange_mix"]["swap_cov_mean_median"], sw["tuna_mix"]["swap_cov_mean_median"]]
     w("The planted index calibrates the real panels. At $\\gamma=0.25$ the composition-preserving "
@@ -700,7 +808,7 @@ def main():
       "weaker elsewhere, most clearly on aviation, where it has no lagged-share offset to "
       "start from. The best results of the earlier regression-adapter benchmark, 0.34587 on "
       "orange juice and 0.24898 on tuna, are of the same order as the lagged models above "
-      r"(Appendix~\ref{app:legacy}).")
+      r"(\ref{app:legacy}).")
 
     (ROOT / "results_main.tex").write_text(fit_tables("\n".join(out)) + "\n")
 

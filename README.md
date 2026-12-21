@@ -7,7 +7,7 @@ Code for "When Competitive Context Cancels Out: Forced Independence of Irrelevan
 ```
 ./fetch_upstream.sh
 python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
-mkdir -p {benchmark,extension_v2,extension_v3,extension_v4,extension_v5,extension_v6,extension_v7,extension_v8,scalability,specialized_baseline}/{results,logs} extension_v7/diag {benchmark,extension_v2,extension_v6}/data
+mkdir -p {benchmark,extension_v2,extension_v3,extension_v4,extension_v5,extension_v6,extension_v7,extension_v8,extension_v9,scalability,specialized_baseline}/{results,logs} extension_v7/diag extension_v9/synthetic {benchmark,extension_v2,extension_v6}/data
 ```
 
 `fetch_upstream.sh` retrieves the DeepHalo and DirichletRegBoost sources at the commits used in the study.
@@ -44,8 +44,11 @@ Each stage directory contains its protocol (`PROTOCOL.md`), code, Slurm job scri
 | `extension_v6` | Lagged and known-mix information sets | `sbatch extension_v6/job.sh` | `python extension_v6/summarize.py` |
 | `extension_v7` | Strict forecast origins; diagnostics | `sbatch extension_v7/job.sh` | `python extension_v7/summarize.py` |
 | `extension_v8` | Synthetic positive control | `sbatch extension_v8/job.sh` | `python extension_v8/summarize.py` |
+| `extension_v9` | Ten seeds; capacity and tuning; synthetic control with ten seeds | `sbatch extension_v9/job.sh` | `python extension_v9/summarize.py` |
 | `specialized_baseline` | Dirichlet boosting baseline (R) | `sbatch specialized_baseline/setup_r.sh`, `sbatch specialized_baseline/job.sh` | `python specialized_baseline/summarize.py` |
 | `scalability` | Permutation cost curves | `sbatch scalability/job.sh` | `python scalability/summarize.py` |
+
+`confirmatory` holds the protocol and code sealed on 22 September 2026 for the July to December 2026 aviation window, which has not been run; its seal is `seal.sha256`.
 
 Sealed files are listed in each `protocol.sha256` and can be checked from the stage directory with `shasum -a 256 -c` (the seals of `extension_v2` and `extension_v3` list paths with a `revision_2026/` prefix: check them from a parent directory where this folder is named `revision_2026`).
 
