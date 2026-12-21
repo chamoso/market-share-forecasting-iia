@@ -582,7 +582,8 @@ def main():
         assert P9[k]["three_seeds"]["market_time"]["within"] == A[k]["within"], k
         assert abs(P9[k]["three_seeds"]["cross"]["rel"] - A[k]["cross_rel"]) < 1e-9, k
     b9 = {k: P9[k]["configs"]["w32_lr2"] for k in P9}
-    def iv(c, kind="sa"): return f"{pct(c['rel'])} [{pct(c[kind + '_lo'])}, {pct(c[kind + '_hi'])}]"
+    def pz(x): return pct(x, 2) if x and abs(100 * x) < 0.05 else pct(x)
+    def iv(c, kind="sa"): return f"{pct(c['rel'])} [{pz(c[kind + '_lo'])}, {pz(c[kind + '_hi'])}]"
     ten = S9["lagged_within"]
     sds = [100 * b9[k]["cross"]["seed_sd"] for k in LAGGED]
     zero_out = lambda c: c["sa_hi"] < 0 or c["sa_lo"] > 0
@@ -618,54 +619,103 @@ def main():
           f"{c['seed_aware']['within']} & {iv(c['cross'])} & {100 * c['cross']['seed_sd']:.1f}\\%\\\\")
     w(r"\bottomrule\end{tabular}\end{table}")
     w("")
-    CAP = ("orange", "tuna", "orange_mix", "tuna_mix")
-    CFG = (("w32_lr2", 32, "2"), ("w32_lr4", 32, "4"), ("w128_lr2", 128, "2"), ("w128_lr4", 128, "4"))
-    capc = {(k, c): P9[k]["configs"][c] for k in CAP for c, _, _ in CFG}
-    big = [kc for kc, c in capc.items() if c["cross"]["rel"] < -MARGIN]
-    assert not big, big
-    excl = [(k, c) for (k, c), v in capc.items() if c != "w32_lr2" and zero_out(v["cross"])]
-    assert excl == [("tuna_mix", "w128_lr2")], excl
-    tl, tw = capc[("tuna", "w32_lr2")], capc[("tuna", "w32_lr4")]
-    tmx = capc[("tuna_mix", "w128_lr2")]
-    hi = lambda k: 100 * capc[(k, "w32_lr4")]["lr_highest"]
-    lo = lambda k: 100 * capc[(k, "w32_lr4")]["lr_lowest"]
-    capd = {k: P9[k]["capacity"] for k in CAP}
-    cap_out = [(k, f) for k in CAP for f in ("iia", "non_iia") if zero_out(capd[k][f])]
-    assert cap_out == [("tuna_mix", "iia")] and capd["tuna_mix"]["iia"]["rel"] > 0, cap_out
+    # ------------------------------------------------------------------ stage 10: capacity, tuning
+    P10 = json.loads((PROJ / "extension_v10/summary.json").read_text())
+    CAP = KL + KM
+    CFG = (("w32_lr2", 32, "2"), ("w32_lr8", 32, "8"), ("w128_lr8", 128, "8"))
+    WIDE = ("w32_lr8", "w128_lr8")
+    assert set(P10) == set(CAP) and all(P10[k]["reproduction"]["max_abs_tv"] == 0.0 for k in CAP)
+    capc = {(k, c): P10[k]["configs"][c] for k in CAP for c, _, _ in CFG}
+    assert all(v["seeds"] == 10 and v["failed"] == 0 for v in capc.values())
+    for k in CAP:                                       # the base configuration is stage 9 again
+        assert abs(capc[(k, "w32_lr2")]["cross"]["rel"] - b9[k]["cross"]["rel"]) < 1e-12, k
+    c_big = sorted({k for (k, c), v in capc.items() if c in WIDE and v["cross"]["rel"] < -MARGIN})
+    assert c_big == ["vendors"], c_big
+    c_rest = [k for k in KL if k != "vendors"]
+    gain_out = [(k, c) for k in c_rest for c in WIDE if capc[(k, c)]["cross"]["sa_hi"] < 0]
+    iia_out = [(k, c) for k in c_rest for c in WIDE if capc[(k, c)]["cross"]["sa_lo"] > 0]
+    assert not gain_out and iia_out == [("tuna", "w128_lr8")], (gain_out, iia_out)
+    best_rest = min(((capc[(k, c)]["cross"]["rel"], k, c) for k in c_rest for c in WIDE))
+    c_tl, c_tw, c_tww = (capc[("tuna", c)] for c, _, _ in CFG)
+    vb, vn, vw = (capc[("vendors", c)] for c, _, _ in CFG)
+    assert zero_out(vn["cross"]) and zero_out(vw["cross"]) and zero_out(vw["cross_js"])
+    assert vw["best_non_iia"] == vn["best_non_iia"] == "ctx_attention_linear_softmax"
+    vcap = P10["vendors"]["capacity"]["w128_lr8"]
+    assert zero_out(vcap["non_iia"]) and not zero_out(vcap["iia"])
+    mix_out = [(k, c) for k in KM for c in WIDE if zero_out(capc[(k, c)]["cross"])]
+    assert mix_out == [("orange_mix", "w128_lr8")], mix_out
+    c_om, c_tm = capc[("orange_mix", "w128_lr8")], capc[("tuna_mix", "w128_lr8")]
+    c_tmn = capc[("tuna_mix", "w32_lr8")]
+    c_tmcap = P10["tuna_mix"]["capacity"]
+    assert all(c_tmcap[c]["iia"]["sa_lo"] > 0 for c in WIDE)
+    n_int = sum(capc[(k, c)]["interior"] for k in CAP for c in WIDE)
+    low = lambda k, c: 100 * capc[(k, c)]["lr_share"]["3e-05"]
+    high = lambda k, c: 100 * capc[(k, c)]["lr_share"]["0.1"]
+    lag_within = {c: sum(capc[(k, c)]["seed_aware"]["within"] for k in KL) for c in WIDE}
+    mix_within = {c: sum(capc[(k, c)]["seed_aware"]["within"] for k in KM) for c in WIDE}
+    assert mix_within["w32_lr8"] == mix_within["w128_lr8"]
     w(r"\paragraph{Capacity and tuning} Every network in the main grid has width 32 and a learning "
-      "rate chosen between two values. On the retail panels we refit the grid with width 128 and "
-      "with four learning rates, from 0.0003 to 0.01, again with ten seeds "
-      "(Table~\\ref{tab:capacity}). In none of the sixteen panel-configurations does the selected "
-      "non-IIA cell improve on the selected IIA control by more than 5\\%. The gain on tuna under "
-      f"lagged predictors depends on tuning: it is {iv(tl['cross'])} with two learning rates and "
-      f"{iv(tw['cross'])} with four, because the wider search lowers the loss of the IIA control "
-      f"from {tl['tv_iia']:.5f} to {tw['tv_iia']:.5f} and that of the non-IIA cell only from "
-      f"{tl['tv_non_iia']:.5f} to {tw['tv_non_iia']:.5f}. With the known mix, one configuration on "
-      f"tuna favours the non-IIA cell with an interval that excludes zero, {iv(tmx['cross'])} at "
-      "width 128 with two learning rates, and no other does. Width and tuning do not move the level "
-      "of the losses in a consistent direction: the widest and best tuned configuration is not "
-      "distinguishable from the base one for either family on any panel, except for the IIA "
-      f"control on tuna with the known mix, where it is {100 * capd['tuna_mix']['iia']['rel']:.1f}\\% worse; "
-      "that panel validates on 23 to 30 weeks. The wider learning-rate grid is itself binding: with "
-      f"four rates the largest is selected in {hi('tuna'):.0f}\\% of the lagged tuna fits and in "
-      f"{hi('orange_mix'):.0f}\\% and {hi('tuna_mix'):.0f}\\% of the orange-juice and tuna fits "
-      "with the known mix, and the "
-      f"smallest in {lo('orange'):.0f}\\% of the lagged orange-juice fits.")
+      "rate chosen between two values. We refit the seven panels with widths 32 and 128 and with "
+      "eight learning rates, from 0.00003 to 0.1, again with ten seeds, under a protocol that fixed "
+      "the reading in advance: a gain of the selected non-IIA cell above 5\\% in any panel "
+      "withdraws, for that panel, the claim that relaxing IIA brings little "
+      "(Table~\\ref{tab:capacity}). On the retail and aviation panels under lagged predictors the "
+      "claim stands. In none of their eight wider configurations does the non-IIA cell gain with an "
+      f"interval that excludes zero, the largest gain is {iv(capc[(best_rest[1], best_rest[2])]['cross'])} "
+      f"on {LABEL[best_rest[1]][0].lower() + LABEL[best_rest[1]][1:]}, and on tuna at width 128 the IIA control is ahead, "
+      f"{iv(c_tww['cross'])}. The gain on tuna in the main tables was an effect of tuning: it is "
+      f"{iv(c_tl['cross'])} with two learning rates and {iv(c_tw['cross'])} with eight, because the "
+      f"wider search lowers the loss of the IIA control from {c_tl['tv_iia']:.5f} to "
+      f"{c_tw['tv_iia']:.5f} and leaves that of the non-IIA cell at {c_tw['tv_non_iia']:.5f}, from "
+      f"{c_tl['tv_non_iia']:.5f}. Under lagged predictors {lag_within['w32_lr8']} and "
+      f"{lag_within['w128_lr8']} of {nl} matched contrasts lie within $\\pm5\\%$ at widths 32 and "
+      "128.")
     w("")
-    w(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}")
-    w(r"\caption{Capacity and tuning on the retail panels, ten seeds. Mean total variation of the "
-      r"validation-selected IIA and non-IIA cells for each width and number of candidate learning "
-      r"rates, their contrast relative to the IIA control with a seed-aware 95\% interval, and the "
-      r"matched contrasts within $\pm5\%$ under that interval.}\label{tab:capacity}")
-    w(r"\begin{tabular}{lrrrrlr}\toprule")
-    w(r"Panel & Width & Rates & IIA & Non-IIA & Cross-family [95\% interval] & Within\\\midrule")
+    w("On mobile vendors the claim does not stand. The cross-family gain is "
+      f"{iv(vb['cross'])} in the base configuration, {iv(vn['cross'])} with eight learning rates "
+      f"and {iv(vw['cross'])} at width 128, where it is {iv(vw['cross_js'])} in Jensen--Shannon "
+      f"divergence and only {vw['seed_aware']['within']} of 13 matched contrasts lie within the "
+      f"margin, {vw['seed_aware']['favour_ctx']} of them favouring context. We therefore withdraw "
+      "the claim for this panel. The gain comes from the contextual side: the selected non-IIA "
+      "cell, attention pooling with a linear readout and a softmax, lowers its loss by "
+      f"{-100 * vcap['non_iia']['rel']:.1f}\\% [{-100 * vcap['non_iia']['sa_hi']:.1f}, "
+      f"{-100 * vcap['non_iia']['sa_lo']:.1f}] between the base and the widest configuration, "
+      "while the IIA control does not improve, "
+      f"{iv(vcap['iia'])}. These are the main folds of the panel, in which early test months are "
+      "forecast by models validated after the origin (Section~\\ref{sec:limits}); the strict-origin "
+      "refit was not repeated with the wider grid.")
+    w("")
+    w("With the known marketing mix the wider configurations favour the non-IIA cell by less than "
+      f"the margin: {iv(c_om['cross'])} on orange juice and {iv(c_tm['cross'])} on tuna at width 128, "
+      "the first with an interval that excludes zero, and "
+      f"{mix_within['w32_lr8']} of {len(mix_nd)} matched contrasts "
+      "lie within the margin at either width. On tuna the sign differs from the base "
+      f"configuration because the wider search makes the IIA control "
+      f"{100 * c_tmcap['w32_lr8']['iia']['rel']:.1f}\\% worse on the test weeks; that panel validates "
+      "on 23 to 30 weeks, too few to choose among eight rates reliably. The eight-rate search is "
+      f"interior, with the two extreme rates selected in at most 10\\% of the fits, in {n_int} of "
+      "the 14 wider configurations. Elsewhere the smallest rate is selected in "
+      f"{low('orange', 'w128_lr8'):.0f}\\% of the orange-juice fits and "
+      f"{low('aviation', 'w128_lr8'):.0f}\\% of the aviation 2023--25 fits at width 128, and the "
+      f"largest in {high('tuna', 'w32_lr8'):.0f}\\% of the tuna fits at width 32. We did not extend "
+      "the grid again.")
+    w("")
+    w(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}")
+    w(r"\caption{Capacity and tuning, ten seeds. Mean total variation of the validation-selected "
+      r"IIA and non-IIA cells for each width and number of candidate learning rates, their "
+      r"contrast relative to the IIA control with a seed-aware 95\% interval, the matched "
+      r"contrasts within $\pm5\%$ under that interval, and the share of fits that select the "
+      r"smallest or the largest rate (\emph{Edge}).}\label{tab:capacity}")
+    w(r"\begin{tabular}{lrrrrlrr}\toprule")
+    w(r"Panel & Width & Rates & IIA & Non-IIA & Cross-family [95\% interval] & Within & Edge\\\midrule")
     for i, k in enumerate(CAP):
         if i:
             w(r"\midrule")
         for j, (c, width, rates) in enumerate(CFG):
             v_ = capc[(k, c)]
             w(f"{LABEL[k] if j == 0 else ''} & {width} & {rates} & {v_['tv_iia']:.5f} & "
-              f"{v_['tv_non_iia']:.5f} & {iv(v_['cross'])} & {v_['seed_aware']['within']}\\\\")
+              f"{v_['tv_non_iia']:.5f} & {iv(v_['cross'])} & {v_['seed_aware']['within']} & "
+              f"{100 * v_['lr_edge']:.0f}\\%\\\\")
     w(r"\bottomrule\end{tabular}\end{table}")
     w("")
 
@@ -879,6 +929,7 @@ def main():
     M("nContrastsLag", tot["n"]); M("nWithinLag", tot["within"]); M("nTightLag", tot["tight"])
     M("nFavCtxLag", tot["ctx"]); M("nFavIIALag", tot["iia"]); M("nIncLag", tot["inc"])
     M("nContrastsAll", len(all_nd)); M("nWithinAll", all_within)
+    M("nContrastsMix", len(mix_nd)); M("nWithinMix", all_within - tot["within"])
     M("nEvalTotal", len(r4) + len(rec["vendors"]) + v6["n"])
     M("degMax", sci(max(deg4, A["vendors"]["deg_max"], v6deg)).strip("$"))
     M("mixGainOrange", f"{-100 * io['mean'] / io['tv_lag']:.0f}"); M("mixGainTuna", f"{-100 * it['mean'] / it['tv_lag']:.0f}")
@@ -889,6 +940,10 @@ def main():
     M("nCollapsed", len(collapsed)); M("eqDefect", sci(max(eq4, A["vendors"]["equivariance"]), 2).strip("$"))
     M("bestGainLag", pct(min(A[k]["best_gain"] for k in LAGGED)))
     M("crossVendorsStrict", f"{-100 * sv['cross_rel']:.1f}")
+    M("capVendorsWide", f"{-100 * vw['cross']['rel']:.1f}"); M("capVendorsNarrow", f"{-100 * vn['cross']['rel']:.1f}")
+    M("capVendorsWideLo", f"{-100 * vw['cross']['sa_hi']:.1f}"); M("capVendorsWideHi", f"{-100 * vw['cross']['sa_lo']:.1f}")
+    M("capMixMax", f"{max(-100 * capc[(k, c)]['cross']['rel'] for k in KM for c in WIDE):.1f}")
+    M("capVendorsJS", f"{-100 * vw['cross_js']['rel']:.1f}")
     M("crossVendorsJS", f"{-100 * cr('vendors', 'js')['rel']:.1f}")
     M("nWithinLagJS", count(KL, "js", 50))
     (ROOT / "numbers.tex").write_text("% generated by build_paper.py; do not edit\n" + "".join(
