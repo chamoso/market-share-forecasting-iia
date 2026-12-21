@@ -682,8 +682,8 @@ def main():
       f"{-100 * vcap['non_iia']['sa_lo']:.1f}] between the base and the widest configuration, "
       "while the IIA control does not improve, "
       f"{iv(vcap['iia'])}. These are the main folds of the panel, in which early test months are "
-      "forecast by models validated after the origin (Section~\\ref{sec:limits}); the strict-origin "
-      "refit was not repeated with the wider grid.")
+      "forecast by models validated after the origin (Section~\\ref{sec:limits}); the next "
+      "paragraph repeats them under strict origins.")
     w("")
     w("With the known marketing mix the wider configurations favour the non-IIA cell by less than "
       f"the margin: {iv(c_om['cross'])} on orange juice and {iv(c_tm['cross'])} on tuna at width 128, "
@@ -716,6 +716,59 @@ def main():
             w(f"{LABEL[k] if j == 0 else ''} & {width} & {rates} & {v_['tv_iia']:.5f} & "
               f"{v_['tv_non_iia']:.5f} & {iv(v_['cross'])} & {v_['seed_aware']['within']} & "
               f"{100 * v_['lr_edge']:.0f}\\%\\\\")
+    w(r"\bottomrule\end{tabular}\end{table}")
+    w("")
+
+    # ------------------------------------------------------------------ stage 11: wider grid, strict origins
+    P11 = json.loads((PROJ / "extension_v11/summary.json").read_text())
+    K11 = ("aviation", "aviation2026", "vendors")
+    assert set(P11) == set(K11) and all(P11[k]["reproduction"]["max_abs_tv"] == 0.0 for k in K11)
+    s11 = {(k, c): P11[k]["configs"][c] for k in K11 for c, _, _ in CFG}
+    assert all(v["seeds"] == 10 and v["failed"] == 0 for v in s11.values())
+    sv0, sv1, sv2 = (s11[("vendors", c)] for c, _, _ in CFG)
+    assert all(zero_out(x["cross"]) and x["cross"]["sa_hi"] < 0 and zero_out(x["cross_js"]) for x in (sv0, sv1, sv2))
+    assert sv2["cross"]["rel"] < -MARGIN                 # the stage 10 finding holds under strict origins
+    assert not any(zero_out(s11[(k, c)]["cross"]) for k in ("aviation", "aviation2026") for c, _, _ in CFG)
+    assert all(not zero_out(x["persistence"]) for x in (sv0, sv1, sv2))
+    assert all(not zero_out(s11[("aviation", c)]["persistence"]) for c, _, _ in CFG)
+    a26 = [s11[("aviation2026", c)]["persistence"] for c, _, _ in CFG]
+    assert not zero_out(a26[0]) and zero_out(a26[1]) and zero_out(a26[2])
+    qv = sv2["persistence"]
+    av_abs = max(abs(s11[(k, c)]["cross"]["rel"]) for k in ("aviation", "aviation2026") for c, _, _ in CFG)
+    w(r"\paragraph{Wider grid under strict origins} A last stage repeats the wider grid on the "
+      "aviation and vendor panels with the strict-origin folds, under a protocol that fixed in "
+      "advance what would count as confirming the vendor result (Table~\\ref{tab:strictwide}). The "
+      f"result holds. On vendors the cross-family gain is {iv(sv0['cross'])} in the base "
+      f"configuration, {iv(sv1['cross'])} with eight learning rates and {iv(sv2['cross'])} at width "
+      f"128, and {iv(sv2['cross_js'])} in Jensen--Shannon divergence. Under strict origins the gain "
+      "does not depend on tuning, and ten seeds are enough to resolve it in the base configuration, "
+      "where three seeds had left an interval that reached zero. Its meaning is narrower than the "
+      "number suggests. The selected non-IIA cell has a mean total variation of "
+      f"{sv2['tv_non_iia']:.5f}, persistence {qv['tv_persistence']:.5f} and the selected IIA control "
+      f"{sv2['tv_iia']:.5f}: the best cell of the whole grid is indistinguishable from persistence, "
+      f"{iv(qv)}, and the selected IIA control has a higher mean loss than persistence. On this panel a pooled context "
+      "lets a network recover a forecast as good as carrying the last composition forward, which "
+      "the selected learned attraction model does not reach; it does not yield a forecast that beats the "
+      "naive one. On the aviation panels no cross-family contrast exceeds "
+      f"{100 * av_abs:.1f}\\% in absolute value or excludes zero. The best cell is indistinguishable "
+      "from persistence on aviation 2023--25 and, with eight learning rates, better than "
+      f"persistence on aviation 2026, {iv(a26[2])} at width 128.")
+    w("")
+    w(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}")
+    w(r"\caption{Wider grid under strict forecast origins, ten seeds. Mean total variation of the "
+      r"validation-selected IIA and non-IIA cells and of persistence, the cross-family contrast "
+      r"relative to the IIA control, and the contrast of the validation-selected best cell of the "
+      r"grid relative to persistence, both with seed-aware 95\% intervals.}\label{tab:strictwide}")
+    w(r"\begin{tabular}{lrrrrrll}\toprule")
+    w(r"Panel & Width & Rates & IIA & Non-IIA & Persist. & Cross-family [95\% interval] & Best vs.\ persistence\\\midrule")
+    for i, k in enumerate(K11):
+        if i:
+            w(r"\midrule")
+        for j, (c, width, rates) in enumerate(CFG):
+            v_ = s11[(k, c)]
+            w(f"{LABEL[k] if j == 0 else ''} & {width} & {rates} & {v_['tv_iia']:.5f} & "
+              f"{v_['tv_non_iia']:.5f} & {v_['persistence']['tv_persistence']:.5f} & {iv(v_['cross'])} & "
+              f"{iv(v_['persistence'])}\\\\")
     w(r"\bottomrule\end{tabular}\end{table}")
     w("")
 
@@ -943,6 +996,8 @@ def main():
     M("capVendorsWide", f"{-100 * vw['cross']['rel']:.1f}"); M("capVendorsNarrow", f"{-100 * vn['cross']['rel']:.1f}")
     M("capVendorsWideLo", f"{-100 * vw['cross']['sa_hi']:.1f}"); M("capVendorsWideHi", f"{-100 * vw['cross']['sa_lo']:.1f}")
     M("capMixMax", f"{max(-100 * capc[(k, c)]['cross']['rel'] for k in KM for c in WIDE):.1f}")
+    M("capVendorsStrict", f"{-100 * sv2['cross']['rel']:.1f}"); M("capVendorsStrictLo", f"{-100 * sv2['cross']['sa_hi']:.1f}")
+    M("capVendorsStrictHi", f"{-100 * sv2['cross']['sa_lo']:.1f}"); M("capVendorsStrictJS", f"{-100 * sv2['cross_js']['rel']:.1f}")
     M("capVendorsJS", f"{-100 * vw['cross_js']['rel']:.1f}")
     M("crossVendorsJS", f"{-100 * cr('vendors', 'js')['rel']:.1f}")
     M("nWithinLagJS", count(KL, "js", 50))
