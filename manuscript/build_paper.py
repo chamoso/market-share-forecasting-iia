@@ -203,6 +203,8 @@ def main():
     special = json.loads((PROJ / "specialized_baseline/summary.json").read_text())
     out, sup, macro = [], [], {}
     w = out.append
+    suprob = []
+    wsup = suprob.append   # robustness tables reported in the supplement
 
     # ------------------------------------------------------------------ pooled lagged counts
     lag_nd = [c for k in LAGGED for c in A[k]["nd"]]
@@ -484,7 +486,7 @@ def main():
       "validation ending at the first forecast origin of each test block leaves the matched "
       f"contrasts where they were: {sa['within']}, {s26['within']} and {sv['within']} of 13 lie "
       "within the margin on aviation 2023--25, aviation 2026 and vendors, as under the main folds "
-      f"(Table~\\ref{{tab:strict}}). The cross-family contrast is {pct(sa['cross_rel'])} and "
+      f"(Table~S2 of the Supplementary Material). The cross-family contrast is {pct(sa['cross_rel'])} and "
       f"{pct(s26['cross_rel'])} on the aviation panels, with intervals that now contain zero, and "
       f"{pct(sv['cross_rel'])} [{pct(sv['cross_rel_lo'])}, {pct(sv['cross_rel_hi'])}] on vendors, "
       "where the strict design strengthens the advantage of the non-IIA cell. What the strict "
@@ -495,21 +497,21 @@ def main():
       f"{sa['n']} historical aviation fits. On these panels a learned model, IIA or not, is not "
       "distinguishable from carrying the last observed composition forward.")
     w("")
-    w(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}")
-    w(r"\caption{Strict forecast origins. Main folds end validation in the month before the test "
+    wsup(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}")
+    wsup(r"\caption{Strict forecast origins. Main folds end validation in the month before the test "
       r"block; strict folds end it at the first forecast origin. Cross-family contrast relative to "
       r"the IIA control and validation-selected model against persistence, with 95\% intervals; "
       r"\emph{Within} counts matched contrasts inside $\pm5\%$.}\label{tab:strict}")
-    w(r"\begin{tabular}{llrll}\toprule")
-    w(r"Panel & Folds & Within & Cross-family [95\% interval] & Best model vs persistence\\\midrule")
+    wsup(r"\begin{tabular}{llrll}\toprule")
+    wsup(r"Panel & Folds & Within & Cross-family [95\% interval] & Best model vs persistence\\\midrule")
     for k in ("aviation", "aviation2026", "vendors"):
         s_ = st[k]["strict"]
-        w(f"{LABEL[k]} & main & {A[k]['within']} & {pct(A[k]['cross_rel'])} [{pct(A[k]['cross_rel_lo'])}, "
+        wsup(f"{LABEL[k]} & main & {A[k]['within']} & {pct(A[k]['cross_rel'])} [{pct(A[k]['cross_rel_lo'])}, "
           f"{pct(A[k]['cross_rel_hi'])}] & \\\\")
-        w(f" & strict & {s_['within']} & {pct(s_['cross_rel'])} [{pct(s_['cross_rel_lo'])}, "
+        wsup(f" & strict & {s_['within']} & {pct(s_['cross_rel'])} [{pct(s_['cross_rel_lo'])}, "
           f"{pct(s_['cross_rel_hi'])}] & {pct(s_['vs_pers_rel'])} [{pct(s_['vs_pers_rel_lo'])}, "
           f"{pct(s_['vs_pers_rel_hi'])}]\\\\")
-    w(r"\bottomrule\end{tabular}\end{table}")
+    wsup(r"\bottomrule\end{tabular}\end{table}")
     w("")
     KL, KM = LAGGED, ["orange_mix", "tuna_mix"]
     nl, nm = 13 * len(KL), 13 * len(KM)
@@ -518,7 +520,7 @@ def main():
       f"{count(KL, 'tv', 10)}, {count(KL, 'tv', 25)}, {count(KL, 'tv', 50)} and {count(KL, 'tv', 100)} "
       f"of {nl} matched contrasts lie within $\\pm1\\%$, $\\pm2.5\\%$, $\\pm5\\%$ and $\\pm10\\%$; with "
       f"the known mix, {count(KM, 'tv', 10)}, {count(KM, 'tv', 25)}, {count(KM, 'tv', 50)} and "
-      f"{count(KM, 'tv', 100)} of {nm} do (Table~\\ref{{tab:robust}}). Halving or doubling the block "
+      f"{count(KM, 'tv', 100)} of {nm} do (Table~S3 of the Supplementary Material). Halving or doubling the block "
       f"length changes the lagged count at $\\pm5\\%$ to {count(KL, 'tv', 50, 0)} and "
       f"{count(KL, 'tv', 50, 2)}. Jensen--Shannon divergence weights errors on small shares more than "
       f"total variation does, and on it {count(KL, 'js', 50)} of {nl} lagged contrasts lie within "
@@ -529,21 +531,21 @@ def main():
       f"{pct(cr('orange', 'js')['rel_hi'])}]. The vendor panel is therefore the one where relaxing "
       "IIA has the clearest value, in the allocation of small shares.")
     w("")
-    w(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}")
-    w(r"\caption{Sensitivity of the equivalence reading. Matched contrasts within each margin in "
+    wsup(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}")
+    wsup(r"\caption{Sensitivity of the equivalence reading. Matched contrasts within each margin in "
       r"total variation (TV) and within $\pm5\%$ in Jensen--Shannon divergence (JS), 13 per panel, "
       r"and the validation-selected cross-family contrast under both losses, relative to the IIA "
       r"control, with 95\% intervals.}\label{tab:robust}")
-    w(r"\begin{tabular}{lrrrrrll}\toprule")
-    w(r" & \multicolumn{4}{c}{TV within} & JS within & \multicolumn{2}{c}{Cross-family}\\")
-    w(r"\cmidrule(lr){2-5}\cmidrule(lr){7-8}")
-    w(r"Panel & $\pm1\%$ & $\pm2.5\%$ & $\pm5\%$ & $\pm10\%$ & $\pm5\%$ & TV & JS\\\midrule")
+    wsup(r"\begin{tabular}{lrrrrrll}\toprule")
+    wsup(r" & \multicolumn{4}{c}{TV within} & JS within & \multicolumn{2}{c}{Cross-family}\\")
+    wsup(r"\cmidrule(lr){2-5}\cmidrule(lr){7-8}")
+    wsup(r"Panel & $\pm1\%$ & $\pm2.5\%$ & $\pm5\%$ & $\pm10\%$ & $\pm5\%$ & TV & JS\\\midrule")
     for k in KL + KM:
         m, mj, c, cj = mt(k), mt(k, "js"), cr(k), cr(k, "js")
-        w(f"{LABEL[k]} & {m['within_10']} & {m['within_25']} & {m['within_50']} & {m['within_100']} & "
+        wsup(f"{LABEL[k]} & {m['within_10']} & {m['within_25']} & {m['within_50']} & {m['within_100']} & "
           f"{mj['within_50']} & {pct(c['rel'])} [{pct(c['rel_lo'])}, {pct(c['rel_hi'])}] & "
           f"{pct(cj['rel'])} [{pct(cj['rel_lo'])}, {pct(cj['rel_hi'])}]\\\\")
-    w(r"\bottomrule\end{tabular}\end{table}")
+    wsup(r"\bottomrule\end{tabular}\end{table}")
     w("")
     V6K = ("orange_lag", "orange_mix", "tuna_lag", "tuna_mix")
     f32 = max(dg7[k]["degenerate"]["float32_gaussian_max"] for k in V6K)
@@ -591,7 +593,7 @@ def main():
     w(r"\paragraph{Training variation} The main tables rest on three seeds and on intervals that "
       "resample markets and periods only. We refit every panel with ten seeds and add a "
       "\\emph{seed-aware} interval, in which the seeds of each fold are resampled together with "
-      "markets and calendar blocks (Table~\\ref{tab:seeds}). Seeds 0 to 2 reproduce every "
+      "markets and calendar blocks (Table~S4 of the Supplementary Material). Seeds 0 to 2 reproduce every "
       "non-attention fit of the main tables exactly. With ten seeds, "
       f"{ten['seed_aware']} of {nl} lagged matched contrasts lie within $\\pm5\\%$ under the "
       f"seed-aware interval and {ten['market_time']} under the original one, against "
@@ -604,20 +606,20 @@ def main():
       "order as the effects in question, so three seeds cannot resolve differences of one or two "
       "per cent.")
     w("")
-    w(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}")
-    w(r"\caption{Training variation. Matched contrasts within $\pm5\%$ and cross-family contrast "
+    wsup(r"\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}")
+    wsup(r"\caption{Training variation. Matched contrasts within $\pm5\%$ and cross-family contrast "
       r"relative to the IIA control, with three seeds and the market and period bootstrap of the "
       r"main tables, and with ten seeds and the seed-aware bootstrap. \emph{Seed SD} is the "
       r"standard deviation of the ten-seed cross-family contrast across seeds.}\label{tab:seeds}")
-    w(r"\begin{tabular}{lrlrlr}\toprule")
-    w(r" & \multicolumn{2}{c}{Three seeds} & \multicolumn{3}{c}{Ten seeds, seed-aware}\\")
-    w(r"\cmidrule(lr){2-3}\cmidrule(lr){4-6}")
-    w(r"Panel & Within & Cross-family [95\% interval] & Within & Cross-family [95\% interval] & Seed SD\\\midrule")
+    wsup(r"\begin{tabular}{lrlrlr}\toprule")
+    wsup(r" & \multicolumn{2}{c}{Three seeds} & \multicolumn{3}{c}{Ten seeds, seed-aware}\\")
+    wsup(r"\cmidrule(lr){2-3}\cmidrule(lr){4-6}")
+    wsup(r"Panel & Within & Cross-family [95\% interval] & Within & Cross-family [95\% interval] & Seed SD\\\midrule")
     for k in KL + KM:
         t3, c = P9[k]["three_seeds"], b9[k]
-        w(f"{LABEL[k]} & {t3['market_time']['within']} & {iv(t3['cross'], 'mt')} & "
+        wsup(f"{LABEL[k]} & {t3['market_time']['within']} & {iv(t3['cross'], 'mt')} & "
           f"{c['seed_aware']['within']} & {iv(c['cross'])} & {100 * c['cross']['seed_sd']:.1f}\\%\\\\")
-    w(r"\bottomrule\end{tabular}\end{table}")
+    wsup(r"\bottomrule\end{tabular}\end{table}")
     w("")
     # ------------------------------------------------------------------ stage 10: capacity, tuning
     P10 = json.loads((PROJ / "extension_v10/summary.json").read_text())
@@ -1068,6 +1070,13 @@ def main():
     s("A controlled study evaluates 408 configurations across 24 simulated problems. For five competitors and logit noise 0.3, increasing the number of sampled permutations $K$ from 1 to 256 reduces the mean total-variation distance to the exact group average from 0.03663 to 0.00248, while prediction error changes from 0.13738 to 0.13418, close to the exact-average value 0.13417. For twenty competitors, $K=256$ takes about 0.651 seconds per 64 markets against 0.00217 seconds for pooled prediction.")
     s("")
     s(r"\begin{figure}[htbp]\centering\includegraphics[width=\textwidth]{../scalability/cost_curves.pdf}\caption{Sampling more permutations approximates the group average better without forecasting better. Controlled simulation with a boosting base learner, logit noise 0.3 and clipped-linear normalisation; $b$ is the number of competitors. Left: prediction time; centre: total variation from the exact group average; right: held-out total variation. Mean over three seeds; error bars in the centre panel show one sample standard deviation. Exact averaging is restricted to small sets.}\end{figure}")
+    s("")
+    s(r"\section{Robustness tables}\label{sup:robust}")
+    s("The three tables below support the first, second and fourth paragraphs of Section~5.4 of "
+      "the article: forecast origins, the sensitivity of the equivalence reading to margin and "
+      "loss, and training variation.")
+    s("")
+    sup.extend(suprob)
     (ROOT / "supplement_generated.tex").write_text(fit_tables("\n".join(sup)) + "\n")
 
     # ================================================================== macros
