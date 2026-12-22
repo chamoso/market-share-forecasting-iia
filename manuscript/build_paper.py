@@ -4,7 +4,7 @@ Everything numeric in the manuscript comes from the machine-readable summaries
 of the stages: this script writes
 
   results_main.tex          the Results section
-  supplement_generated.tex  appendix results (legacy comparators, monitoring)
+  supplement_generated.tex  supplementary material (monitoring, conditional sets, symmetrisation)
   numbers.tex               \\newcommand macros used by the hand-written sections
   fig_equivalence.pdf/png   matched contrasts against the equivalence margin
   paper_summary.json        the derived quantities, for audit
@@ -891,53 +891,133 @@ def main():
       f"minus persistence is {ci(pair2('aviation2026', 'residual_context', 'persistence')['mean'], *pair2('aviation2026', 'residual_context', 'persistence')['interval95'])} "
       "on the 2026 window.")
     w("")
+    S13 = json.loads((PROJ / "extension_v13/summary.json").read_text())
+    x13_H, x13_DB = S13["deephalo"], S13["dirichlet"]
+    WIDE13 = ("w32_lr8", "w128_lr8")
+    x13_HV = ("deephalo_l1", "deephalo_l2", "deephalo_l1_offset", "deephalo_l2_offset")
+    x13_hv = lambda ds, v, c="w128_lr8": x13_H[ds]["configs"][c]["variants"][v]
+    x13_below = lambda c: c["sa_hi"] < 0
+    x13_above = lambda c: c["sa_lo"] > 0
+    rng13 = lambda xs: f"{min(xs):.1f}\\% to {max(xs):.1f}\\%"
+    x13_sa = lambda c: f"{pct(c['rel'])} [{pct(c['sa_lo'])}, {pct(c['sa_hi'])}]"
+    assert all(x13_H[ds].get("reproduction_max_abs_tv", 0) == 0 for ds in x13_H)
+    # readings fixed in the stage 13 protocol
+    assert not any(x13_below(x13_hv(ds, v, c)["vs_non_iia"]) for ds in x13_H for c in WIDE13 for v in x13_HV)
+    assert not any(x13_below(x13_hv(ds, v, c)["vs_iia"]) and x13_hv(ds, v, c)["vs_iia"]["rel"] < -0.05
+                   for ds, _ in DS for c in WIDE13 for v in x13_HV)
+    assert not any(x13_below(x13_DB[ds]["configs"][c][k]) for ds in x13_DB for c in WIDE13 for k in ("vs_non_iia", "vs_iia"))
     w(r"\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}")
     w(r"\caption{Other comparators under the lagged information set, mean total variation (lower "
       r"is better). \emph{Direct} models predict the composition without the lagged-share offset. "
-      r"The offset models use mean pooling, a nonlinear readout and the softmax.}\label{tab:comparators}")
+      r"The offset models use mean pooling, a nonlinear readout and the softmax. The upper block "
+      r"uses three seeds and two learning rates; the lower block uses ten seeds, eight learning "
+      r"rates and width 128, and its first two rows are the validation-selected cells of "
+      r"Table~\ref{tab:capacity}.}\label{tab:comparators}")
     w(r"\begin{tabular}{lrrrr}\toprule")
     w("Model & " + " & ".join(l for _, l in DS) + r"\\\midrule")
-    rows = [("Persistence", lambda ds: tv2(ds, "persistence")),
+    x13_rows = [("Persistence", lambda ds: tv2(ds, "persistence")),
             ("Direct, IIA", lambda ds: tv2(ds, "direct_shared")),
             ("Direct, contextual", lambda ds: tv2(ds, "direct_context")),
             ("Offset, IIA", lambda ds: tv2(ds, "residual_shared")),
             ("Offset, contextual", lambda ds: tv2(ds, "residual_context")),
             ("Offset, IIA, wider head", lambda ds: tv3(ds, "residual_shared_capacity")),
-            ("DeepHalo, one layer", lambda ds: tv3(ds, "deephalo_l1")),
-            ("DeepHalo, two layers", lambda ds: tv3(ds, "deephalo_l2")),
-            ("Dirichlet boosting", lambda ds: next(r["tv"] for r in special["results"] if r["dataset"] == ds))]
-    for label, f in rows:
+            None,
+            ("Selected IIA control", lambda ds: x13_H[ds]["configs"]["w128_lr8"]["reference"]["tv_iia"]),
+            ("Selected non-IIA cell", lambda ds: x13_H[ds]["configs"]["w128_lr8"]["reference"]["tv_non_iia"]),
+            ("DeepHalo, one layer", lambda ds: x13_hv(ds, "deephalo_l1")["tv"]),
+            ("DeepHalo, two layers", lambda ds: x13_hv(ds, "deephalo_l2")["tv"]),
+            ("DeepHalo with offset, one layer", lambda ds: x13_hv(ds, "deephalo_l1_offset")["tv"]),
+            ("DeepHalo with offset, two layers", lambda ds: x13_hv(ds, "deephalo_l2_offset")["tv"]),
+            ("Dirichlet boosting", lambda ds: x13_DB[ds]["tv"])]
+    for row in x13_rows:
+        if row is None:
+            w(r"\midrule"); continue
+        label, f = row
         w(label + " & " + " & ".join(f"{f(ds):.5f}" for ds, _ in DS) + r"\\")
     w(r"\bottomrule\end{tabular}\end{table}")
     w("")
-    halo = {ds: (pair3(ds, "deephalo_l1"), pair3(ds, "deephalo_l2"), pair3(ds, "residual_context")) for ds, _ in DS}
-    worse = [l for ds, l in DS if halo[ds][0]["interval95"][0] > 0 and halo[ds][1]["interval95"][0] > 0]
-    better = [l for ds, l in DS if halo[ds][0]["interval95"][1] < 0 or halo[ds][1]["interval95"][1] < 0]
-    cap_zero = all(halo[ds][2]["interval95"][0] <= 0 <= halo[ds][2]["interval95"][1] for ds, _ in DS)
-    assert cap_zero and not better
-    w("DeepHalo, a recent architecture built to represent context effects, does not improve on "
-      "the contextual offset model on any panel. Both depths are distinguishably worse on "
-      + " and ".join(w_.lower() if w_ != "Aviation 2023--25" else "aviation 2023--25" for w_ in worse)
-      + f", by {halo['orange'][0]['mean']:.5f} and {halo['orange'][1]['mean']:.5f} on orange juice, "
-      "and their intervals contain zero elsewhere. Widening the head of the IIA model to match "
-      "the contextual head's parameter count leaves every contextual-minus-IIA interval "
-      "containing zero. Dirichlet boosting with linear base-learners is competitive on tuna and "
-      "weaker elsewhere, most clearly on aviation, where it has no lagged-share offset to "
-      "start from. The best results of the earlier regression-adapter benchmark, 0.34587 on "
-      "orange juice and 0.24898 on tuna, are of the same order as the lagged models above "
-      r"(\ref{app:legacy}).")
+    x13_halo = {ds: pair3(ds, "residual_context") for ds, _ in DS}
+    assert all(x13_halo[ds]["interval95"][0] <= 0 <= x13_halo[ds]["interval95"][1] for ds, _ in DS)
+    w("Widening the head of the IIA model to match the contextual head's parameter count leaves "
+      "every contextual-minus-IIA interval containing zero.")
+    w("")
+    # DeepHalo, retuned (stage 13)
+    x13_plain_worse = [ds for ds, _ in DS if all(x13_above(x13_hv(ds, v, c)["vs_non_iia"]) for c in WIDE13 for v in x13_HV[:2])]
+    assert x13_plain_worse == ["orange", "tuna", "aviation"]
+    x13_pw = [100 * x13_hv(ds, v, c)["vs_non_iia"]["rel"] for ds in x13_plain_worse for c in WIDE13 for v in x13_HV[:2]]
+    x13_off = [x13_H[ds]["configs"][c]["offset"][L] for ds in x13_plain_worse for c in WIDE13 for L in ("l1", "l2")]
+    assert all(x13_below(o) for o in x13_off)
+    x13_og = [-100 * o["rel"] for o in x13_off]
+    x13_level = [ds for ds in ("tuna", "aviation", "aviation2026")
+             if all(not x13_above(x13_hv(ds, v, c)["vs_non_iia"]) for c in WIDE13 for v in x13_HV[2:])]
+    assert x13_level == ["tuna", "aviation", "aviation2026"]
+    x13_oo = [x13_hv("orange", v, c)["vs_non_iia"] for c in WIDE13 for v in x13_HV[2:]]
+    assert sum(x13_above(c) for c in x13_oo) == 3 and all(c["rel"] > 0 for c in x13_oo)
+    x13_vi = [x13_hv("vendors", v)["vs_iia"] for v in x13_HV]
+    assert all(x13_below(c) for c in x13_vi)
+    x13_vp = [x13_hv("vendors", v)["vs_persistence"] for v in x13_HV]
+    assert all(x13_below(c) for c in x13_vp)
+    x13_vn = [x13_hv("vendors", v, c)["vs_non_iia"] for c in WIDE13 for v in x13_HV]
+    assert all(c["rel"] > -0.01 for c in x13_vn)
+    x13_four = [x13_hv(ds, v, c)["vs_iia"]["rel"] for ds, _ in DS for c in WIDE13 for v in x13_HV[2:]]
+    x13_tm = x13_hv("tuna_mix", "deephalo_l1_offset")["vs_iia"]
+    x13_tm_sel = x13_hv("tuna_mix", x13_H["tuna_mix"]["configs"]["w128_lr8"]["selected"])["vs_iia"]
+    x13_mix_ex = [(ds, v, c) for ds in ("orange_mix", "tuna_mix") for c in WIDE13 for v in x13_HV if x13_below(x13_hv(ds, v, c)["vs_iia"])]
+    assert x13_mix_ex == [("tuna_mix", "deephalo_l1_offset", "w128_lr8")] and not x13_below(x13_tm_sel)
+    x13_edges = [x13_hv(ds, v, c)["lr_edge"] for ds in x13_H for c in WIDE13 for v in x13_HV]
+    x13_n_edge = sum(e > 0.10 for e in x13_edges)
+    w("\\paragraph{External comparators under the wider search} The comparison with DeepHalo "
+      "\\citep{deephalo2025} first used three seeds, two learning rates and no lagged-share "
+      "offset, which is the kind of ablation this paper warns against. A further stage, with "
+      "its reading stated in advance, refits it on the seven panels of "
+      "Table~\\ref{tab:capacity} with ten seeds, eight learning rates and embedding widths 32 "
+      "and 128, as published and with the lagged-share offset that every model of our grid "
+      "has; seeds 0 to 2 of the base configuration reproduce the earlier figures exactly. As "
+      "published, DeepHalo is worse than the selected non-IIA cell on orange juice, tuna and "
+      f"aviation 2023--25, by {rng13(x13_pw)} over depths and widths, with every seed-aware interval "
+      f"above zero. The offset lowers its loss on those three panels by {rng13(x13_og)}, every "
+      "interval excluding zero, so the earlier comparison handicapped it. With the offset it "
+      "is indistinguishable from the selected non-IIA cell on tuna and on both aviation "
+      f"panels, and stays {rng13([100 * c['rel'] for c in x13_oo])} behind on orange juice, three of "
+      "those four intervals excluding zero. No DeepHalo variant improves on the selected "
+      "non-IIA cell on any panel in either eight-rate configuration, and on the four retail "
+      "and aviation panels none with the offset gains more than "
+      f"{-100 * min(x13_four):.1f}\\% on the selected IIA control. On the vendor panel all four variants beat the IIA "
+      f"control at width 128, by {rng13([-100 * c['rel'] for c in x13_vi])}, and persistence by "
+      f"{rng13([-100 * c['rel'] for c in x13_vp])}, every interval excluding zero. A second "
+      "architecture that can depart from IIA, written by other authors, therefore reproduces "
+      "the vendor result of Section~\\ref{sec:robustness} and adds nothing elsewhere. With the "
+      "marketing mix known, one of sixteen DeepHalo contrasts against the IIA control "
+      f"excludes zero, {x13_sa(x13_tm)} for the one-layer offset variant on tuna at width 128, where "
+      f"the variant selected on validation gives {x13_sa(x13_tm_sel)}. The learning-rate search of "
+      f"DeepHalo is not interior: an extreme rate is selected in more than 10\\% of fits in "
+      f"{x13_n_edge} of {len(x13_edges)} panel, variant and width combinations, and following the "
+      "protocol we did not extend it.")
+    w("")
+    x13_dsep = [abs(100 * x13_DB[ds]["vs_september"]["rel"]) for ds in x13_DB]
+    x13_dret = [100 * x13_DB[ds]["configs"][c]["vs_non_iia"]["rel"] for ds in ("orange", "tuna") for c in WIDE13]
+    assert all(x13_above(x13_DB[ds]["configs"][c][k]) for ds in x13_DB for c in WIDE13 for k in ("vs_non_iia", "vs_iia"))
+    assert all(x13_DB[ds]["tv"] > 2 * x13_H[ds]["configs"]["w128_lr8"]["reference"]["tv_persistence"] for ds in ("aviation", "aviation2026"))
+    assert not any(x13_DB[ds]["failed"] for ds in x13_DB)
+    w("Dirichlet boosting \\citep{balzer2026}, refitted with three step sizes and up to 3,000 "
+      f"iterations, moves by at most {max(x13_dsep):.1f}\\% from its earlier figures. It improves on "
+      f"persistence on the retail panels and is {rng13(x13_dret)} behind the selected non-IIA cell "
+      "there, with every interval above zero; on aviation, where it has no lagged-share offset "
+      "to start from, its loss is more than twice that of persistence. The best results of the "
+      "earlier regression-adapter benchmark, 0.34587 on orange juice and 0.24898 on tuna, are "
+      "of the same order as the lagged models above (Supplementary Material, Section~S1).")
 
     (ROOT / "results_main.tex").write_text(fit_tables("\n".join(out)) + "\n")
 
     # ================================================================== appendix (generated)
     s = sup.append
-    s(r"\subsection{Monitoring under a review budget}\label{app:monitoring}")
+    s(r"\section{Monitoring under a review budget}\label{sup:monitoring}")
     s("An earlier version of this study evaluated forecasts through a monitoring task: an analyst "
       "inspects $k$ competitors per market, chosen as those with the largest predicted change "
       "$|q_j-r_j|$, and the regret is the absolute share movement missed relative to an oracle "
       "that inspects the largest realised changes. A reference rule inspects the largest lagged "
       "shares. We report the task for completeness and because the sealed protocol of "
-      r"Section~\ref{sec:limits} includes it, but we do not interpret it as decision value, for "
+      "the Limitations section of the article includes it, but we do not interpret it as decision value, for "
       "two reasons visible in Table~\\ref{tab:monitoring}.")
     s("")
     s(r"\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}")
@@ -981,10 +1061,10 @@ def main():
       f"{ci(mon[(1, 'own')]['mean'], mon[(1, 'own')]['lo'], mon[(1, 'own')]['hi'])}. The models "
       "in that comparison were chosen by test total variation.")
     s("")
-    s(r"\subsection{Conditional sets and support transitions}")
+    s(r"\section{Conditional sets and support transitions}")
     s("The masked networks pass permutation, padding-equivalence and smaller-cardinality checks. In the 2026 three-alternative restriction, 830 of 900 observations retain positive target mass and 70 are excluded by the predefined rule. Mean retained target mass among valid observations is 0.467. Conditional total variation is 0.06859 for persistence, 0.06891 for the contextual offset model and 0.06913 with subset augmentation, so accepting smaller sets does not improve conditional accuracy. The 2026 support diagnostic contains 561 stable cases, 143 with reported entry only, 161 with reported exit only and 35 with both. Persistence total variation rises from 0.07080 in stable cases to 0.10086 when both occur, and the contextual offset model has 0.07028 and 0.10092 in those strata. These strata are defined after the fact and are not availability labels.")
     s("")
-    s(r"\subsection{Cost of symmetrisation}")
+    s(r"\section{Cost of symmetrisation}\label{sup:cost}")
     s("A controlled study evaluates 408 configurations across 24 simulated problems. For five competitors and logit noise 0.3, increasing the number of sampled permutations $K$ from 1 to 256 reduces the mean total-variation distance to the exact group average from 0.03663 to 0.00248, while prediction error changes from 0.13738 to 0.13418, close to the exact-average value 0.13417. For twenty competitors, $K=256$ takes about 0.651 seconds per 64 markets against 0.00217 seconds for pooled prediction.")
     s("")
     s(r"\begin{figure}[htbp]\centering\includegraphics[width=\textwidth]{../scalability/cost_curves.pdf}\caption{Sampling more permutations approximates the group average better without forecasting better. Controlled simulation with a boosting base learner, logit noise 0.3 and clipped-linear normalisation; $b$ is the number of competitors. Left: prediction time; centre: total variation from the exact group average; right: held-out total variation. Mean over three seeds; error bars in the centre panel show one sample standard deviation. Exact averaging is restricted to small sets.}\end{figure}")
